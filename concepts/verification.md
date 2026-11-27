@@ -34,6 +34,8 @@ That last finding is the entry's central claim. **Verification fails hardest exa
 
 **Agents can also be the verifier.** Two 2026 preprints test agents at reproducing published research from its data. One reproduced 77.4% of 2,190 atomic claims from 20 cancer-registry studies and then tested whether the findings survived defensible alternative analysis choices. The other built 221 social-science tasks, including studies known to be non-reproducible, so that an agent's failure could be told apart from broken materials. Both treat reproduction as checkable work an agent can do, and both leave open who checks the agent. ⚠️ Preprints; reproduction of stated claims is not independent validation of the science.
 
+**Asking a model to check its own answer is not verification either.** Huang et al. (ICLR 2024) had GPT-3.5, GPT-4 and other models review and revise their own answers to reasoning questions with no outside feedback. Accuracy did not improve and often fell. GPT-3.5 on a commonsense question set dropped from 75.8% to 38.1% after one round, and GPT-4 on grade-school math went from 95.5% to 89.0% over two. Gains reported by earlier studies came from an answer key that told the model when to stop. The authors conclude that self-correction is worth using when valid feedback comes from outside the model, which is this entry's definition of verification. ⚠️ These are 2023 models, earlier than today's reasoning models (see Confidence level).
+
 **Mathematics has the strongest form of verification, and it still needs a human step.** A proof checked by a proof assistant's kernel is machine-verified down to the rules of logic, but someone still has to confirm that the formal statement says what was meant, and the checker itself can have bugs ([formal verification](formal-verification.md)).
 
 ---
@@ -56,6 +58,7 @@ Verification is the step where you find out: run the code instead of reading it,
 6. **Some outputs cannot be verified at the cost you have available.** That is a legitimate finding, not a failure. The correct response is to change what the output is used for, not to verify it badly and call it done.
 7. **Skepticism measurably works.** In the same coding study, participants who distrusted the tool and reworked their prompts produced fewer vulnerabilities. Treating output as a draft to be interrogated is not just good manners. It changes the result.
 8. **Running it again is not checking it.** An agent's errors can repeat identically across runs, so agreement between repeated runs says nothing about whether any of them is right.
+9. **A model reviewing its own answer is not a second opinion.** Without outside feedback, self-correction left reasoning accuracy flat or worse in the cited study, sometimes much worse.
 
 ---
 
@@ -71,6 +74,7 @@ Verification is the step where you find out: run the code instead of reading it,
 - Volume scaled up without scaling the checking capacity, which is the fastest way to convert an assistive tool into an unreviewed pipeline
 - Interfaces that make accepting output one click and verifying it ten
 - Repeated runs of the same agent treated as independent confirmation, when its errors can repeat identically
+- A model's self-review step counted as verification when nothing outside the model was consulted
 
 **Practice:**
 - Define the verification method per use, not per system: what counts as ground truth here, and what is the cheapest reliable check against it
@@ -89,7 +93,7 @@ Verification is the step where you find out: run the code instead of reading it,
 
 ## Confidence level
 
-**High.** Unusually well supported for a practice entry: the citation-support rates, the security-and-confidence inversion, and the cost-benefit account of when people check are each peer-reviewed empirical findings rather than recommendations. Two limits worth stating. The specific percentages come from 2023-era systems and specific tasks, so the direction is what transfers, not the magnitudes. And there is no established method for verifying open-ended generative output at scale; the practices above lower exposure and do not close it. The agent-analysis study added in v1.1 is a peer-reviewed pilot on one dataset with one vendor's agent, and the two reproduction studies are preprints.
+**High.** Unusually well supported for a practice entry: the citation-support rates, the security-and-confidence inversion, and the cost-benefit account of when people check are each peer-reviewed empirical findings rather than recommendations. Two limits worth stating. The specific percentages come from 2023-era systems and specific tasks, so the direction is what transfers, not the magnitudes. And there is no established method for verifying open-ended generative output at scale; the practices above lower exposure and do not close it. The agent-analysis study added in v1.1 is a peer-reviewed pilot on one dataset with one vendor's agent, and the two reproduction studies are preprints. The self-correction study added in v1.2 is peer-reviewed but tested 2023 models; reasoning models trained to revise their own work need newer evidence before the result is applied to them.
 
 ---
 
@@ -107,6 +111,7 @@ Verification is the step where you find out: run the code instead of reading it,
 - [Explainability (XAI)](explainability-xai.md) — explanations reduce overreliance only when they lower the cost of checking
 - [Cognitive Offloading & Deskilling](cognitive-offloading-deskilling.md) — the long-run cost when verification stops being practiced
 - [Formal Verification](formal-verification.md) — the strongest form of verification, machine-checked proof, and the human steps it still needs
+- [LLM as Judge](llm-as-judge.md) — one model checking another, which helps only as far as their errors differ
 
 ---
 
@@ -122,6 +127,7 @@ Verification is the step where you find out: run the code instead of reading it,
 | SRC-423 | Wu, Y.; Fu, D.J.; Zhou, Y.; Wagner, S.K.; Keane, P.A. — *Performance, Failures, and Oversight of a Large Language Model Agent for Clinical Data Analysis: Evaluation Study* (J Med Internet Res 28, e99597, 2026) · [link](https://www.jmir.org/2026/1/e99597) | Errors repeating identically across runs, a concordance inflated from 0.749 to 0.867 that was undetectable from output alone, 8 of 17 summaries fully satisfactory, and where expert verification is still required. ⚠️ Pilot on one dataset; the agent tested is Anthropic's Claude. |
 | SRC-430 | Liu, S.; Opsahl-Ong, K.; Drozdov, A.; Killingback, J.; Singhvi, A.; Pradeep, R.; Bendersky, M.; Dickerson, J.C. et al. — *AI-Driven Reproducibility and Analytical Robustness in Scientific Discovery* (2026) · [link](https://arxiv.org/abs/2610.23845) | An agent reproducing 77.4% of 2,190 claims from 20 cancer-registry studies, then testing their robustness. ⚠️ Preprint. |
 | SRC-431 | Alizadeh, M.; Mosleh, M.; Gilardi, F.; Kasirzadeh, A.; Tucker, J. — *AI Coding Agents Can Reproduce Social Science Findings* (2026) · [link](https://arxiv.org/abs/2606.11447) | 221 reproduction tasks that separate agent failure from non-reproducible materials. ⚠️ Preprint; compares two commercial agents. |
+| SRC-492 | Huang, J.; Chen, X.; Mishra, S.; Zheng, H.S.; Yu, A.W.; Song, X.; Zhou, D. — *Large Language Models Cannot Self-Correct Reasoning Yet* (ICLR, 2024) · [link](https://openreview.net/forum?id=IkmD3fKBPQ) | Self-correction without external feedback does not improve reasoning and often degrades it (GPT-3.5 on CommonSenseQA 75.8 to 38.1); earlier gains relied on oracle labels. ⚠️ 2023 models, before reasoning models. |
 
 ---
 
@@ -136,4 +142,4 @@ Verification is the step where you find out: run the code instead of reading it,
 
 ---
 
-*Last updated: v1.1 · October 2026*
+*Last updated: v1.2 · November 2026*

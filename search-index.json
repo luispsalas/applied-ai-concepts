@@ -3689,8 +3689,8 @@
         "Evaluation",
         "AI Literacy"
       ],
-      "version": "v1.3",
-      "updated": "October 2026",
+      "version": "v1.4",
+      "updated": "November 2026",
       "related": [
         "audit-trail-ai",
         "automation-bias",
@@ -3709,7 +3709,8 @@
         "SRC-242",
         "SRC-354",
         "SRC-369",
-        "SRC-398"
+        "SRC-398",
+        "SRC-491"
       ],
       "path": "concepts/llm-as-judge.md"
     },
@@ -6575,8 +6576,8 @@
         "Evaluation",
         "AI Literacy"
       ],
-      "version": "v1.1",
-      "updated": "October 2026",
+      "version": "v1.2",
+      "updated": "November 2026",
       "related": [
         "audit-trail-ai",
         "automation-bias",
@@ -6589,7 +6590,8 @@
         "grounding",
         "hallucination",
         "human-in-the-loop",
-        "human-responsibility-in-ai-use"
+        "human-responsibility-in-ai-use",
+        "llm-as-judge"
       ],
       "sources": [
         "SRC-001",
@@ -6599,7 +6601,8 @@
         "SRC-191",
         "SRC-423",
         "SRC-430",
-        "SRC-431"
+        "SRC-431",
+        "SRC-492"
       ],
       "path": "concepts/verification.md"
     },
