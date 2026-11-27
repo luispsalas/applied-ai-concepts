@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.69 — November 2026
+
+**Two enrichments from two new sources. No new entries; count stays at 158.**
+
+- `llm-as-judge` — v1.3 → **v1.4**
+- `verification` — v1.1 → **v1.2**
+
+**A panel of judges from different families can share the same blind spot.** *LLM as Judge* now cites Kim et al. (ICML 2025), who compared the errors of more than 350 models. Two models that were both wrong picked the same wrong answer about 60% of the time on one leaderboard, against one in three by chance, and the overlap grew with accuracy even across providers. A judge inflated the scores of weaker models and models from its own provider and under-scored stronger ones. The entry keeps its advice to use a cross-family panel, adds that agreement among its members says less than their number suggests, and recommends calibrating each judge against items with known answers.
+
+**A model checking its own answer is not verification.** *Verification* now cites Huang et al. (ICLR 2024): without outside feedback, models asked to review and revise their own reasoning stayed flat or got worse, in one case from 75.8% to 38.1%. Earlier reports of improvement depended on an answer key telling the model when to stop. The entry dates the result to 2023 models, before today's reasoning models.
+
 ## v1.68 — November 2026
 
 **Two enrichments from four new sources. No new entries; count stays at 158.**
