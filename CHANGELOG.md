@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.70 — November 2026
+
+**One correction of credit, from four new sources. No new entries; count stays at 158.**
+
+- `harness-paradigm` — v1.5 → **v1.6**
+
+**Correction: nobody coined "harness engineering" alone.** *Harness Paradigm* credited the *agent = model + harness* formulation to Osmani and named Böckeler and Osmani as the writers who made harness engineering a discipline. The dated posts tell a fuller story. Mitchell Hashimoto used the term on 5 February 2026 and said he knew no established name for it. OpenAI used it in an engineering post title on 11 February, and Vivek Trivedy of LangChain and Böckeler both wrote about it on 17 February. The formulation itself is Trivedy's, from March. Osmani's essay, which credits Trivedy with coining the term, is now cited as a synthesis. The entry's "failure-driven ratchet" is also traced back to Hashimoto's original definition.
+
 ## v1.69 — November 2026
 
 **Two enrichments from two new sources. No new entries; count stays at 158.**
