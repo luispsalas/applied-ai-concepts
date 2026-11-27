@@ -414,8 +414,8 @@
         "Regulatory",
         "AI Literacy"
       ],
-      "version": "v1.1",
-      "updated": "September 2026",
+      "version": "v1.2",
+      "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
         "ai-literacy",
@@ -435,7 +435,8 @@
         "SRC-205",
         "SRC-208",
         "SRC-209",
-        "SRC-358"
+        "SRC-358",
+        "SRC-490"
       ],
       "path": "concepts/ai-disclosure-attribution.md"
     },
@@ -5126,21 +5127,26 @@
         "Security",
         "Prompting"
       ],
-      "version": "v1.0",
-      "updated": "July 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "data-leakage-ai-systems",
+        "data-poisoning",
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
         "harness-paradigm",
         "human-in-the-loop",
         "lethal-trifecta",
+        "memory-ai-systems",
         "permission-model-ai"
       ],
       "sources": [
         "SRC-146",
         "SRC-147",
-        "SRC-148"
+        "SRC-148",
+        "SRC-487",
+        "SRC-488",
+        "SRC-489"
       ],
       "path": "concepts/prompt-injection.md"
     },

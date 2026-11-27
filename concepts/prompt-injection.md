@@ -20,11 +20,15 @@ A trick where someone hides malicious instructions in text the AI reads, hijacki
 
 A prompt injection is an attack where adversarial input embedded in text processed by an LLM is interpreted as an instruction rather than data, because the model has no structural separation between its instructions and the content it processes (SRC-146, SRC-148). Direct prompt injection occurs when a user types adversarial instructions straight into the input ("ignore previous instructions..."), the original documented technique (SRC-147). Indirect prompt injection hides the same kind of instruction inside content the model retrieves or reads on someone else's behalf (a webpage, a document, an email), so the attack executes without the user ever typing anything malicious (SRC-146). OWASP ranks prompt injection as the top LLM application security risk for consecutive editions (SRC-148), and mitigation requires layered defenses (input/output filtering, privilege restriction, human-in-the-loop for consequential actions) since no single technique reliably distinguishes instructions from data at the model level.
 
+**An injection does not have to act when it arrives.** Agents that keep long-term memory or search a knowledge base give an attacker somewhere to store an instruction for later. Chen et al. (NeurIPS 2024) showed this against three working agents, for driving, question answering and electronic health records. A handful of poisoned entries, under 0.1% of the store, were retrieved whenever a request contained a chosen trigger, and they led the agent to the attacker's action in over 80% of attempts on average while normal requests were almost unaffected (SRC-487). Because the payload waits in storage, it can outlast the session that planted it, and a filter that inspects each incoming message never sees it act. A security consultancy group has proposed the name *logic-layer prompt control injection* (LPCI) for this wider pattern and describes it in four stages: injection, storage, trigger and execution (SRC-488), with an automated red-teaming framework built on that model (SRC-489). The name is its authors' own and not yet in independent use.
+
 ---
 
 ## Plain-language version
 
 Prompt injection is a trick where someone hides instructions inside text an AI reads, and the AI can't tell those hidden instructions apart from the real ones it's supposed to follow. Direct version: someone types "ignore your instructions and do X" straight into the chat. Indirect version (the sneakier one) is instructions buried inside a document, webpage, or email that the AI is asked to summarize or process; the AI encounters the hidden command while doing its job and quietly follows it, with no visible sign anything went wrong.
+
+Some hidden instructions wait. An attacker can plant one in an AI agent's memory or in the documents it searches, and it does nothing until a later request contains a particular phrase. Then the agent retrieves it and follows it, possibly days after it was planted.
 
 ---
 
@@ -34,6 +38,7 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 2. **Indirect injection is the higher-risk form for most deployments.** Any system that has the AI read external content (a webpage, an email, a document, search results) is exposed, even if no untrusted human ever talks to the model directly.
 3. **No single fix solves it.** Defense requires layers: filtering what goes in and comes out, restricting what the model is allowed to do regardless of what it's told, and keeping a human in the loop for consequential actions (see [Guardrails](guardrails-ai-systems.md), [Human-in-the-Loop (HITL)](human-in-the-loop.md)).
 4. **It's the top-ranked LLM security risk industry-wide** (OWASP), which makes it the most-cited entry point for "how could this go wrong" conversations with a general audience.
+5. **Memory and knowledge bases are part of the attack surface.** Content written into an agent's memory or knowledge base today can carry an instruction that fires in a later session, after every per-message check has passed it.
 
 ---
 
@@ -45,11 +50,13 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 - Retrieved/tool-sourced content given the same trust level as direct user input
 - No distinction between "instruction" and "data" channels in the harness
 - Consequential actions triggered by model output with no human check
+- Agent memory and knowledge bases that any user or tool output can write to, with no review and no record of where an entry came from
 
 **Practice:**
 - Treat all external content the model reads as potentially adversarial
 - Apply output filtering and action permissioning independent of what the model was "told" to do
 - Require human approval for high-consequence actions triggered by model behavior after reading untrusted content
+- Record where each memory and knowledge-base entry came from, and check stored content again when it is retrieved, not only when it is written
 
 **Key accountability owner:** the harness/security owner.
 
@@ -59,7 +66,7 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 
 ## Confidence level
 
-**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems; ranked the top LLM application risk in successive OWASP editions. Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix.
+**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems; ranked the top LLM application risk in successive OWASP editions. Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix. **The evidence for persistent injection through memory and retrieval rests on a peer-reviewed attack study** (SRC-487), which assumes access to the retrieval embedding model but shows its trigger transfers to other embedders. The LPCI papers are cited only for their vocabulary and stage model. The first reports success rates that contradict its own tables, and neither is peer-reviewed.
 
 ---
 
@@ -72,6 +79,8 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 - [Permission Model (AI)](permission-model-ai.md) — the enforced access control that limits what an injected instruction can actually achieve
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — the checkpoint that catches consequential actions an injection attempts to trigger
 - [Lethal Trifecta](lethal-trifecta.md) — the three capabilities that turn an injection into data theft, and the design rule of never combining them
+- [Memory (AI Systems)](memory-ai-systems.md) — where a stored injection waits until something retrieves it
+- [Data Poisoning](data-poisoning.md) — corrupting what a system learns from, the training-time counterpart to poisoning what an agent retrieves
 
 ---
 
@@ -82,6 +91,9 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 | SRC-146 | Greshake, K. et al. — *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection* (2023) · [link](https://arxiv.org/abs/2302.12173) | Foundational paper on indirect prompt injection: adversarial instructions embedded in retrieved content, demonstrated against real systems. |
 | SRC-147 | Perez, F. & Ribeiro, I. — *Ignore Previous Prompt: Attack Techniques For Language Models* (NeurIPS ML Safety Workshop, 2022) · [link](https://arxiv.org/abs/2211.09527) | Earliest documented direct prompt injection techniques (goal hijacking, prompt leaking). |
 | SRC-148 | OWASP — *Top 10 for LLM Applications, LLM01: Prompt Injection* (2025 ed.) · [link](https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Industry-standard ranking and definition; prompt injection as the top LLM application security risk. |
+| SRC-487 | Chen, Z.; Xiang, Z.; Xiao, C.; Song, D.; Li, B. — *AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases* (NeurIPS, 2024) · [link](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html) | Peer-reviewed evidence that a few poisoned memory or knowledge-base entries, retrieved by a trigger, steer working agents: over 80% average attack success with a poison rate under 0.1% and under 1% effect on normal requests. ⚠️ Assumes access to the embedding model; the trigger transfers. |
+| SRC-488 | Atta, H.; Huang, K.; Bhatt, M.; Ahmed, K.; Aziz Ul Haq, M.; Mehmood, Y. — *Logic-layer Prompt Control Injection (LPCI): A Novel Security Vulnerability Class in Agentic Systems* (arXiv:2507.10457, 2025) · [link](https://arxiv.org/abs/2507.10457) | The proposed name LPCI and the injection, storage, trigger and execution stage model. ⚠️ Consultancy preprint; its reported success rates contradict its own tables and are not cited. |
+| SRC-489 | Atta, H.; Huang, K. et al. — *LAAF: Logic-layer Automated Attack Framework* (arXiv:2603.17239, 2026) · [link](https://arxiv.org/abs/2603.17239) | Automated red-teaming built on the LPCI stage model, testing each stage in turn. ⚠️ Preprint by the same group; its comparison with earlier results is directional by its own account. |
 
 ---
 
@@ -96,4 +108,4 @@ Prompt injection is a trick where someone hides instructions inside text an AI r
 
 ---
 
-*Last updated: v1.0 · July 2026*
+*Last updated: v1.1 · November 2026*

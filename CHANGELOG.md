@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.68 — November 2026
+
+**Two enrichments from four new sources. No new entries; count stays at 158.**
+
+- `prompt-injection` — v1.0 → **v1.1**
+- `ai-disclosure-attribution` — v1.1 → **v1.2**
+
+**An injected instruction can wait in an agent's memory.** *Prompt Injection* now covers payloads stored in an agent's long-term memory or knowledge base that act later, when a request contains a trigger. The evidence is a peer-reviewed attack study (Chen et al., AgentPoison, NeurIPS 2024): a few poisoned entries steered three working agents in over 80% of attempts on average while barely affecting normal requests. The entry notes the proposed name *logic-layer prompt control injection* (LPCI) and its four-stage model, and says plainly that the LPCI papers are preprints whose reported success rates are not relied on. New practice: record where each stored entry came from and check it again on retrieval.
+
+**When is content AI-generated enough to label?** *AI Disclosure & Attribution* now covers the regulatory version of its own question, drawing on Sekwenz (ECAF 2026). EU implementation separates generated content, modified content and minor assistance, but where those lines fall is still being written. The entry treats a label as a classification that can be wrong and so needs an explanation and a route to contest it, and adds a dated snapshot from the EU's platform transparency database in which labeling is a small share of reported actions on synthetic media.
+
 ## v1.67 — November 2026
 
 **Five enrichments from three new sources, and one source correction. No new entries; count stays at 158.**
