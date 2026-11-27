@@ -73,7 +73,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Retrieval-Augmented Generation (RAG)](../concepts/rag.md) | A technique that grounds model outputs in retrieved, verifiable information | ✅ v1.4 |
 | [Guardrails (AI Systems)](../concepts/guardrails-ai-systems.md) | Technical and policy constraints that prevent an AI system from producing outputs or taking actions outside defined boundaries | ✅ v1.1 |
 | [System Prompt](../concepts/system-prompt.md) | The behind-the-scenes instructions that set how an AI behaves before you interact with it. It is a soft control, not a hard boundary | ✅ v1.0 |
-| [Prompt Injection](../concepts/prompt-injection.md) | A trick where malicious instructions hidden in text the AI reads hijack its behavior. It is the top-ranked LLM application security risk | ✅ v1.0 |
+| [Prompt Injection](../concepts/prompt-injection.md) | A trick where malicious instructions hidden in text the AI reads hijack its behavior. It is the top-ranked LLM application security risk | ✅ v1.1 |
 | [Jailbreak](../concepts/jailbreak.md) | Bypassing a model's safety training through crafted prompts rather than a technical flaw, getting it to do what it was trained to refuse | ✅ v1.0 |
 | [Embeddings](../concepts/embeddings.md) | Turning text into coordinates so that similar meanings sit close together. It is the representation that makes semantic search work, and that carries the training data's biases as geometry | ✅ v1.0 |
 | [Sandboxing](../concepts/sandboxing.md) | Running an untrusted system inside a bounded environment so that what it can reach is limited by construction. It is the control that does not depend on predicting what it will try | ✅ v1.2 |
@@ -179,7 +179,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Model Card / System Card](../concepts/model-card-system-card.md) | The transparency artifact, a scoping document whose job is to say where *not* to use a model | ✅ v1.0 |
 | [Open Source AI](../concepts/open-source-ai.md) | A model release granting the freedoms to use, study, modify and share it. The defined standard requires data information, code and parameters, so a weights-only release does not meet it, however often the label is applied | ✅ v1.0 |
 | [Content Provenance & Watermarking (C2PA)](../concepts/content-provenance-watermarking.md) | Signed labels and invisible marks on generated content. A positive detection means something, and a negative one does not | ✅ v1.1 |
-| [AI Disclosure (Attribution)](../concepts/ai-disclosure-attribution.md) | Saying AI was used. It is a human practice, distinct from machine marking, and only one of them satisfies the law | ✅ v1.1 |
+| [AI Disclosure (Attribution)](../concepts/ai-disclosure-attribution.md) | Saying AI was used. It is a human practice, distinct from machine marking, and only one of them satisfies the law | ✅ v1.2 |
 | [Bluewashing](../concepts/bluewashing.md) | Responsible-AI claims with nothing behind them. The test is whether anything can constrain a decision | ✅ v1.0 |
 | [Fundamental Rights Impact Assessment (FRIA)](../concepts/fundamental-rights-impact-assessment.md) | A deployer's pre-launch assessment of who is affected and what recourse they have. It binds far fewer organizations than commonly claimed | ✅ v1.0 |
 | [Systemic Risk (AI)](../concepts/systemic-risk-ai.md) | A precise legal threshold for a few model providers, and an unregulated concentration risk carried by everyone else | ✅ v1.0 |
