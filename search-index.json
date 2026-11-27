@@ -3074,7 +3074,7 @@
         "Architecture",
         "Agents"
       ],
-      "version": "v1.5",
+      "version": "v1.6",
       "updated": "November 2026",
       "related": [
         "ai-agent",
@@ -3094,7 +3094,11 @@
         "SRC-103",
         "SRC-118",
         "SRC-354",
-        "SRC-486"
+        "SRC-486",
+        "SRC-493",
+        "SRC-494",
+        "SRC-495",
+        "SRC-496"
       ],
       "path": "concepts/harness-paradigm.md"
     },
