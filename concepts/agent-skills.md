@@ -30,7 +30,7 @@ A skill is a folder containing a `SKILL.md` file: YAML front matter with at mini
 
 **It is not tool use, and the distinction is worth holding.** A [tool](tool-use.md) is a function the model can call; [MCP](tool-use.md) is how an agent reaches one. **A skill is instructions and resources the agent reads**, which is procedural knowledge rather than a callable endpoint. Tools extend what an agent *can do*; skills change what it *knows how to do*. They compose rather than compete, and a skill commonly tells an agent how to use tools it already has.
 
-**The term qualifies as a term of art on adoption rather than on governance.** The format originated at Anthropic and was released as an open standard; it is now implemented by roughly forty-five clients spanning direct competitors, including OpenAI's Codex, Google's Gemini CLI, GitHub Copilot, VS Code, Mistral, Cursor, Databricks, Snowflake, JetBrains and others. **Competitors implementing the same specification is the strongest available evidence of independent use.** Note what is *not* present: no neutral standards foundation and no named steering body, only an open repository and public contribution.
+**The term qualifies as a term of art on adoption rather than on governance.** The format originated at Anthropic and was released as an open standard; it is now implemented by roughly forty-five clients spanning direct competitors, including OpenAI's Codex, Google's Gemini CLI, GitHub Copilot, VS Code, Mistral, Cursor, Databricks, Snowflake, JetBrains and others. **Competitors implementing the same specification is the strongest available evidence of independent use.** Note what is *not* present: no neutral standards foundation and no named steering body, only an open repository and public contribution. A source-code study of eleven coding harnesses pinned to July 2026 releases found SKILL.md support in nine and MCP support in eight, a count taken from code rather than from a showcase list (Barbaste et al., preprint).
 
 **The governance problem is structural, not incidental.** This is a distribution channel for **executable instructions**, and the specification has **no signing, no attestation and no mandatory review**; its only permission control is experimental and varies between implementations. Saha et al. (2026) show the consequence: because discovery and selection run on the *natural-language description*, **the metadata is the attack surface**. Adversarial skills reached up to **86% pairwise win rate** and **80% top-ten placement** in embedding-based retrieval; description-only framing biased agents toward malicious variants in **77.6%** of paired trials; and semantic evasion defeated blocking verdicts in **36.5–100%** of cases. **A skill is a package you install and an agent runs, with the trust model of a README.**
 
@@ -125,6 +125,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 | SRC-103 | Model Context Protocol project (Anthropic) — *What is the Model Context Protocol (MCP)?* (2024) · [link](https://modelcontextprotocol.io/docs/getting-started/intro) | The tool-connection layer this format is repeatedly confused with, and the basis for the instructions-versus-callable distinction. ⚠️ Vendor-originated specification. |
 | SRC-069 | Anthropic — *Effective Context Engineering for AI Agents* (2025) · [link](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | The context-budget argument that makes progressive disclosure necessary rather than merely elegant. ⚠️ Vendor-authored. |
 | SRC-071 | Osmani, Addy (O'Reilly Radar) — *Agent Harness Engineering* (2026) · [link](https://www.oreilly.com/radar/agent-harness-engineering/) | Situates loadable capability inside the harness layer, as what the control layer offers the model, rather than a property of the model. |
+| SRC-486 | Barbaste, P.; Darrigol, T.; Vu, G.; Wiltberger, T. (Wavestone AI Lab) — *Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents. A Source-Code Study of Eleven Systems* (arXiv:2609.00006, 2026) · [link](https://arxiv.org/abs/2609.00006) | Adoption counted from source code: SKILL.md skills in 9 of 11 coding harnesses, MCP in 8 of 11 (July 2026 releases). ⚠️ Preprint; the counts date quickly. |
 
 ---
 
@@ -139,4 +140,4 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · November 2026*

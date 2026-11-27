@@ -35,6 +35,8 @@ Two different mechanisms, routinely conflated, that answer two different questio
 
 **The honest position on effectiveness:** absence of a mark proves nothing. Metadata is strippable (a screenshot removes it), watermarks weaken under paraphrase, translation, cropping and re-encoding, and detection is provider-specific. **A positive detection is meaningful; a negative one is not.**
 
+**Judging one item and measuring a whole population are different uses.** Most criticism of watermarking assumes the first, asking whether a single piece of content is synthetic, where a statistical signal is easy to misread and a negative result says nothing. Susser, Thickstun and Vidan (AIES 2026) argue that the stronger use is the second. Applied across everything a provider generates, even a weak watermark can show how much synthetic content is reaching a platform, a journal or a classroom, much as wastewater testing tracks an infection across a city without testing each person. Statistical evidence suits that question, and it points to system-level responses such as platform policy rather than to accusations against individuals. Text carries a weaker signal than images or audio because word choice leaves less room to embed one, which makes the population-level use matter most for text.
+
 ---
 
 ## Plain-language version
@@ -60,6 +62,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 5. **Detection is provider-specific.** Each provider's watermark is read by its own detector. There is no universal "was this AI?" test, and there is unlikely to be one.
 6. **Marking is a machine obligation; disclosure is a human practice.** They answer different questions and a voluntary disclosure does not satisfy Art. 50.
 7. **Text is the hardest case.** Watermarks in language survive paraphrase and translation far less well than image watermarks survive re-encoding, and short text may carry no usable signal at all.
+8. **A weak watermark can still measure a trend.** One detection may be inconclusive, but the rate across many items can show how much synthetic content an ecosystem holds. Watermarks answer aggregate questions better than individual verdicts.
 
 ---
 
@@ -75,6 +78,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 - Deployer duties under Art. 50(4) unassigned, on the assumption the provider's marking covers them; the disclosure duty is the deployer's
 - The human-editorial-review carve-out for public-interest text claimed without a documented review actually happening
 - Provenance treated as a solved problem because a standard exists
+- A watermark score used as the deciding evidence against one person, such as a student or an author, with nobody able to explain its error rates
 
 **Practice:**
 - Preserve provenance through your own pipeline: test whether your CMS, image processing and CDN strip C2PA metadata, because many do by default
@@ -84,6 +88,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 - For received content, use provenance as one signal among several rather than as adjudication ([verification](verification.md))
 - Version-pin any claim you make about the standard; C2PA moves quickly and quoted text dates
 - Keep marking and AI disclosure as separate line items with separate owners, since only one is a legal obligation
+- Where you can detect marks, track the detected rate across your content over time, since that trend is more reliable than any single verdict
 
 **Key accountability owner:** for generated content, whoever owns the publishing pipeline, because the failure is usually stripping in transit rather than a mark never applied. The Art. 50(4) deployer disclosure duty needs its own named owner and does not transfer to the model provider.
 
@@ -93,7 +98,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 
 ## Confidence level
 
-**High on the mechanism and the obligation, low on effectiveness in the wild.** The specification is normative and quotable, and Art. 50 is binding text. **What is not settled is whether any of it works at population scale**: strip rates through real distribution pipelines are not well measured publicly, text watermarking robustness under paraphrase and translation is an active research problem rather than a solved one, and adoption is partial across platforms and camera vendors. **Treat provenance as raising the cost of undetected manipulation, not as establishing authenticity**, and note that C2PA versions rapidly, so quoted specification text should be re-checked rather than assumed current.
+**High on the mechanism and the obligation, low on effectiveness in the wild.** The specification is normative and quotable, and Art. 50 is binding text. **What is not settled is whether any of it works at population scale**: strip rates through real distribution pipelines are not well measured publicly, text watermarking robustness under paraphrase and translation is an active research problem rather than a solved one, and adoption is partial across platforms and camera vendors. **Treat provenance as raising the cost of undetected manipulation, not as establishing authenticity**, and note that C2PA versions rapidly, so quoted specification text should be re-checked rather than assumed current. **The case for population-level use is an argument rather than a measured result.** No public study yet shows ecosystem-level watermark measurement working in practice.
 
 ---
 
@@ -123,6 +128,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 | SRC-198 | Longpre, S.; Mahari, R.; Chen, A.; et al. — *The Data Provenance Initiative* (2023) · [link](https://arxiv.org/abs/2310.16787) | The empirical prior on provenance metadata surviving real-world handling: it mostly does not, once content passes through aggregation and re-hosting. |
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The surrounding transparency architecture, and the deployer/provider split that determines who owns which duty. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places content authenticity inside a measurable risk lifecycle rather than treating a standard's existence as a control. |
+| SRC-485 | Susser, D.; Thickstun, J.; Vidan, G. — *From Forensics to Ecosystems: Rethinking Watermarks for Generative AI Oversight* (Proceedings of AIES 9(4), 2026) · [link](https://doi.org/10.1609/aies.v9i4.43324) | The distinction between forensic use (judging one item) and ecosystem use (measuring how much synthetic content a population holds), the wastewater analogy, and why weak text watermarks still serve the second. An argument paper, not an empirical study. |
 
 ---
 
@@ -137,4 +143,4 @@ Two things are worth understanding about what they can actually tell you. A vali
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · November 2026*

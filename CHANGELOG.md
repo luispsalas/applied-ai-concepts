@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.67 — November 2026
+
+**Five enrichments from three new sources, and one source correction. No new entries; count stays at 158.**
+
+- `model-version-update` — v1.0 → **v1.1**
+- `content-provenance-watermarking` — v1.0 → **v1.1**
+- `harness-paradigm` — v1.4 → **v1.5**
+- `agent-skills` — v1.0 → **v1.1**
+- `rag` — v1.3 → **v1.4**
+
+**A pinned model name is not proof of what is served.** *Model Version & Update* now draws on a 2026 audit of nine API providers and seven hosting services (Abraham and Bucknall, AIES 2026). Every provider exposes versioned identifiers, but none lets an outside party confirm that the model answering a call is the one its safety documentation describes, and six of the nine restrict benchmarking in their terms of service. The entry adds the authors' three triggers for when a change should prompt re-evaluation, documentation or disclosure, and a warning that hosting services can serve the same model name with different filters or precision.
+
+**Watermarks can measure a population even where they cannot judge an item.** *Content Provenance & Watermarking* now separates two uses, following Susser, Thickstun and Vidan (AIES 2026). Deciding whether one piece of content is synthetic is where the familiar weaknesses bite. Measuring how much synthetic content a platform or field holds suits statistical evidence, even from weak text watermarks. The entry labels this as an argument that has not yet been tested in practice.
+
+**The harness has a measured anatomy.** *Harness Paradigm* now cites a source-code study of eleven coding agents (Barbaste et al., 2026, preprint) that found the same seven subsystems in all of them, no general-purpose agent framework and no vector retrieval over code. *Agent Skills* adds the study's adoption count from code (skills in nine systems, MCP in eight), and *Retrieval-Augmented Generation* adds the retrieval finding as a scope limit that applies to code, not to prose knowledge bases.
+
+**Correction: SRC-019 has one author and is not peer-reviewed.** *Architectural Design Decisions in AI Agent Harnesses* was listed as "Multiple authors" and described as peer-reviewed grounding. arXiv lists a single author, Hu Wei, and no journal publication. The citation is corrected in *Harness Paradigm* and the governance notes, and the confidence section now calls both academic sources preprints.
+
 ## v1.66 — November 2026
 
 **Two enrichments from one textbook. No new entries; count stays at 158.**

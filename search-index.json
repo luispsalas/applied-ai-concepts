@@ -236,8 +236,8 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "agent-hooks",
         "ai-agent",
@@ -255,7 +255,8 @@
         "SRC-071",
         "SRC-103",
         "SRC-268",
-        "SRC-269"
+        "SRC-269",
+        "SRC-486"
       ],
       "path": "concepts/agent-skills.md"
     },
@@ -1404,8 +1405,8 @@
         "Security",
         "Ethics"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "ai-disclosure-attribution",
         "ai-literacy",
@@ -1425,7 +1426,8 @@
         "SRC-129",
         "SRC-198",
         "SRC-204",
-        "SRC-205"
+        "SRC-205",
+        "SRC-485"
       ],
       "path": "concepts/content-provenance-watermarking.md"
     },
@@ -3071,8 +3073,8 @@
         "Architecture",
         "Agents"
       ],
-      "version": "v1.4",
-      "updated": "September 2026",
+      "version": "v1.5",
+      "updated": "November 2026",
       "related": [
         "ai-agent",
         "context-engineering",
@@ -3090,7 +3092,8 @@
         "SRC-071",
         "SRC-103",
         "SRC-118",
-        "SRC-354"
+        "SRC-354",
+        "SRC-486"
       ],
       "path": "concepts/harness-paradigm.md"
     },
@@ -4093,8 +4096,8 @@
         "Evaluation",
         "Regulatory"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "ai-incident-reporting",
         "compliance-ai-systems",
@@ -4107,7 +4110,8 @@
         "observability",
         "operational-readiness-ai",
         "prompt-engineering",
-        "rlhf"
+        "rlhf",
+        "third-party-audit"
       ],
       "sources": [
         "SRC-001",
@@ -4115,7 +4119,8 @@
         "SRC-165",
         "SRC-166",
         "SRC-196",
-        "SRC-217"
+        "SRC-217",
+        "SRC-484"
       ],
       "path": "concepts/model-version-update.md"
     },
@@ -5476,7 +5481,7 @@
         "Architecture",
         "Data Governance"
       ],
-      "version": "v1.3",
+      "version": "v1.4",
       "updated": "November 2026",
       "related": [
         "context-engineering",
@@ -5494,7 +5499,8 @@
         "SRC-028",
         "SRC-052",
         "SRC-117",
-        "SRC-458"
+        "SRC-458",
+        "SRC-486"
       ],
       "path": "concepts/rag.md"
     },
