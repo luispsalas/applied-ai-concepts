@@ -65,12 +65,12 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 
 | Concept | One-line essence | Status |
 |---|---|---|
-| [Harness Paradigm](../concepts/harness-paradigm.md) | Intelligence and control are separate layers, and governance lives in the harness | ✅ v1.4 |
+| [Harness Paradigm](../concepts/harness-paradigm.md) | Intelligence and control are separate layers, and governance lives in the harness | ✅ v1.5 |
 | [AI Agent](../concepts/ai-agent.md) | A language model that doesn't just respond. It plans, acts, and iterates across multiple steps | ✅ v1.3 |
 | [Tool Use](../concepts/tool-use.md) | How an AI model acts on the world rather than just describing it, by calling external functions, APIs, and data sources | ✅ v1.1 |
 | [Multi-Agent Systems](../concepts/multi-agent-systems.md) | Multiple AI agents with different roles working together on a task, with coordination and division of labor instead of one model doing everything | ✅ v1.3 |
 | [Orchestration (AI Systems)](../concepts/orchestration-ai-systems.md) | The control layer deciding what runs and in what order, where the failures hide in the seams and look like success | ✅ v1.1 |
-| [Retrieval-Augmented Generation (RAG)](../concepts/rag.md) | A technique that grounds model outputs in retrieved, verifiable information | ✅ v1.3 |
+| [Retrieval-Augmented Generation (RAG)](../concepts/rag.md) | A technique that grounds model outputs in retrieved, verifiable information | ✅ v1.4 |
 | [Guardrails (AI Systems)](../concepts/guardrails-ai-systems.md) | Technical and policy constraints that prevent an AI system from producing outputs or taking actions outside defined boundaries | ✅ v1.1 |
 | [System Prompt](../concepts/system-prompt.md) | The behind-the-scenes instructions that set how an AI behaves before you interact with it. It is a soft control, not a hard boundary | ✅ v1.0 |
 | [Prompt Injection](../concepts/prompt-injection.md) | A trick where malicious instructions hidden in text the AI reads hijack its behavior. It is the top-ranked LLM application security risk | ✅ v1.0 |
@@ -80,7 +80,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Agent Interoperability (A2A)](../concepts/agent-interoperability-a2a.md) | Letting agents built by different parties discover and delegate to each other. It is the layer where accountability crosses an organizational boundary, usually before anyone has decided who holds it | ✅ v1.0 |
 | [Edge AI](../concepts/edge-ai.md) | Inference running on the device where the data is, not in a datacenter, which stops data leaving and simultaneously stops you seeing what happened | ✅ v1.0 |
 | [Agent Hooks](../concepts/agent-hooks.md) | The points where custom code runs during an agent's execution, and the question that decides whether a guardrail is a control or just a camera | ✅ v1.0 |
-| [Agent Skills](../concepts/agent-skills.md) | Folders of instructions an agent loads when it decides they are relevant. It is a cross-vendor standard whose discovery mechanism is also its attack surface | ✅ v1.0 |
+| [Agent Skills](../concepts/agent-skills.md) | Folders of instructions an agent loads when it decides they are relevant. It is a cross-vendor standard whose discovery mechanism is also its attack surface | ✅ v1.1 |
 | [AI Gateway](../concepts/ai-gateway.md) | One control point in front of every model provider. It is the only place organizational AI policy can actually be enforced, and the place every prompt now collects | ✅ v1.0 |
 | [Agentic Design Patterns](../concepts/agentic-design-patterns.md) | The named arrangements for splitting what a system decides at runtime from what is fixed in code, and each one puts the power to refuse somewhere different | ✅ v1.1 |
 | [Data Poisoning](../concepts/data-poisoning.md) | Corrupting what a model learns rather than what it is asked. It is an integrity attack on the training set that no amount of input filtering can reach | ✅ v1.1 |
@@ -146,7 +146,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Alignment (AI Systems)](../concepts/alignment-ai-systems.md) | Making a system's behavior match what was actually intended, and the prior question of whose intentions those are | ✅ v1.1 |
 | [Verification](../concepts/verification.md) | Checking this output against ground truth before trusting it, and the finding that people check least on the problems that most need it | ✅ v1.1 |
 | [Model/Data Drift](../concepts/model-data-drift.md) | The quiet decay of a deployed system as the world moves away from its training data. Nothing breaks, and accuracy just slides | ✅ v1.1 |
-| [Model Version & Update](../concepts/model-version-update.md) | The system you use today may not be the one you tested. Providers change models underneath you, and reliable behavior can shift without notice | ✅ v1.0 |
+| [Model Version & Update](../concepts/model-version-update.md) | The system you use today may not be the one you tested. Providers change models underneath you, and reliable behavior can shift without notice | ✅ v1.1 |
 | [Data Leakage (Model Evaluation)](../concepts/data-leakage-model-evaluation.md) | When information from the test set reaches the model during training, so measured performance describes an exam the model had already seen. It is the most common cause of results that do not survive deployment | ✅ v1.0 |
 | [LLM-as-Judge](../concepts/llm-as-judge.md) | Using one language model to grade another's output. It is the only way to evaluate at volume, with documented biases including a preference for its own writing | ✅ v1.3 |
 | [Recursive Self-Improvement](../concepts/recursive-self-improvement.md) | A system improving its own ability to improve, so gains compound. It is a sixty-year-old argument whose premises are now partly testable and largely unmet | ✅ v1.3 |
@@ -178,7 +178,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Shadow AI](../concepts/shadow-ai.md) | Unsanctioned AI use, invisible to the processes meant to govern it, and usually a signal about the sanctioned option | ✅ v1.0 |
 | [Model Card / System Card](../concepts/model-card-system-card.md) | The transparency artifact, a scoping document whose job is to say where *not* to use a model | ✅ v1.0 |
 | [Open Source AI](../concepts/open-source-ai.md) | A model release granting the freedoms to use, study, modify and share it. The defined standard requires data information, code and parameters, so a weights-only release does not meet it, however often the label is applied | ✅ v1.0 |
-| [Content Provenance & Watermarking (C2PA)](../concepts/content-provenance-watermarking.md) | Signed labels and invisible marks on generated content. A positive detection means something, and a negative one does not | ✅ v1.0 |
+| [Content Provenance & Watermarking (C2PA)](../concepts/content-provenance-watermarking.md) | Signed labels and invisible marks on generated content. A positive detection means something, and a negative one does not | ✅ v1.1 |
 | [AI Disclosure (Attribution)](../concepts/ai-disclosure-attribution.md) | Saying AI was used. It is a human practice, distinct from machine marking, and only one of them satisfies the law | ✅ v1.1 |
 | [Bluewashing](../concepts/bluewashing.md) | Responsible-AI claims with nothing behind them. The test is whether anything can constrain a decision | ✅ v1.0 |
 | [Fundamental Rights Impact Assessment (FRIA)](../concepts/fundamental-rights-impact-assessment.md) | A deployer's pre-launch assessment of who is affected and what recourse they have. It binds far fewer organizations than commonly claimed | ✅ v1.0 |

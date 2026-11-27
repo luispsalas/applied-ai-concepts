@@ -34,6 +34,8 @@ A structural limitation that compounds both: **temporal ranking blindness**. Vec
 
 **When the knowledge base is small, retrieval can be skipped.** Chan et al. (WWW Companion '25) propose **cache-augmented generation (CAG)**: load all the relevant documents into a long-context model in advance, compute the model's internal state for them once (its key-value cache), and answer every question from that cached state with no retrieval step. The approach is meant for knowledge sources *"of limited, manageable size"*, and the authors state that it *"becomes impractical for significantly larger datasets."* On two question-answering benchmarks with an 8-billion-parameter model, it removed retrieval time and scored highest in most of their comparisons against sparse and dense retrieval. They also suggest hybrids that preload a core of documents and retrieve only for edge cases. The trade-off moves rather than disappears. CAG avoids retrieval errors, but it depends on the model using everything in a long context equally well, which is not guaranteed ([context rot](context-rot.md)).
 
+**The coding agents studied so far skip vector retrieval.** In a source-code study of eleven coding harnesses (Barbaste et al., 2026, preprint), none retrieved code with vector embeddings. All used exact text search, syntax-aware parsing, file patterns and Markdown context files instead. That finding is about code, where names and structure are exact, and it does not carry over to knowledge bases of prose.
+
 The acronym is sometimes expanded as *context-augmented generation*. That form has no settled meaning in the literature, so this wiki uses the cache-augmented sense.
 
 ---
@@ -111,6 +113,7 @@ Five things practitioners need to understand:
 | SRC-052 | Karunakaran Ponon, Nidhin (Towards Data Science) — *How to Build an Efficient Knowledge Base for AI Models* (2026) · [link](https://towardsdatascience.com/how-to-build-an-efficient-knowledge-base-for-ai-models/) | Access controls on retrieved content and RAG as a data access layer: documents role-based access control applied at the chunk level and metadata-driven retrieval, so the knowledge base is a governed access surface, not a passive store. |
 | SRC-025 | DAMA International — *DAMA-DMBOK* (2nd ed., 2017) · [link](https://www.dama.org/cpages/body-of-knowledge) | Knowledge base as a governed data asset: standard data-governance treatment (ownership, quality, access) applies to the retrieval corpus, framing RAG content as a managed asset subject to the same controls as any data store. |
 | SRC-458 | Chan, B.J.; Chen, C.-T.; Cheng, J.-H.; Huang, H.-H. — *Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks* (WWW Companion '25, short paper) · [link](https://arxiv.org/abs/2412.15605) | Cache-augmented generation: preload a limited, manageable knowledge base into a long-context model and cache its key-value state, answering without retrieval. On SQuAD and HotPotQA with Llama 3.1 8B, removed retrieval time and scored highest by BERTScore in most comparisons; impractical for significantly larger datasets; suggests preload-plus-retrieval hybrids. |
+| SRC-486 | Barbaste, P.; Darrigol, T.; Vu, G.; Wiltberger, T. (Wavestone AI Lab) — *Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents. A Source-Code Study of Eleven Systems* (arXiv:2609.00006, 2026) · [link](https://arxiv.org/abs/2609.00006) | Scope limit: none of eleven coding harnesses retrieves code with vector embeddings (July 2026 releases). ⚠️ Preprint; about code, not prose knowledge bases. |
 | SRC-117 | Shi, Kezhan — *10 Common RAG Mistakes We Keep Seeing in Production* (Towards Data Science, 2026) · [link](https://towardsdatascience.com/10-common-rag-mistakes-we-keep-seeing-in-production/) | Production failure taxonomy across four components: document parsing, question interpretation, retrieval mechanisms, and answer generation. Key argument: parsing correctness precedes parameter tuning; structured, typed data flows outperform embedding-only approaches. Grounds the AI literacy note that retrieval is not search, and the governance note that the knowledge base is a governed asset, not a passive store. |
 
 ---
@@ -126,4 +129,4 @@ Five things practitioners need to understand:
 
 ---
 
-*Last updated: v1.3 · November 2026*
+*Last updated: v1.4 · November 2026*

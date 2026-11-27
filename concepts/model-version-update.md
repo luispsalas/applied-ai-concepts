@@ -36,6 +36,10 @@ Only the first is what most people mean by "a new model," and all three reach yo
 
 **Pinning helps and does not solve it.** Most providers offer dated snapshots, which is the single most effective control here, but snapshots are **deprecated on a schedule**, so pinning converts an unannounced behavior change into a scheduled migration. That is a much better problem, and it is still a problem you have to staff.
 
+**A pinned name is still not proof of what is served.** A 2026 audit of nine API providers and seven hosting services found that every provider exposes dated or versioned identifiers, yet only two publish which dated snapshot a convenience alias currently points to. One stable identifier pointed at ten successive releases over nineteen months. No provider in the sample let an outside party confirm that the model answering an API call is the one its safety documentation describes, and none tied its content policy to a specific version. Six of the nine restrict benchmarking or competitive testing in their terms of service, which limits outside checking. Hosting services add another layer, serving the same model name with different content filters, numerical precision or retirement dates (Abraham and Bucknall, AIES 2026).
+
+The authors propose replacing vague "material change" language with three triggers. A capability shift beyond a set threshold requires re-evaluation, measurable behavioral drift requires updated documentation, and a change to system prompts, classifiers, retrieval, routing or tools requires disclosure.
+
 **Why this is a governance entry and not an ops note:** every assurance you hold (the [evaluation](evaluation.md) you ran, the [model card](model-card-system-card.md) you read, the [FRIA](fundamental-rights-impact-assessment.md) or impact assessment you filed, the [red team](red-teaming.md) exercise you commissioned) was performed against a specific model state. **A provider update silently invalidates all of them**, and nothing in the change notification is addressed to your compliance file.
 
 ---
@@ -61,6 +65,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 5. **Your evaluation has an expiry date.** Every test result is scoped to a model state. This is the single most under-appreciated consequence.
 6. **Pinning trades a surprise for a deadline.** Snapshots are deprecated. Pin anyway, because a scheduled migration is a far better problem than a silent change.
 7. **Prompts are version-coupled.** Prompt engineering tuned against one version is an undocumented dependency on it, and it degrades quietly rather than failing loudly.
+8. **The model name in an API response is the provider's word.** No provider in a 2026 audit offered a way to check that the model serving you is the one its safety report describes. A dated identifier narrows the question and does not close it.
 
 ---
 
@@ -76,6 +81,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 - Prompts tuned against a version that is going away, with the coupling undocumented
 - Fine-tuned adapters built on a base that gets updated, invalidating their evaluation ([fine-tuning](fine-tuning.md))
 - No canary or regression set that would detect a behavior shift before users do
+- A provider's safety report treated as describing your deployment when it names only a model family, or when you reach the model through a hosting service that applies its own filters or precision
 
 **Practice:**
 - **Pin to dated snapshots wherever the provider offers them**, and track deprecation dates as scheduled work with an owner
@@ -84,6 +90,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 - Treat a version change as a change requiring re-assessment, not a configuration edit, and say explicitly which assurances it invalidates
 - Distinguish model change from data drift when diagnosing: check the version first, since it is a one-line check and the other is an investigation
 - Subscribe compliance and risk owners to provider deprecation channels, not just engineering
+- When you reach a model through a hosting service, ask which filters, precision and retirement dates it applies, since the same model name can behave differently there than at the original provider
 - Where a system is high-risk, make version change an approval gate rather than a notification
 
 **Key accountability owner:** the system owner for the pin and the regression set; **jointly with whoever holds the compliance artifacts**, because the failure mode is a technically-managed update silently invalidating a governance record nobody re-checked.
@@ -94,7 +101,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 
 ## Confidence level
 
-**High on the phenomenon, deliberately cautious on the measurements.** That hosted model behavior changes across versions is directly measured and uncontested, and the opacity of update schedules is a matter of record. **The specific figures should not be carried forward:** they describe two 2023 snapshots of one vendor, the study is a preprint that drew substantial methodological discussion, and the behavior-versus-capability distinction is doing real work in interpreting it. This entry cites the result for *that behavior changes unannounced*, never as a claim about any current model's quality. Provider practice on snapshots and deprecation windows also varies and changes; verify against current documentation rather than assuming.
+**High on the phenomenon, deliberately cautious on the measurements.** That hosted model behavior changes across versions is directly measured and uncontested, and the opacity of update schedules is a matter of record. **The specific figures should not be carried forward:** they describe two 2023 snapshots of one vendor, the study is a preprint that drew substantial methodological discussion, and the behavior-versus-capability distinction is doing real work in interpreting it. This entry cites the result for *that behavior changes unannounced*, never as a claim about any current model's quality. Provider practice on snapshots and deprecation windows also varies and changes; verify against current documentation rather than assuming. The 2026 provider audit is peer-reviewed but was scored by a single rater at one point in time, and provider documentation changes often, so cite its pattern (identifiers exist, binding them to evaluations does not) rather than any one provider's score.
 
 ---
 
@@ -112,6 +119,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 - [Observability (AI Systems)](observability.md) — a regression set is the detection mechanism
 - [Local LLMs](local-llms.md) — self-hosting removes the surprise and hands you the update decision, including never
 - [AI Incident (Reporting)](ai-incident-reporting.md) — where a behavior change that caused harm gets recorded
+- [Third-Party Audit](third-party-audit.md) — outside verification, which provider terms of service can restrict
 
 ---
 
@@ -125,6 +133,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | Why a version change matters to the compliance file: obligations attach to a system as assessed, not to a product name. |
 | SRC-166 | Sculley, D.; Holt, G.; Golovin, D. et al. (Google) — *Hidden Technical Debt in Machine Learning Systems* (NeurIPS, 2015) · [link](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems) | Undeclared dependencies as an ML-specific debt, and a prompt tuned to a version is exactly that. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Treats a material change in the system as triggering re-assessment rather than as maintenance. |
+| SRC-484 | Abraham, S.; Bucknall, B. — *Silent Updates: Measuring and Closing the Post-Deployment Disclosure Gap* (Proceedings of AIES 9(1), 2026) · [link](https://doi.org/10.1609/aies.v9i1.43123) | A scorecard of post-deployment disclosure across nine API providers and seven hosting services: identifiers are universal, but no provider lets an outsider bind a served model to its evaluation, none version-binds content policy, and six of nine restrict benchmarking. Source of the alias, hosting and trigger points. ⚠️ Single rater, point-in-time scores. |
 
 ---
 
@@ -139,4 +148,4 @@ The practical point is not that updates are bad. It is that **your testing has a
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · November 2026*
