@@ -30,7 +30,7 @@ It is best read along a continuum rather than as a binary. At one end, a system 
 
 **Agency and the [permission model](permission-model-ai.md) are the same subject from two directions.** Agency is the policy question of how much autonomy this system *should* have, given the stakes. The permission model is the enforcement of what the system technically *can* do. When these diverge, the permission model wins, because it is the one the system actually obeys.
 
-**In EU law this is now prescriptive for high-risk systems.** Article 14 of the AI Act requires that such systems be designed so they "can be effectively overseen by natural persons during the period in which they are in use," and enumerates what the assigned person must be *enabled* to do, including to "decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output," and to "intervene ... or interrupt the system through a 'stop' button or a similar procedure that allows the system to come to a halt in a safe state." Notably, the same article requires that the person remain aware of the tendency toward [automation bias](automation-bias.md), an unusual case of a human-factors finding written into a statute.
+**In EU law this becomes prescriptive for high-risk systems.** Since the 2026 amendment known as the Digital Omnibus, the AI Act's high-risk rules apply from 2 December 2027 for systems listed in Annex III and from 2 August 2028 for those covered by Annex I. Article 14 of the AI Act requires that such systems be designed so they "can be effectively overseen by natural persons during the period in which they are in use," and enumerates what the assigned person must be *enabled* to do, including to "decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output," and to "intervene ... or interrupt the system through a 'stop' button or a similar procedure that allows the system to come to a halt in a safe state." Notably, the same article requires that the person remain aware of the tendency toward [automation bias](automation-bias.md), an unusual case of a human-factors finding written into a statute.
 
 **Autonomy is not accountability.** Granting a system wide agency delegates the *action*, never the answerability for it. There is no level of autonomy at which responsibility transfers to the system (see [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) and [Accountability](accountability-ai-systems.md)).
 
@@ -120,6 +120,7 @@ That is the useful reframe: agency is not something a system *has*, it is someth
 | SRC-133 | ISO/IEC JTC 1/SC 42 — *ISO/IEC 22989:2022 — Artificial intelligence concepts and terminology* · [link](https://www.iso.org/standard/74296.html) | Standardized vocabulary for autonomy and system classification. ⚠️ Paywalled; metadata and definitions verified via secondary sources, so do not quote clause text without the standard in hand. |
 | SRC-134 | OECD — *Framework for the Classification of AI Systems* (2022) · [link](https://www.oecd.org/en/publications/oecd-framework-for-the-classification-of-ai-systems_cb6d9eca-en.html) | Autonomy as one dimension of a system's risk profile rather than a standalone property, in an intergovernmental classification scheme. ⚠️ `oecd.org` returns 4xx to automated clients; reachable in a browser. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places scope-of-action decisions inside a govern/map/measure/manage lifecycle rather than treating autonomy as a deployment detail. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Moved the application of Art. 14 and the other high-risk requirements to 2 December 2027 (Annex III) and 2 August 2028 (Annex I); Art. 14 itself was not changed. |
 
 ---
 
@@ -134,4 +135,4 @@ That is the useful reframe: agency is not something a system *has*, it is someth
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · November 2026*

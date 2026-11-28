@@ -65,7 +65,7 @@ Three things practitioners need to understand:
 
 **Watch for:**
 - Compliance documented in policy but not operationalized in practice: ethics principles that do not change procurement criteria, deployment decisions, or monitoring design
-- Compliance treated as static: regulations are in force and actively revised; a compliance posture assessed in 2023 requires reassessment against 2025 and 2026 obligations (EU AI Act high-risk provisions are phasing in)
+- Compliance treated as static: regulations are in force and actively revised; a compliance posture assessed in 2023 needs reassessing as obligations arrive and move. The EU AI Act's high-risk provisions were due in 2026 and 2027 and, after the 2026 Digital Omnibus amendment, now apply from 2 December 2027 (Annex III systems) and 2 August 2028 (Annex I systems)
 - Scope assumed rather than read: a sector framework treated as covering generative or agentic AI when its text excludes them, as US bank model risk guidance (SR 26-2) explicitly does, or a citation to guidance that has since been superseded
 - Compliance theater in HITL: oversight required by policy but performed by reviewers who lack the information, authority, or recourse path to act on what they see, which gives the form of oversight without the substance
 
@@ -105,6 +105,7 @@ Three things practitioners need to understand:
 | SRC-129 | European Parliament — *EU Artificial Intelligence Act* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | Primary compliance framework: risk-tiered obligations, conformity assessments, prohibited practices, mandatory logging and transparency requirements. The binding regulatory reference for EU-market AI deployment. |
 | SRC-001 | NIST — *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023) · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Voluntary compliance framework: Govern/Map/Measure/Manage functions as a structured approach to AI risk and compliance posture; widely referenced in public sector procurement and risk management. |
 | SRC-368 | Board of Governors of the Federal Reserve System; OCC; FDIC — *SR 26-2: Revised Guidance on Model Risk Management* (2026) · [link](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) | The current US bank model risk management guidance, which supersedes and replaces SR 11-7 (2011). Grounds the scope point: generative and agentic AI models are stated to be outside the guidance, which applies to traditional statistical and quantitative models and non-generative, non-agentic AI. ⚠️ Supervisory guidance, not a regulation; most relevant to banking organizations with over $30 billion in total assets. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Moved the AI Act's high-risk dates to 2 December 2027 and 2 August 2028, the example of obligations moving after publication. |
 
 ---
 
@@ -119,4 +120,4 @@ Three things practitioners need to understand:
 
 ---
 
-*Last updated: v1.1 · September 2026*
+*Last updated: v1.2 · November 2026*

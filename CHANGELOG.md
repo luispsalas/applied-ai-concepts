@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.71 — November 2026
+
+**Six corrections after an amendment to the EU AI Act. No new entries; count stays at 158.**
+
+- `data-provenance-lineage` — v1.1 → **v1.2**
+- `agency-ai-systems` — v1.0 → **v1.1**
+- `compliance-ai-systems` — v1.1 → **v1.2**
+- `fundamental-rights-impact-assessment` — v1.0 → **v1.1**
+- `content-provenance-watermarking` — v1.1 → **v1.2**
+- `ai-incident-reporting` — v1.2 → **v1.3**
+
+**Correction: the AI Act's high-risk rules start later than these entries said.** Regulation (EU) 2026/1744, the Digital Omnibus on AI, in force since 27 July 2026, moved the high-risk requirements and obligations to 2 December 2027 for systems listed in Annex III and 2 August 2028 for those covered by Annex I. *Data Provenance & Lineage* and *Agency (AI Systems)* described the data-governance and human-oversight duties as already binding, and *Compliance (AI Systems)* named the old dates. All three now give the new ones. *AI Incident (Reporting)* adds that its reporting deadlines cover systems classified as high-risk under rules that now start on those dates. The provisions the entries quote, Art. 10(2), 10(3), 14 and 73, were not changed.
+
+**Correction: how a fundamental rights impact assessment relates to a DPIA.** The amendment rewrote Art. 27(4). A deployer may now cross-reference an existing data protection impact assessment or include parts of it. *Fundamental Rights Impact Assessment* quotes the new wording and gives the obligation's start date, 2 December 2027.
+
+**A grace period for marking.** *Content Provenance & Watermarking* now notes that generative systems already on the market before 2 August 2026 have until 2 December 2026 to meet the machine-readable marking duty.
+
 ## v1.70 — November 2026
 
 **One correction of credit, from four new sources. No new entries; count stays at 158.**
