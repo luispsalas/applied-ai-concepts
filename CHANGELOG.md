@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.72 — November 2026
+
+**The manifesto is published. No new entries; count stays at 158.**
+
+**[Understand, Design, Govern](MANIFESTO.md)** states what this wiki argues for. It sets out eight theses in three parts. *Understand* covers literacy as a control, naming what kind of claim you make, and sources over authority. *Design* covers context as leverage, governance built into the system, and synthesis over accumulation. *Govern* covers named accountability and declaring how AI was used. It then lists eleven governance assets an AI governance function should hold, from an inventory of systems to an AI literacy record. For each asset it names the service levels an organization must decide, with figures only where a law sets them. It closes with an open question on shared context between AI systems and a conditional leaning toward caution. The README's design principles are the short form of four of the theses and now link to it. It is a working draft, version 0.2, and each later version will say what changed.
+
 ## v1.71 — November 2026
 
 **Six corrections after an amendment to the EU AI Act. No new entries; count stays at 158.**

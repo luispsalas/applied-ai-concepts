@@ -86,7 +86,7 @@ The search data is also published as [`search-index.json`](search-index.json) fo
 
 **Entry structure.** One-line essence · technical definition · plain-language version · AI literacy notes · governance notes · confidence level · sources.
 
-**Design principles.** [Persistent synthesis](concepts/persistent-synthesis.md) over retrieval: new sources are merged into existing entries, and conflicts are resolved or documented. [Context as leverage](concepts/context-engineering.md): what a model is given bounds what it can do. [Governance lives in the design](concepts/harness-paradigm.md): control belongs in the system around the model. Explicit over implicit: confidence and gaps are stated, not hidden.
+**Design principles.** [Persistent synthesis](concepts/persistent-synthesis.md) over retrieval: new sources are merged into existing entries, and conflicts are resolved or documented. [Context as leverage](concepts/context-engineering.md): what a model is given bounds what it can do. [Governance lives in the design](concepts/harness-paradigm.md): control belongs in the system around the model. Explicit over implicit: confidence and gaps are stated, not hidden. → [Manifesto: Understand, Design, Govern](MANIFESTO.md)
 
 ---
 
@@ -116,4 +116,4 @@ Made by a human working with AI models, and declared stage by stage (conception,
 
 ---
 
-**Status:** Phase 2 — 158 concepts across 8 categories, cross-linked, with a glossary and search. Each entry carries its own version; history is in the [CHANGELOG](CHANGELOG.md). Planned next: audience-specific rendering and a manifesto.
+**Status:** Phase 2 — 158 concepts across 8 categories, cross-linked, with a glossary and search. Each entry carries its own version; history is in the [CHANGELOG](CHANGELOG.md). Planned next: audience-specific rendering.
