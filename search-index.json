@@ -100,8 +100,8 @@
         "Regulatory",
         "Security"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
         "ai-agent",
@@ -124,7 +124,8 @@
         "SRC-107",
         "SRC-133",
         "SRC-134",
-        "SRC-192"
+        "SRC-192",
+        "SRC-497"
       ],
       "path": "concepts/agency-ai-systems.md"
     },
@@ -542,8 +543,8 @@
         "Regulatory",
         "Safety"
       ],
-      "version": "v1.2",
-      "updated": "September 2026",
+      "version": "v1.3",
+      "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
         "ai-governance",
@@ -563,7 +564,8 @@
         "SRC-164",
         "SRC-264",
         "SRC-265",
-        "SRC-379"
+        "SRC-379",
+        "SRC-497"
       ],
       "path": "concepts/ai-incident-reporting.md"
     },
@@ -1244,8 +1246,8 @@
         "Regulatory",
         "Data Governance"
       ],
-      "version": "v1.1",
-      "updated": "September 2026",
+      "version": "v1.2",
+      "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
         "ai-governance",
@@ -1258,7 +1260,8 @@
         "SRC-108",
         "SRC-109",
         "SRC-129",
-        "SRC-368"
+        "SRC-368",
+        "SRC-497"
       ],
       "path": "concepts/compliance-ai-systems.md"
     },
@@ -1406,7 +1409,7 @@
         "Security",
         "Ethics"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "November 2026",
       "related": [
         "ai-disclosure-attribution",
@@ -1428,7 +1431,8 @@
         "SRC-198",
         "SRC-204",
         "SRC-205",
-        "SRC-485"
+        "SRC-485",
+        "SRC-497"
       ],
       "path": "concepts/content-provenance-watermarking.md"
     },
@@ -2074,8 +2078,8 @@
         "Data Governance",
         "Regulatory"
       ],
-      "version": "v1.1",
-      "updated": "August 2026",
+      "version": "v1.2",
+      "updated": "November 2026",
       "related": [
         "audit-trail-ai",
         "bias-ai-systems",
@@ -2098,7 +2102,8 @@
         "SRC-039",
         "SRC-197",
         "SRC-198",
-        "SRC-199"
+        "SRC-199",
+        "SRC-497"
       ],
       "path": "concepts/data-provenance-lineage.md"
     },
@@ -2871,8 +2876,8 @@
         "Regulatory",
         "Ethics"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
         "agency-ai-systems",
@@ -2893,7 +2898,8 @@
         "SRC-109",
         "SRC-121",
         "SRC-129",
-        "SRC-211"
+        "SRC-211",
+        "SRC-497"
       ],
       "path": "concepts/fundamental-rights-impact-assessment.md"
     },

@@ -20,7 +20,7 @@ A documented event where an AI system caused or nearly caused harm, with a growi
 
 An **AI incident** is an event, circumstance, or series of events where the development, use, or malfunction of one or more AI systems directly or indirectly leads to actual harm, whether to a person's health, to the operation of critical infrastructure, to human rights or legally protected fundamental, labour and intellectual property rights, or to property, communities, or the environment. The intergovernmental definition deliberately separates this from an **AI hazard**: an event that is *potentially* harmful but where harm has not occurred. The distinction matters operationally, because near-misses are the cheapest evidence a system produces and are the first thing an informal process discards.
 
-Reporting is increasingly a legal duty rather than a discretionary practice. Under the EU AI Act, providers of high-risk AI systems must report serious incidents to the market surveillance authorities of the member states where the incident occurred, on tiered deadlines: **15 days** in the general case, **2 days** where the incident involves widespread infringement or serious and irreversible disruption of critical infrastructure, and **10 days** where a person has died. An incomplete initial report followed by a complete one is expressly permitted, because the obligation is to report promptly, not to wait for a finished investigation.
+Reporting is increasingly a legal duty rather than a discretionary practice. Under the EU AI Act, providers of high-risk AI systems must report serious incidents to the market surveillance authorities of the member states where the incident occurred, on tiered deadlines: **15 days** in the general case, **2 days** where the incident involves widespread infringement or serious and irreversible disruption of critical infrastructure, and **10 days** where a person has died. An incomplete initial report followed by a complete one is expressly permitted, because the obligation is to report promptly, not to wait for a finished investigation. The duty attaches to high-risk systems, and since the 2026 Digital Omnibus the rules that classify a system as high-risk apply from 2 December 2027 (Annex III) and 2 August 2028 (Annex I) (SRC-497).
 
 Beyond the regulatory duty sits a collective-memory argument, made by analogy to aviation: mature safety-critical sectors maintain shared incident databases so that a failure at one organization informs safety everywhere. AI has lacked that shared memory, so organizations repeat each other's failures. Public catalogs, such as the AI Incident Database and the OECD's AI Incidents Monitor built on the definition above, exist to close that gap.
 
@@ -120,6 +120,7 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 | SRC-164 | McGregor, Sean — *Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database* (AAAI, 2021) · [link](https://ojs.aaai.org/index.php/AAAI/article/view/17817) | The aviation analogy and the collective-memory argument for cataloging incidents publicly. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places incident response inside a recognized risk-management lifecycle rather than treating it as an ad-hoc reaction. |
 | SRC-130 | European Parliament / Council of the EU — *EU AI Act, Article 12: Record-keeping* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The logging obligation that makes incident reconstruction possible; the two duties are designed to work together. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Moved the start of the high-risk classification rules, which decide which systems the Art. 73 deadlines cover, to 2 December 2027 and 2 August 2028; Art. 73 itself was not changed. |
 
 ---
 
@@ -134,4 +135,4 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 
 ---
 
-*Last updated: v1.2 · September 2026*
+*Last updated: v1.3 · November 2026*

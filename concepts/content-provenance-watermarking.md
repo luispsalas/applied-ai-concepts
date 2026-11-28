@@ -29,7 +29,7 @@ Two different mechanisms, routinely conflated, that answer two different questio
 
 **The limit that governs how the whole thing should be used, stated by the specification itself:** C2PA *"SHOULD NOT provide value judgments about whether a given set of provenance data is 'good' or 'bad,' merely whether the assertions... can be validated as associated with the underlying asset."* **Validation establishes integrity and attribution. It never establishes that the content is true.** A perfectly signed manifest can accompany a staged photograph, a misleading edit, or an accurate caption on a false premise.
 
-**It is now a legal obligation, not an industry initiative.** EU AI Act Art. 50(2) requires providers of systems generating synthetic audio, image, video or text to mark outputs *"in a machine-readable format and detectable as artificially generated or manipulated,"* with solutions that are effective, interoperable, robust and reliable. Art. 50(4) adds a deployer duty to disclose deepfakes (narrowed for artistic, creative and satirical work) and a duty for AI-generated text published on matters of public interest **unless it underwent human editorial review**.
+**It is now a legal obligation, not an industry initiative.** The AI Act's transparency duties apply from 2 August 2026, and systems already on the market before that date have until 2 December 2026 to meet the marking duty (Art. 111(4), added in 2026, SRC-497). EU AI Act Art. 50(2) requires providers of systems generating synthetic audio, image, video or text to mark outputs *"in a machine-readable format and detectable as artificially generated or manipulated,"* with solutions that are effective, interoperable, robust and reliable. Art. 50(4) adds a deployer duty to disclose deepfakes (narrowed for artistic, creative and satirical work) and a duty for AI-generated text published on matters of public interest **unless it underwent human editorial review**.
 
 **Detection is not disclosure, and only one of them satisfies Art. 50.** A machine-readable mark answers *did this artifact pass through a generative system?*, which is narrow, objective, machine-checked and per-artifact. A human disclosure statement answers *how was this made, by whom, at which stage, to what degree?* They are complementary and address different audiences, but a voluntary human disclosure **does not discharge the marking obligation**, and conflating the two is a live error in practitioner writing.
 
@@ -129,6 +129,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The surrounding transparency architecture, and the deployer/provider split that determines who owns which duty. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places content authenticity inside a measurable risk lifecycle rather than treating a standard's existence as a control. |
 | SRC-485 | Susser, D.; Thickstun, J.; Vidan, G. — *From Forensics to Ecosystems: Rethinking Watermarks for Generative AI Oversight* (Proceedings of AIES 9(4), 2026) · [link](https://doi.org/10.1609/aies.v9i4.43324) | The distinction between forensic use (judging one item) and ecosystem use (measuring how much synthetic content a population holds), the wastewater analogy, and why weak text watermarks still serve the second. An argument paper, not an empirical study. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Added Art. 111(4): generative systems placed on the market before 2 August 2026 have until 2 December 2026 to comply with Art. 50(2). |
 
 ---
 
@@ -143,4 +144,4 @@ Two things are worth understanding about what they can actually tell you. A vali
 
 ---
 
-*Last updated: v1.1 · November 2026*
+*Last updated: v1.2 · November 2026*

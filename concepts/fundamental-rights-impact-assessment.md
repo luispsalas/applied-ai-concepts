@@ -35,7 +35,7 @@ An assessment obligation created by Article 27 of the EU AI Act, performed by th
 
 Results are notified to the market surveillance authority on a template developed by the AI Office.
 
-**The relationship to a DPIA is complementary, not duplicative.** Art. 27(4): where obligations are already met through a GDPR Art. 35 data protection impact assessment, the FRIA *complements* that assessment and may cross-reference it. **The two are not interchangeable.** A DPIA is scoped to personal data processing; a FRIA covers fundamental rights more broadly, including effects that involve no personal data at all.
+**The relationship to a DPIA is complementary, not duplicative.** Art. 27(4), as rewritten in 2026: where an obligation is already met through a GDPR Art. 35 data protection impact assessment, the deployer may cross-reference the relevant sections of that assessment or include parts of it in the FRIA (SRC-497). **The two are not interchangeable.** A DPIA is scoped to personal data processing; a FRIA covers fundamental rights more broadly, including effects that involve no personal data at all.
 
 **What makes it structurally different from a technical assessment.** The unit is not the model but **the deployment in its context**: who is affected, how often, with what recourse. Two organizations running the identical system owe different assessments, because the affected populations and the consequences differ. That is also why it cannot be procured from the provider. The provider does not know your context, and the obligation is deliberately placed with whoever creates the exposure.
 
@@ -97,7 +97,7 @@ The part that gives it teeth is unglamorous: you have to say what happens when s
 
 ## Confidence level
 
-**High on the obligation, lower on practice.** Art. 27 is binding text with an enumerated element list, verified against the article. **What is not settled is how it is actually done**: the AI Office template is a live dependency, no body of completed assessments exists to learn from, there is no established methodology for assessing fundamental-rights impact of an AI deployment as distinct from a data protection impact, and enforcement practice is untested. The recommendations here derive from the article's own structure and from mature DPIA practice, not from established FRIA practice, which does not yet exist.
+**High on the obligation, lower on practice.** Art. 27 is binding text with an enumerated element list, verified against the article as amended in 2026. It applies from 2 December 2027, the date the 2026 Digital Omnibus set for the high-risk rules on systems listed in Annex III, which are the systems Art. 27 covers. **What is not settled is how it is actually done**: the AI Office template is a live dependency, no body of completed assessments exists to learn from, there is no established methodology for assessing fundamental-rights impact of an AI deployment as distinct from a data protection impact, and enforcement practice is untested. The recommendations here derive from the article's own structure and from mature DPIA practice, not from established FRIA practice, which does not yet exist.
 
 ---
 
@@ -122,12 +122,13 @@ The part that gives it teeth is unglamorous: you have to say what happens when s
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
-| SRC-211 | European Parliament / Council of the EU — *EU AI Act, Article 27: Fundamental rights impact assessment for high-risk AI systems* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The obligation, the deployer categories it actually binds, the six enumerated elements, the notification duty, and Art. 27(4) on complementing rather than duplicating a GDPR Art. 35 DPIA. |
+| SRC-211 | European Parliament / Council of the EU — *EU AI Act, Article 27: Fundamental rights impact assessment for high-risk AI systems* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The obligation, the deployer categories it actually binds, the six enumerated elements, the notification duty, and Art. 27(4) on cross-referencing rather than duplicating a GDPR Art. 35 DPIA. |
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The high-risk classification and Annex III categories that determine whether the duty is reachable at all. |
 | SRC-039 | European Parliament / Council of the EU — *General Data Protection Regulation (EU) 2016/679* · [link](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | The Art. 35 DPIA this cross-references, and the mature impact-assessment practice the FRIA borrows structure from. |
 | SRC-109 | Green, B. — *The Flaws of Policies Requiring Human Oversight of Government Algorithms* (Computer Law & Security Review 45, 2022) · [link](https://doi.org/10.1016/j.clsr.2022.105681) | Why an assessment that records oversight as *available* rather than effective fails, which is directly relevant to the human-oversight element, and to public-sector deployment specifically. |
 | SRC-121 | Schwartz, R.; Vassilev, A.; Greene, K.; Perine, L.; Burt, A.; Hall, P. (NIST) — *Towards a Standard for Identifying and Managing Bias in Artificial Intelligence* (2022) · [link](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf) | Method for identifying which groups are affected and how, the enumeration the assessment requires. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | A non-EU structure for the same pre-deployment questions, useful where the legal duty does not apply. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Rewrote Art. 27(4) and (5) and moved the obligation's start to 2 December 2027 for Annex III systems. |
 
 ---
 
@@ -142,4 +143,4 @@ The part that gives it teeth is unglamorous: you have to say what happens when s
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · November 2026*

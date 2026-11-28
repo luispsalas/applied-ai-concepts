@@ -27,7 +27,7 @@ Provenance answers *may we use this*. Lineage answers *what is this, and what br
 
 **Why one entry, given they answer different questions.** Because they are *governed* as one practice, even though they are *understood* as two. EU AI Act Art. 10 places origin and transformation history inside a single obligation, discharged by a single record and audited together, and in practice both are captured or lost at the same moment, when data enters the pipeline. Splitting them would let a reader satisfy half a duty with no signal that the other half belonged to it. **Keep the distinction when reasoning; keep the record whole.**
 
-**In the EU this is now a legal duty rather than a maturity practice.** Article 10 of the AI Act requires training, validation and testing data sets for high-risk systems to be subject to governance practices covering, in the regulation's own words, *"data collection processes and the origin of data, and in the case of personal data, the original purpose of the data collection"* (origin named explicitly), along with annotation, labelling, cleaning, updating, enrichment and aggregation, examination for biases likely to affect health, safety or fundamental rights, measures to mitigate those biases, and identification of data gaps. Art. 10(3) requires the data to be *"relevant, sufficiently representative, and to the best extent possible, free of errors and complete."*
+**In the EU this becomes a legal duty rather than a maturity practice.** Since the 2026 amendment known as the Digital Omnibus, the AI Act's high-risk rules apply from 2 December 2027 for systems listed in Annex III and from 2 August 2028 for those covered by Annex I (SRC-497). Article 10 of the AI Act requires training, validation and testing data sets for high-risk systems to be subject to governance practices covering, in the regulation's own words, *"data collection processes and the origin of data, and in the case of personal data, the original purpose of the data collection"* (origin named explicitly), along with annotation, labelling, cleaning, updating, enrichment and aggregation, examination for biases likely to affect health, safety or fundamental rights, measures to mitigate those biases, and identification of data gaps. Art. 10(3) requires the data to be *"relevant, sufficiently representative, and to the best extent possible, free of errors and complete."*
 
 **The state of practice is worse than most teams assume.** A systematic audit of over 1,800 widely used text datasets traced their lineage and licensing and found **license omission above 70% and error rates above 50%** on major hosting platforms, which the authors describe as a crisis in misattribution and informed use. The pattern is structural: datasets get aggregated, re-packaged and re-hosted, and provenance is lost at each hop, not maliciously but because nothing carries it forward.
 
@@ -122,6 +122,7 @@ The uncomfortable part is that provenance degrades by default. Data gets copied,
 | SRC-025 | DAMA International — *DAMA-DMBOK: Data Management Body of Knowledge* (2017) · [link](https://www.dama.org/cpages/body-of-knowledge) | Lineage as an established data-management discipline, and the vocabulary AI governance inherits rather than invents. |
 | SRC-039 | European Parliament / Council of the EU — *General Data Protection Regulation (EU) 2016/679* · [link](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | Purpose limitation and lawful basis, which is why "collected for something else" is a provenance field with legal consequences. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places data documentation inside the map function of a risk lifecycle rather than treating it as pipeline hygiene. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Moved the application of Art. 10 and the other high-risk requirements to 2 December 2027 (Annex III) and 2 August 2028 (Annex I). Art. 10(2) and 10(3), quoted here, were not changed. |
 
 ---
 
@@ -136,4 +137,4 @@ The uncomfortable part is that provenance degrades by default. Data gets copied,
 
 ---
 
-*Last updated: v1.1 · August 2026*
+*Last updated: v1.2 · November 2026*
