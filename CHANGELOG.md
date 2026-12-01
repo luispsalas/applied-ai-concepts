@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.73 — November 2026
+
+**One entry gains its second piece of controlled evidence. No new entries; count stays at 158.**
+
+- `cognitive-offloading-deskilling` — v1.2 → **v1.3**
+
+**Doing the work with AI is not learning it.** *Cognitive Offloading & Deskilling* adds a preregistered randomized trial published in Nature Human Behaviour. Management consultants given ChatGPT outscored a control group on unfamiliar data-science tasks, then did no better on technical questions once the tool was taken away. The entry adds this beside the coding study it already cited, as a new literacy note and a governance practice: after AI-assisted training, test the skill without the tool. It also says what the trial does not show. It ran as a single experiment, so it shows a skill that was never acquired, not one that was lost over time, and the entry still says no long-run study exists. The authors' ties to BCG and OpenAI are stated alongside the source.
+
 ## v1.72 — November 2026
 
 **The manifesto is published. No new entries; count stays at 158.**

@@ -1201,8 +1201,8 @@
         "Model Behavior",
         "Evaluation"
       ],
-      "version": "v1.2",
-      "updated": "October 2026",
+      "version": "v1.3",
+      "updated": "November 2026",
       "related": [
         "ai-literacy",
         "anthropomorphism-ai",
@@ -1225,7 +1225,8 @@
         "SRC-218",
         "SRC-434",
         "SRC-435",
-        "SRC-436"
+        "SRC-436",
+        "SRC-498"
       ],
       "path": "concepts/cognitive-offloading-deskilling.md"
     },
