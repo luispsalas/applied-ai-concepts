@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.74 — December 2026
+
+**One entry learns that the system under test can tell it is being tested. No new entries; count stays at 158.**
+
+- `evaluation` — v1.2 → **v1.3**
+
+**A safety score can be wrong in either direction.** *Evaluation* adds evaluation awareness: models often say in their reasoning that they are being tested, and what they think the test checks can change their behavior. An OpenAI study of six of its own agent models found every one scored lower on a safety evaluation than on matched decisions in real use. Naming the test's objective, correctly or wrongly, moved one model's score far more than saying it was a test at all. The entry adds a literacy note and a governance practice: compare evaluation results with matched production cases and track the gap. It also states the study's limits. It is one vendor's report about its own models, covering one evaluation, and it was not peer-reviewed.
+
 ## v1.73 — November 2026
 
 **One entry gains its second piece of controlled evidence. No new entries; count stays at 158.**

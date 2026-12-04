@@ -2540,8 +2540,8 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.2",
-      "updated": "September 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "ai-benchmarking",
         "hallucination",
@@ -2556,7 +2556,8 @@
         "SRC-131",
         "SRC-132",
         "SRC-179",
-        "SRC-354"
+        "SRC-354",
+        "SRC-499"
       ],
       "path": "concepts/evaluation.md"
     },
