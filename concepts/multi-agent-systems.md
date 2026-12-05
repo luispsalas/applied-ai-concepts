@@ -28,6 +28,8 @@ Multi-agent is a design choice with a cost, not a default upgrade. The decision 
 
 **How the team works together can matter as much as who is on it.** A 2026 study let fixed teams of different models learn reusable strategies for dividing roles, phases and information flow from a few dozen practice problems. Across five mathematics and physics benchmarks the team averaged 66.7%, against 48.8% for its strongest member and 59.0% for a perfect router that always picked the best individual answer, so the team reached correct answers no member produced alone. Three copies of the strongest member running the same strategies averaged 56.0%, so the mixed team beat the uniform one, the reverse of the pool-selection result. The two studies measure different things: that one combined answers by routing, voting or a judge, while this one learned how the team should work. The gain also depended on the task. It tracked demonstrability, whether a correct answer can be recognized once someone produces it, with a rank correlation of 0.90 across eight benchmarks. ⚠️ A preprint, on reasoning benchmarks only.
 
+**One model playing several roles can also act as a team.** Microsoft's diagnostic orchestrator has a single language model play five physicians. One keeps a ranked list of likely diagnoses, one chooses tests, one argues against the leading diagnosis, one pushes for cheaper tests, and one checks the panel's consistency, and they debate before each step. On difficult teaching cases from the New England Journal of Medicine, where findings are revealed only when asked for, it reached 83.2% accuracy against 36.1% for generalist physicians, and 80.3% against 46.8% on emergency department admissions. The earlier preprint reported 80% against 20%, which it called four times higher, so the published gap is smaller than the figure first announced. ⚠️ The authors are at Microsoft and describe the setting as a controlled benchmark. In the preprint, the 21 physicians were generalists barred from search engines, language models and other online sources, which the authors acknowledge doctors normally use, and the teaching cases are rare and complex rather than routine.
+
 Note that "multi-agent system" is an established term in distributed AI that long predates LLMs; the LLM-based variety inherits the name but not the formal coordination guarantees of the classical literature.
 
 ---
@@ -76,7 +78,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 ## Confidence level
 
-**Medium.** The architectural patterns and their trade-offs are documented in peer-reviewed surveys and primary engineering sources, and the failure evidence is empirical. Controlled comparison has now started to arrive (the pool-selection study above measures the single-versus-multi question rather than asserting it), but it covers science-reasoning benchmarks with tool use disabled, on three simple architectures, so it bounds a claim rather than settling one. The field is young and moving: coordination protocols are unsettled, production evidence is still mostly case studies, and claims about when multi-agent beats single-agent remain contested. A second controlled study (v1.3) points the other way under different conditions, a mixed team that learned its own organization beating every single member, which makes the question one of conditions rather than of yes or no.
+**Medium.** The architectural patterns and their trade-offs are documented in peer-reviewed surveys and primary engineering sources, and the failure evidence is empirical. Controlled comparison has now started to arrive (the pool-selection study above measures the single-versus-multi question rather than asserting it), but it covers science-reasoning benchmarks with tool use disabled, on three simple architectures, so it bounds a claim rather than settling one. The field is young and moving: coordination protocols are unsettled, production evidence is still mostly case studies, and claims about when multi-agent beats single-agent remain contested. A second controlled study (v1.3) points the other way under different conditions, a mixed team that learned its own organization beating every single member, which makes the question one of conditions rather than of yes or no. A third result, in medical diagnosis (v1.4), comes from one model playing several roles and was run by its developer on a benchmark.
 
 ---
 
@@ -109,6 +111,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 | SRC-045 | Shapira, Natalie et al. — *Agents of Chaos* (preprint, 2026) · [link](https://arxiv.org/abs/2602.20021) | Red-team study of autonomous agents in a live environment: unauthorized compliance, identity spoofing, partial system takeover. |
 | SRC-153 | InfoQ — *Grab's Multi-Agent Support System* (2026) · [link](https://www.infoq.com/news/2026/05/grab-multi-agent-support-system/) | Production case study of a deployed multi-agent system in customer support. |
 | SRC-422 | Pappu, A.; Suzgun, M.; Kwon, Y.; Bianchi, F.; El, B.; Kochenderfer, M.J.; Cao, H.; Zou, J. — *Self-Organizing Agent Teams Learn to Reason Together* (2026) · [link](https://arxiv.org/abs/2609.22682) | Teams that learn their own organization: 66.7% against 48.8% for the strongest member and 59.0% for a perfect router; a uniform team at 56.0%; gains tracking demonstrability (ρ = 0.90, eight benchmarks). ⚠️ Preprint; reasoning benchmarks only. |
+| SRC-502 | Nori, H.; Daswani, M.; Kelly, C. et al. (Microsoft) — *Sequential diagnosis with language models* (Science 394(6822), 2026) · [link](https://doi.org/10.1126/science.aeh7930) | One model role-playing a five-physician panel: 83.2% against 36.1% for generalist physicians on NEJM teaching cases, 80.3% against 46.8% on emergency admissions, and the preprint's larger 80% against 20% claim. ⚠️ Developer-run benchmark. The Science text is paywalled, so the study conditions come from the preprint (arXiv 2506.22405). |
 
 ---
 
@@ -123,4 +126,4 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 ---
 
-*Last updated: v1.3 · October 2026*
+*Last updated: v1.4 · December 2026*

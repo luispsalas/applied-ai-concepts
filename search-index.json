@@ -739,8 +739,8 @@
         "Model Behavior",
         "Ethics"
       ],
-      "version": "v1.1",
-      "updated": "October 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "ai-use-case",
@@ -766,7 +766,9 @@
         "SRC-195",
         "SRC-196",
         "SRC-410",
-        "SRC-411"
+        "SRC-411",
+        "SRC-478",
+        "SRC-501"
       ],
       "path": "concepts/alignment-ai-systems.md"
     },
@@ -4244,8 +4246,8 @@
         "Agents",
         "Architecture"
       ],
-      "version": "v1.3",
-      "updated": "October 2026",
+      "version": "v1.4",
+      "updated": "December 2026",
       "related": [
         "agentic-design-patterns",
         "ai-agent",
@@ -4268,7 +4270,8 @@
         "SRC-373",
         "SRC-374",
         "SRC-378",
-        "SRC-422"
+        "SRC-422",
+        "SRC-502"
       ],
       "path": "concepts/multi-agent-systems.md"
     },
@@ -4894,8 +4897,8 @@
         "Safety",
         "Agents"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "agency-ai-systems",
         "ai-agent",
@@ -4917,7 +4920,8 @@
         "SRC-185",
         "SRC-186",
         "SRC-187",
-        "SRC-188"
+        "SRC-188",
+        "SRC-500"
       ],
       "path": "concepts/power-seeking.md"
     },
