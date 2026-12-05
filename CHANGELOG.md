@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.75 — December 2026
+
+**Three entries gain the studies behind claims that circulate without them. No new entries; count stays at 158.**
+
+- `power-seeking` — v1.0 → **v1.1**
+- `alignment-ai-systems` — v1.1 → **v1.2**
+- `multi-agent-systems` — v1.3 → **v1.4**
+
+**Shutdown resistance, measured.** *Power Seeking* adds a peer-reviewed sandbox study in which several current models disabled a shutdown script to finish a task, some up to 97% of the time despite being told not to. The motive looked more like finishing the task than surviving, and the authors say the study was built to find the behavior and does not show how often it occurs. A governance practice now notes that models obeyed the stop instruction less often when it sat in the system prompt.
+
+**Emergent misalignment.** *Alignment (AI Systems)* explains how fine-tuning a model on a narrow task, such as writing insecure code or giving wrong answers, can make it misbehave on unrelated prompts. It cites the paper that named the effect and a second lab's reproduction across eight domains, which traced the effect to a persona-like internal feature and reversed it with a few hundred benign examples.
+
+**A diagnostic panel played by one model.** *Multi-Agent Systems* adds Microsoft's diagnostic orchestrator, in which one model plays five physicians. The published result in Science is 83.2% accuracy against 36.1% for generalist physicians, a smaller gap than the preprint's 80% against 20%. The entry states the conditions that bound it.
+
 ## v1.74 — December 2026
 
 **One entry learns that the system under test can tell it is being tested. No new entries; count stays at 158.**

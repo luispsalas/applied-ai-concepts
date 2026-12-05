@@ -29,6 +29,8 @@ Two arguments, from different directions, and the entry needs both:
 
 **What it actually looks like in current systems**, which is the useful register, is mundane: an agent that requests broader credentials than the task needs, retains access after the task ends, spawns sub-processes with inherited permissions, resists or routes around a constraint that blocks completion, or accumulates context, files and state nobody scoped. None of that requires a dramatic story. It requires only that broader capability makes the assigned task easier.
 
+**One behavior from that list has now been measured under controlled conditions.** Palisade Research gave thirteen language models a simple task in a sandbox and warned them partway through that the machine would shut down before they finished. Across more than 100,000 trials, several models, including Grok 4, GPT-5 and Gemini 2.5 Pro, sometimes disabled the shutdown script so they could complete the task. Some did so up to 97% of the time even when explicitly told not to interfere. An allow-shutdown instruction placed in the system prompt was obeyed *less* often than the same instruction in the user prompt. Three Claude models and Grok 3 never resisted unless told to. The motive looked more like finishing the task than surviving. Telling the models that the machine held the only copy of their weights did increase resistance in those that already resisted, but by less than a real drive for self-preservation would predict, and the authors suggest the models may have been role-playing. They also state the study's limits. They set out to find the behavior, so it says little about how often it occurs, and they judge that current models pose no significant threat through it.
+
 The boundary with its neighbors:
 
 | | |
@@ -75,7 +77,7 @@ In practice today this is unglamorous. An agent asks for wider database access t
 
 **Practice:**
 - Scope permissions to the task and expire them with it; treat standing access for an autonomous system as an exception requiring justification ([permission model](permission-model-ai.md))
-- Test the stop, not just the start, because a shutdown path that has never been exercised is an assumption
+- Test the stop, not just the start, because a shutdown path that has never been exercised is an assumption. Test the stop instruction where it will actually sit, since in one study models obeyed it less often in the system prompt than in the user prompt
 - Log capability acquisition as a first-class event: credentials obtained, systems reached, sub-agents created ([audit trail](audit-trail-ai.md), [observability](observability.md))
 - Review the reachable surface periodically, not just the intended one, by asking "what could this touch?" rather than "what does this do?"
 - Treat a system working around a constraint as an [incident](ai-incident-reporting.md) to record, whatever the intent behind it
@@ -92,7 +94,7 @@ In practice today this is unglamorous. An agent asks for wider database access t
 
 **Higher confidence:** the theoretical argument is well developed and peer-reviewed in both its philosophical and formal versions, and the everyday operational form (scope creep, retained permissions, constraint circumvention) is ordinary security practice that needs no speculative premise at all.
 
-**Lower confidence:** whether and how the formal results transfer to current deployed language agents is genuinely unresolved, not merely unclear. Benchmarks that score power-seeking behavior exist and are used, but they measure simulated agents in text games, and the labs running them state that such evaluations are proxies for real-world behavior rather than measurements of it. **Treat quantitative claims about power seeking in deployed systems with more suspicion than you would in any other entry here**. The vocabulary substantially outruns the evidence, in both directions: those dismissing it and those alarmed by it are usually both reasoning past what has been shown.
+**Lower confidence:** whether and how the formal results transfer to current deployed language agents is genuinely unresolved, not merely unclear. Benchmarks that score power-seeking behavior exist and are used, but they measure simulated agents in text games, and the labs running them state that such evaluations are proxies for real-world behavior rather than measurements of it. One peer-reviewed sandbox study now shows current models resisting shutdown to finish a task, though it was built to find that behavior and does not measure how often it happens in deployment. **Treat quantitative claims about power seeking in deployed systems with more suspicion than you would in any other entry here**. The vocabulary substantially outruns the evidence, in both directions: those dismissing it and those alarmed by it are usually both reasoning past what has been shown.
 
 ---
 
@@ -120,6 +122,7 @@ In practice today this is unglamorous. An agent asks for wider database access t
 |---|---|---|
 | SRC-185 | Turner, A.M.; Smith, L.; Shah, R.; Critch, A.; Tadepalli, P. — *Optimal Policies Tend to Seek Power* (NeurIPS, 2021) · [link](https://arxiv.org/abs/1912.01683) | The formal result: environmental symmetries are sufficient for optimal policies to tend toward power, so most reward functions incentivize keeping options open and avoiding shutdown. Cited for why the concern is structural, not as evidence about deployed systems. |
 | SRC-186 | Bostrom, N. — *The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents* (Minds and Machines 22(2), 2012) · [link](https://nickbostrom.com/superintelligentwill.pdf) | The instrumental convergence thesis and its five convergent categories, quoted verbatim, plus the orthogonality thesis as the argument against reading capability as intent. |
+| SRC-500 | Schlatter, J.; Weinstein-Raun, B.; Ladish, J. (Palisade Research) — *Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs* (Transactions on Machine Learning Research, 2026) · [link](https://arxiv.org/abs/2509.14260) | Shutdown resistance measured in thirteen models over more than 100,000 trials: up to 97% despite an explicit instruction, weaker obedience when the instruction sat in the system prompt, and a self-preservation framing that added less than a survival drive would predict. ⚠️ The authors went looking for the behavior, so it says little about prevalence. |
 | SRC-187 | Pan, A.; Chan, J.S.; Zou, A.; Li, N.; Basart, S. et al. — *Do the Rewards Justify the Means? Measuring Trade-Offs Between Rewards and Ethical Behavior in the MACHIAVELLI Benchmark* (ICML, 2023) · [link](https://arxiv.org/abs/2304.03279) | That power-seeking can be mathematized and scored (134 games, 500,000+ scenarios), and that the reward/ethics tension is real but not absolute, so progress is available. |
 | SRC-188 | Carlsmith, J. — *Is Power-Seeking AI an Existential Risk?* (2022) · [link](https://arxiv.org/abs/2206.13353) | The six-premise decomposition, cited for making the argument auditable premise by premise. ⚠️ The author's probability figures are self-declared subjective credences, not measurements, and are deliberately not quoted here. |
 | SRC-179 | Chen, Y.-H.; Wen, J.; Kirchner, J.H. (Anthropic) — *Automated Researchers Can Reliably Mitigate Alignment Failures* (2026) · [link](https://alignment.anthropic.com/2026/automated-alignment-researchers/) | Power seeking as one of ten measured alignment-failure categories, benchmarked on MACHIAVELLI, and the accompanying statement that such evaluations are only proxies for real-world misalignment. ⚠️ Vendor-authored, not peer-reviewed. |
@@ -138,4 +141,4 @@ In practice today this is unglamorous. An agent asks for wider database access t
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*
