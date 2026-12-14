@@ -732,7 +732,8 @@
         "aligned with human values",
         "deceptive alignment",
         "alignment faking",
-        "does it do what we meant"
+        "does it do what we meant",
+        "emergent misalignment"
       ],
       "tags": [
         "Safety",
@@ -2536,7 +2537,8 @@
         "evals",
         "how do we know it works",
         "testing AI",
-        "measuring performance"
+        "measuring performance",
+        "evaluation awareness"
       ],
       "tags": [
         "Evaluation",

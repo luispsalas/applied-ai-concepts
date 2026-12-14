@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.77 — December 2026
+
+**Two terms the wiki already explained become findable by name. No new entries; count stays at 158.**
+
+*Evaluation awareness* is now an alias of *Evaluation (AI Systems)*, which has explained it since v1.74. *Emergent misalignment* is now an alias of *Alignment (AI Systems)*, which has explained it since v1.75. Both register rows move from `unassessed` to `covered`, so the register links each term to the entry that explains it. Entry versions are unchanged because only the alias lists moved; search now matches 1061 synonyms.
+
+The register also catches up with a decision made on Nov 19: *Data Resilience* was declined on scope, as general data-protection practice with no AI-specific governance content. It now appears as `declined`.
+
 ## v1.76 — December 2026
 
 **Two entries learn how evaluations are scored, not only what they measure. No new entries; count stays at 158.**
