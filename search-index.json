@@ -2542,7 +2542,7 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.3",
+      "version": "v1.4",
       "updated": "December 2026",
       "related": [
         "ai-benchmarking",
@@ -2559,7 +2559,8 @@
         "SRC-132",
         "SRC-179",
         "SRC-354",
-        "SRC-499"
+        "SRC-499",
+        "SRC-503"
       ],
       "path": "concepts/evaluation.md"
     },
@@ -5504,8 +5505,8 @@
         "Architecture",
         "Data Governance"
       ],
-      "version": "v1.4",
-      "updated": "November 2026",
+      "version": "v1.5",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "context-rot",
@@ -5523,7 +5524,9 @@
         "SRC-052",
         "SRC-117",
         "SRC-458",
-        "SRC-486"
+        "SRC-486",
+        "SRC-504",
+        "SRC-505"
       ],
       "path": "concepts/rag.md"
     },

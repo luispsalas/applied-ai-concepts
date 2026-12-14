@@ -36,6 +36,8 @@ A structural limitation that compounds both: **temporal ranking blindness**. Vec
 
 **The coding agents studied so far skip vector retrieval.** In a source-code study of eleven coding harnesses (Barbaste et al., 2026, preprint), none retrieved code with vector embeddings. All used exact text search, syntax-aware parsing, file patterns and Markdown context files instead. That finding is about code, where names and structure are exact, and it does not carry over to knowledge bases of prose.
 
+**How retrieval is scored changes what the score means.** A question that needs several facts can only be answered if every piece comes back. Tang and Yang built MultiHop-RAG (COLM 2024) to test this: 2,556 questions over a collection of news articles, most needing two to four pieces of evidence, plus 301 that the collection cannot answer. Their retrieval measure is the share of a question's evidence found among the top results. The best setup they tested, with a reranker, found on average 74.7% of the evidence in the top ten chunks and 66.3% in the top four, the more realistic case when only a few chunks fit in the model's context. Retrieval scores can also mislead about answers. Salemi and Zamani (SIGIR 2024) found that scoring retrieved documents against relevance labels for the question correlates only weakly with how well the whole system answers. Their method, eRAG, scores each document by the answer the model gives from that document alone, and it tracked answer quality more closely, improving the correlation (Kendall's τ) by 0.168 to 0.494 over the baselines.
+
 The acronym is sometimes expanded as *context-augmented generation*. That form has no settled meaning in the literature, so this wiki uses the cache-augmented sense.
 
 ---
@@ -72,11 +74,13 @@ Five things practitioners need to understand:
 - Knowledge base treated as set-and-forget: populated once, never updated, with no process for identifying stale or superseded content. RAG makes the knowledge base authoritative; governance must match that authority. **Temporal blindness compounds this**: vector similarity cannot distinguish document versions, so superseded content can outrank current content in retrieval without any visible signal in the output.
 - Access controls not applied to retrieved content: if the retrieval system can surface restricted documents to unauthorized users, the RAG architecture becomes a data access bypass. What the model can retrieve is what the user can effectively read.
 - Hallucination assumed solved: RAG reduces hallucination risk, it does not eliminate it. Removing verification steps on consequential outputs because "RAG grounds it" is a governance failure mode.
+- A retrieval change adopted on retrieval scores alone. Relevance labels can track answer quality only weakly, so a retrieval "winner" may not produce better answers.
 - A whole knowledge base preloaded into context (cache-augmented generation) for users with different permissions. Retrieval can filter documents per user; a shared preloaded cache gives every user's questions access to everything in it. This follows from the mechanism rather than from a reported incident.
 
 **Practice:**
 - Treat the knowledge base as a governed data asset: versioned, owned, with a defined update cadence and explicit retirement criteria for outdated content.
 - Apply the same access controls to retrieved content that you would apply to direct document access. The retrieval layer is a data access layer, so govern it accordingly.
+- Test questions that need several facts against every piece of evidence they need, include questions the knowledge base cannot answer, and confirm a retrieval change end to end before adopting it.
 - If you preload instead of retrieving, build one cache per permission level, and rebuild it whenever the documents change, so the cache is never older than the knowledge base.
 
 **Key accountability owner:** Knowledge base owner, the role responsible for the quality, currency, and access controls of the document corpus the retrieval system draws from.
@@ -87,7 +91,7 @@ Five things practitioners need to understand:
 
 ## Confidence level
 
-**High.** RAG has a canonical academic origin (Lewis et al., 2020) and is widely deployed in production. The core retrieval-injection-generation pipeline is stable. Implementation patterns (chunking strategies, re-ranking, hybrid search, agentic RAG) are active development areas. **Cache-augmented generation is newer and less tested:** one short conference paper, one 8-billion-parameter model, two question-answering benchmarks, and answers scored by similarity to reference answers. Read it as evidence that retrieval is optional for small knowledge bases, not as a general replacement for RAG.
+**High.** RAG has a canonical academic origin (Lewis et al., 2020) and is widely deployed in production. The core retrieval-injection-generation pipeline is stable. Implementation patterns (chunking strategies, re-ranking, hybrid search, agentic RAG) are active development areas. **Cache-augmented generation is newer and less tested:** one short conference paper, one 8-billion-parameter model, two question-answering benchmarks, and answers scored by similarity to reference answers. Read it as evidence that retrieval is optional for small knowledge bases, not as a general replacement for RAG. **The retrieval-evaluation findings come from two peer-reviewed papers:** one benchmark built on English news articles (MultiHop-RAG) and one method compared across several datasets (eRAG). Their figures depend on the embedding models, rerankers and data tested, so cite them for the direction of the effect, not as rates to expect elsewhere.
 
 ---
 
@@ -114,6 +118,8 @@ Five things practitioners need to understand:
 | SRC-025 | DAMA International — *DAMA-DMBOK* (2nd ed., 2017) · [link](https://www.dama.org/cpages/body-of-knowledge) | Knowledge base as a governed data asset: standard data-governance treatment (ownership, quality, access) applies to the retrieval corpus, framing RAG content as a managed asset subject to the same controls as any data store. |
 | SRC-458 | Chan, B.J.; Chen, C.-T.; Cheng, J.-H.; Huang, H.-H. — *Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks* (WWW Companion '25, short paper) · [link](https://arxiv.org/abs/2412.15605) | Cache-augmented generation: preload a limited, manageable knowledge base into a long-context model and cache its key-value state, answering without retrieval. On SQuAD and HotPotQA with Llama 3.1 8B, removed retrieval time and scored highest by BERTScore in most comparisons; impractical for significantly larger datasets; suggests preload-plus-retrieval hybrids. |
 | SRC-486 | Barbaste, P.; Darrigol, T.; Vu, G.; Wiltberger, T. (Wavestone AI Lab) — *Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents. A Source-Code Study of Eleven Systems* (arXiv:2609.00006, 2026) · [link](https://arxiv.org/abs/2609.00006) | Scope limit: none of eleven coding harnesses retrieves code with vector embeddings (July 2026 releases). ⚠️ Preprint; about code, not prose knowledge bases. |
+| SRC-504 | Tang, Y.; Yang, Y. — *MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries* (COLM 2024) · [link](https://arxiv.org/abs/2401.15391) | Multi-hop retrieval benchmark: 2,556 queries over news articles, two to four evidence pieces each, 301 unanswerable; retrieval scored as the share of evidence in the top K; best result 74.7% of evidence in the top 10 and 66.3% in the top 4, with a reranker |
+| SRC-505 | Salemi, A.; Zamani, H. — *Evaluating Retrieval Quality in Retrieval-Augmented Generation* (SIGIR 2024) · [link](https://doi.org/10.1145/3626772.3657957) | Query-document relevance labels correlate only weakly with downstream RAG performance; eRAG scores each document by the answer it produces and improves Kendall's τ by 0.168 to 0.494 |
 | SRC-117 | Shi, Kezhan — *10 Common RAG Mistakes We Keep Seeing in Production* (Towards Data Science, 2026) · [link](https://towardsdatascience.com/10-common-rag-mistakes-we-keep-seeing-in-production/) | Production failure taxonomy across four components: document parsing, question interpretation, retrieval mechanisms, and answer generation. Key argument: parsing correctness precedes parameter tuning; structured, typed data flows outperform embedding-only approaches. Grounds the AI literacy note that retrieval is not search, and the governance note that the knowledge base is a governed asset, not a passive store. |
 
 ---
@@ -129,4 +135,4 @@ Five things practitioners need to understand:
 
 ---
 
-*Last updated: v1.4 · November 2026*
+*Last updated: v1.5 · December 2026*

@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.76 — December 2026
+
+**Two entries learn how evaluations are scored, not only what they measure. No new entries; count stays at 158.**
+
+- `evaluation` — v1.3 → **v1.4**
+- `rag` — v1.4 → **v1.5**
+
+**One success is not the same as reliable success.** *Evaluation* adds the vocabulary of agent evaluations from Anthropic's engineering guidance. pass@k counts a task as passed if any of k attempts succeeds; pass^k requires all of them. At 75% per attempt, three attempts all succeed only about 42% of the time. The entry also separates capability evaluations from regression evaluations, and the evaluation harness from the agent harness. It is labeled as vendor guidance, not a study.
+
+**A good retrieval score is not a good answer.** *RAG* adds two peer-reviewed papers on scoring retrieval. MultiHop-RAG shows that questions needing several facts are hard to retrieve for: the best setup tested found about three quarters of the evidence in its top ten chunks. eRAG shows that the usual relevance labels predict answer quality only weakly.
+
 ## v1.75 — December 2026
 
 **Three entries gain the studies behind claims that circulate without them. No new entries; count stays at 158.**
