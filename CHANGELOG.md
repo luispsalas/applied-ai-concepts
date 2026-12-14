@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.78 — December 2026
+
+**Tool Use learns what changes when a model calls tools from code it writes. No new entries; count stays at 158.**
+
+- `tool-use` — v1.1 → **v1.2**
+
+**Fewer round trips, less to see.** *Tool Use* adds a section on models that write a short program calling several tools, instead of emitting one call per turn. The research name is CodeAct (Wang et al., ICML 2024), which raised success on multi-tool tasks by up to 20 points with fewer actions. Anthropic ships it as programmatic tool calling and Cloudflare as Code Mode. The section covers the oversight cost. Intermediate results never reach the model, so the record has to be kept where tools execute. Anthropic's token counts exclude those results. The documentation itself says the setting that allows code to call a tool is not a security boundary, so the sandbox has to be. One governance warning and one practice follow, and the entry gains four aliases: programmatic tool calling, code mode, CodeAct and code actions. *Programmatic Tool Calling* joins the register as `covered`.
+
 ## v1.77 — December 2026
 
 **Two terms the wiki already explained become findable by name. No new entries; count stays at 158.**
