@@ -4,7 +4,7 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**212 terms tracked — 158 published, 54 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**213 terms tracked — 158 published, 55 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
@@ -12,7 +12,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | `emerging` | Real and in use, but definitions still vary between sources. | 15 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 4 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
-| `covered` | A real term, already covered by another entry — findable there as an alias. | 27 |
+| `covered` | A real term, already covered by another entry — findable there as an alias. | 28 |
 
 ---
 
@@ -176,6 +176,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Pre-training](../concepts/pre-training.md) | `established` | yes |  |
 | [Privacy (AI Systems)](../concepts/privacy-ai-systems.md) | `established` | yes |  |
 | [Privacy Attacks (AI Models)](../concepts/privacy-attacks-ai-models.md) | `established` | yes | PUBLISHED Sep 8 2026 as a CONSOLIDATED entry covering membership inference, model inversion and model extraction. The umbrella is not invented: NIST AI 100-2 (SRC-291) uses PRIVACY ATTACKS as a top-level class defined as inferring information about the training data OR THE ML MODEL — that clause resolves the earlier doubt about extraction, whose victim is the model owner. Governance hook: query access is the attack surface, so conventional controls do not apply and nothing looks unauthorized. |
+| Programmatic Tool Calling | `covered` | **covered by [Tool Use](../concepts/tool-use.md)** | COVERED by Tool Use, decided Dec 14 2026 (WIKI-36), with programmatic tool calling, code mode, CodeAct and code actions added there as aliases. The vendor name (Anthropic) for a model calling tools from code it writes; the research name is CodeAct (Wang et al., ICML 2024, SRC-506). Tool Use v1.2 explains it with its governance points: intermediate results kept out of the transcript, token counts that exclude them, and the sandbox as the boundary (SRC-507, SRC-508). |
 | [Prompt Chaining](../concepts/prompt-chaining.md) | `established` | yes | ESTABLISHED — published Sep 8 2026. Not covered by Orchestration, which defines the control layer but never the technique; Agentic Design Patterns only names it in a list. Founding definition and the transparency finding from Wu, Terry & Cai (SRC-290, CHI 2022): people edited intermediate results rather than accepting one opaque answer. ⚠️ Distinct from CHAIN-OF-THOUGHT — separate calls with real artifacts, not generated reasoning text. Governance hook: decomposition adds failure points and no checks. |
 | [Prompt Engineering](../concepts/prompt-engineering.md) | `established` | yes |  |
 | [Prompt Injection](../concepts/prompt-injection.md) | `established` | yes |  |

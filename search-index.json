@@ -6376,15 +6376,19 @@
         "MCP tools",
         "APIs (Application Programming Interfaces)",
         "API",
-        "integration layer"
+        "integration layer",
+        "programmatic tool calling",
+        "code mode",
+        "CodeAct",
+        "code actions"
       ],
       "tags": [
         "Agents",
         "Architecture",
         "Security"
       ],
-      "version": "v1.1",
-      "updated": "September 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "agent-interoperability-a2a",
         "ai-agent",
@@ -6405,7 +6409,10 @@
         "SRC-154",
         "SRC-375",
         "SRC-376",
-        "SRC-377"
+        "SRC-377",
+        "SRC-506",
+        "SRC-507",
+        "SRC-508"
       ],
       "path": "concepts/tool-use.md"
     },
