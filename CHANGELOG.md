@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.79 — December 2026
+
+**RAG learns where its failures start and when it should decline to answer. No new entries; count stays at 158.**
+
+- `rag` — v1.5 → **v1.6**
+
+**The model is often not the part that failed.** *RAG* adds four peer-reviewed papers. Barnett et al. list seven failure points from three systems, and in three of them the model never saw the answer. Joren et al. show that capable models tend to answer anyway when the retrieved context is insufficient, and that a sufficiency signal helps them abstain. Li et al. compare RAG with long context and route each question to the cheaper path when the retrieved chunks suffice. Self-RAG shows that the decision to retrieve can itself be learned. Two governance warnings and one practice follow: record which stage failed, and give the system a way to say "not in these documents". These sources came from the first group of the Review Pending queue, whose practitioner articles pointed at them.
+
 ## v1.78 — December 2026
 
 **Tool Use learns what changes when a model calls tools from code it writes. No new entries; count stays at 158.**

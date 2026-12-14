@@ -5507,7 +5507,7 @@
         "Architecture",
         "Data Governance"
       ],
-      "version": "v1.5",
+      "version": "v1.6",
       "updated": "December 2026",
       "related": [
         "context-engineering",
@@ -5528,7 +5528,11 @@
         "SRC-458",
         "SRC-486",
         "SRC-504",
-        "SRC-505"
+        "SRC-505",
+        "SRC-509",
+        "SRC-510",
+        "SRC-511",
+        "SRC-512"
       ],
       "path": "concepts/rag.md"
     },
