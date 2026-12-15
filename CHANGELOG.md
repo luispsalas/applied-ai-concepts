@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.80 — December 2026
+
+**Three entries learn what an evaluation result can and cannot show. No new entries; count stays at 158.**
+
+- `data-leakage-model-evaluation` — v1.0 → **v1.1**
+- `llm-as-judge` — v1.4 → **v1.5**
+- `evaluation` — v1.4 → **v1.5**
+
+**Leakage has a unit, and contamination has a test.** *Data Leakage (Model Evaluation)* adds Brookshire et al.: when one person contributes many records, splitting by record lets the model recognize people instead of learning the task. It also adds Oren et al.'s order-shuffling test, which can prove that a model memorized a benchmark using only the probabilities it assigns, with the limits the authors state.
+
+**A second judge is not an independent check, and confidence can route the work.** *LLM-as-Judge* adds two preprints. Han and Kim show that re-running a comparison with another provider's judge changes rankings and shares mistakes. Li et al. show that a probability judge can keep its confident verdicts and escalate the rest, and where that breaks.
+
+**Benchmarks leave out cost and blur model with harness, and real traffic can be replayed before release.** *Evaluation* adds a peer-reviewed survey of agent evaluation (Yehudai et al.) and OpenAI's deployment simulation preprint (Williams et al.), which estimated production misbehavior rates within a factor of 2 to 5. These sources came from the evaluation group of the Review Pending queue.
+
 ## v1.79 — December 2026
 
 **RAG learns where its failures start and when it should decline to answer. No new entries; count stays at 158.**
