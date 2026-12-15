@@ -1414,8 +1414,8 @@
         "Security",
         "Ethics"
       ],
-      "version": "v1.2",
-      "updated": "November 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "ai-disclosure-attribution",
         "ai-literacy",
@@ -1437,7 +1437,8 @@
         "SRC-204",
         "SRC-205",
         "SRC-485",
-        "SRC-497"
+        "SRC-497",
+        "SRC-524"
       ],
       "path": "concepts/content-provenance-watermarking.md"
     },
@@ -1839,8 +1840,8 @@
         "Regulatory",
         "Evaluation"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-incident-reporting",
         "catastrophic-forgetting",
@@ -1857,7 +1858,8 @@
         "SRC-001",
         "SRC-200",
         "SRC-203",
-        "SRC-303"
+        "SRC-303",
+        "SRC-527"
       ],
       "path": "concepts/dangerous-capability.md"
     },
@@ -2167,8 +2169,8 @@
         "Model Behavior",
         "Ethics"
       ],
-      "version": "v1.2",
-      "updated": "September 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "alignment-ai-systems",
         "concealing-uncertainty",
@@ -2189,7 +2191,9 @@
         "SRC-170",
         "SRC-179",
         "SRC-264",
-        "SRC-265"
+        "SRC-265",
+        "SRC-379",
+        "SRC-528"
       ],
       "path": "concepts/deception-ai-systems.md"
     },
@@ -5386,8 +5390,8 @@
         "Safety",
         "AI Literacy"
       ],
-      "version": "v1.3",
-      "updated": "October 2026",
+      "version": "v1.4",
+      "updated": "December 2026",
       "related": [
         "agency-ai-systems",
         "alignment-ai-systems",
@@ -5411,7 +5415,9 @@
         "SRC-385",
         "SRC-386",
         "SRC-387",
-        "SRC-421"
+        "SRC-421",
+        "SRC-525",
+        "SRC-526"
       ],
       "path": "concepts/recursive-self-improvement.md"
     },
