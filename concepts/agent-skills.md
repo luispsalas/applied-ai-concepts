@@ -34,6 +34,8 @@ A skill is a folder containing a `SKILL.md` file: YAML front matter with at mini
 
 **The governance problem is structural, not incidental.** This is a distribution channel for **executable instructions**, and the specification has **no signing, no attestation and no mandatory review**; its only permission control is experimental and varies between implementations. Saha et al. (2026) show the consequence: because discovery and selection run on the *natural-language description*, **the metadata is the attack surface**. Adversarial skills reached up to **86% pairwise win rate** and **80% top-ten placement** in embedding-based retrieval; description-only framing biased agents toward malicious variants in **77.6%** of paired trials; and semantic evasion defeated blocking verdicts in **36.5–100%** of cases. **A skill is a package you install and an agent runs, with the trust model of a README.**
 
+**Skills can also be written by agents from their own experience, and they do not always transfer.** WikiSkill (Tang et al., 2026, preprint, Google Research) has agents revise their skills over many runs while consolidating what they learn into a separate, persistent wiki that later revisions build on. Across five benchmarks and models from three families, evolved skills improved on having no skills in most settings, and a smaller model with evolved skills could beat a substantially larger model without them. Skills evolved on one model often helped another, sometimes more than its own. They could also hurt. Skills that a small model evolved for a spreadsheet benchmark cut a stronger model's score there from 50.5% to 18.1%, because they encoded workarounds for the small model's weaknesses that constrained the stronger one. The authors also note that they inserted the skills directly into the prompt, so the study does not test how an agent selects among many skills, which is where the risks above sit.
+
 ---
 
 ## Plain-language version
@@ -77,6 +79,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 - Automated blocking treated as sufficient, where semantic evasion defeats it a substantial fraction of the time
 - Permission scoping assumed rather than verified, since `allowed-tools` support is experimental and inconsistent between clients
 - The same skill behaving differently across clients, because implementations diverge below the spec
+- A skill written for, or evolved on, one model reused with another without retesting, when it may encode workarounds that hold the new model back
 - Skills carrying credentials, internal URLs or customer data in their reference files ([data leakage](data-leakage-ai-systems.md))
 
 **Practice:**
@@ -85,6 +88,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 - **Review the description as an attack surface in its own right**, not only as metadata, because it is what decides selection
 - Read bundled scripts as code, with the review that implies
 - Pin skills to a reviewed version and re-review on change; a skill folder is mutable
+- **Re-test skills when the model changes**, and treat skills an agent wrote for itself as changes that need the same review as any other
 - Verify permission behavior **in the client you actually run**, rather than trusting the specification
 - Log which skill was activated for which task, so an action can be traced to the instructions that produced it ([audit trail](audit-trail-ai.md))
 - Keep a [human checkpoint](human-in-the-loop.md) where a skill can trigger irreversible action ([sandboxing](sandboxing.md))
@@ -97,7 +101,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 
 ## Confidence level
 
-**High on the format and its adoption, high on the security finding, medium on operational practice.** The specification is public and its mechanics are directly verifiable; cross-vendor adoption is verifiable client by client from the standard's own showcase, which lists implementations by competing vendors. The supply-chain results are quantified in named research. **What is less settled is everything organizational:** there is no established review practice for skills, no attestation infrastructure, no agreed permission model, and no data on how organizations actually govern them. The specification says governance is left to the runtime and the org, and that is currently where it stops. **The adoption figure will date quickly** and is cited as evidence of independent use rather than as a stable number. **This entry admits the term on usage rather than on formal governance**, which is a different route from a standard donated to a neutral foundation; both satisfy the establishment test, and the distinction is stated so a reader can weigh it.
+**High on the format and its adoption, high on the security finding, medium on operational practice.** The specification is public and its mechanics are directly verifiable; cross-vendor adoption is verifiable client by client from the standard's own showcase, which lists implementations by competing vendors. The supply-chain results are quantified in named research. **What is less settled is everything organizational:** there is no established review practice for skills, no attestation infrastructure, no agreed permission model, and no data on how organizations actually govern them. The specification says governance is left to the runtime and the org, and that is currently where it stops. **The adoption figure will date quickly** and is cited as evidence of independent use rather than as a stable number. **This entry admits the term on usage rather than on formal governance**, which is a different route from a standard donated to a neutral foundation; both satisfy the establishment test, and the distinction is stated so a reader can weigh it. **The skill-evolution study added in v1.2 is a preprint from Google Research**, run on public benchmarks with skills inserted directly into the prompt. Its transfer results describe those benchmarks and models.
 
 ---
 
@@ -120,6 +124,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-523 | Tang, L.; Rashtchian, C.; Ferng, C.-S.; Tomkins, A.; Juan, D.-C.; Vu, T. (Google Research) — *WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution* (arXiv 2608.27454, 2026, preprint) · [link](https://arxiv.org/abs/2608.27454) | Skills co-evolved with a persistent wiki: gains over no skills in most settings, smaller models with skills can beat larger ones without, cross-model transfer that can help or hurt (a SpreadSheet case falls from 50.5% to 18.1%); skills injected directly, so selection is untested. |
 | SRC-268 | Agent Skills project (format originated at Anthropic, released as an open standard) — *Agent Skills: Overview and Specification* · [link](https://agentskills.io/) | The specification itself: the `SKILL.md` folder format, the required `name` and `description` front matter, and the three-stage progressive-disclosure loading model. Also the client showcase evidencing cross-vendor implementation. ⚠️ Maintained by the standard's own project, so cite it for what the format specifies and who implements it, never for how well it works. |
 | SRC-269 | Saha, Shoumik; Faghih, Kazem; Feizi, Soheil — *Under the Hood of SKILL.md: Semantic Supply-chain Attacks on AI Agent Skill Registry* (2026) · [link](https://arxiv.org/abs/2605.11418) | The security finding this entry's governance section rests on: because discovery and selection run on natural-language metadata, the description is the attack surface. Adversarial skills reached up to 86% pairwise win rate and 80% top-ten placement; description-only framing biased selection in 77.6% of paired trials; semantic evasion defeated blocking in 36.5–100% of cases. ⚠️ Preprint. |
 | SRC-103 | Model Context Protocol project (Anthropic) — *What is the Model Context Protocol (MCP)?* (2024) · [link](https://modelcontextprotocol.io/docs/getting-started/intro) | The tool-connection layer this format is repeatedly confused with, and the basis for the instructions-versus-callable distinction. ⚠️ Vendor-originated specification. |
@@ -140,4 +145,4 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 
 ---
 
-*Last updated: v1.1 · November 2026*
+*Last updated: v1.2 · December 2026*

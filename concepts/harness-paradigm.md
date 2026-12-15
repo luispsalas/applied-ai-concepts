@@ -43,6 +43,8 @@ The distinction matters: the harness paradigm is the architectural claim (intell
 
 **That makes a harness component dated to a model generation**, and it reframes what a harness review is for. The obvious failure is not having built the scaffolding; **the less obvious one is keeping it after the gap it patched has closed**, paying its cost and constraining the model with a workaround for a weakness it no longer has. ⚠️ Treat this as an engineering account rather than a measured finding: it is a first-party report from a vendor describing its own products (see Confidence level).
 
+**On live websites, many failures happened in the harness, not the model.** Han (2026) built a web agent for a competition in which agents operate real sites to find a verifiable answer, and placed second. The report breaks every step into a round trip with four stages. The model's reply is parsed into an action, the action takes effect on the page, the result is reported back, and the model is shown what it needs to see next. A mismatch in screen coordinates put every click at three quarters of its intended position. Clicks on dropdown menus, inside embedded frames and in text boxes failed silently, and control tokens the model generated were typed into search boxes in 4.9% of task runs. Fixing those stages, with the same model throughout, raised the official score from 31.0 to 57.0 across four submissions. The author's advice is to check that the model's decisions reach the page, and that the page's response reaches the model, before blaming the model. ⚠️ A competition report on one model, with component evidence from small task sets and one run per official score, as the author states (see Confidence level).
+
 ---
 
 ## Plain-language version
@@ -77,11 +79,13 @@ Four implications:
 - Governance attention focused on model selection while harness configuration remains informal or undefined. The model doesn't enforce policies. The harness does.
 - Capability treated as permission by default: if the model can access a tool or data source, it does, because no one specified otherwise.
 - System prompts and permission models that are not versioned, not owned, and not subject to change review.
+- An agent failure attributed to the model without checking whether its actions reached the system and the results came back intact
 - Constraints added speculatively and never revisited, so no one can say which rule prevents which failure, and the configuration accretes instead of ratcheting.
 
 **Practice:**
 - Treat harness configuration (permission model, tool contracts, system prompt, logging setup) as a governed artifact: versioned, owned, and change-reviewed the same way as any production configuration.
 - Separate capability assessment ("can it do X?") from permission design ("should it be allowed to, for whom, under what conditions?"). These are different questions answered by different people.
+- **Test the round trip, not only the model.** Confirm that each action the model chooses is executed as intended and that what comes back is reported accurately, and log both sides so a failure can be placed
 - Tie each harness constraint to the observed failure that motivated it, so the control layer accumulates reviewable institutional memory instead of undocumented accretion.
 
 **Key accountability owner:** Harness owner, the role or team responsible for configuring, versioning, and reviewing the control layer that sits between the model and the world.
@@ -92,7 +96,7 @@ Four implications:
 
 ## Confidence level
 
-**Medium-High.** The paradigm is well-established in production AI engineering (2023–present), and *harness engineering* was named in practitioner writing in February 2026 and treated as a discipline within months (Hashimoto; OpenAI; Trivedy; Böckeler; Osmani), with a single-author academic treatment of harness components and a source-level study of eleven production systems, both preprints. Its application to governance and organizational design is newer and still developing. ⚠️ **The co-evolution claim added in v1.4 is a first-party engineering account**, from Anthropic engineers describing their own harness around their own models, at a third-party conference. It is cited for the *practice pattern* (build scaffolding for a gap, delete it when the gap closes) and for their worked example of components they removed; **the run-length and cost figures in the same talk are self-reported with no published method and are not cited here.** Treat the pattern as a hypothesis worth testing on your own stack rather than as a measured result. ⚠️ **The eleven-system study added in v1.5 is a consultancy preprint** that reads source code rather than measuring behavior. Its Claude Code analysis rests on an unofficial source snapshot, and all its counts date to July 2026 releases, so cite it for structure rather than for current inventory. The dates of first use added in v1.6 come from the posts themselves. An earlier use elsewhere cannot be ruled out, and the OpenAI and LangChain posts are vendor accounts cited only for when and how they used the term.
+**Medium-High.** The paradigm is well-established in production AI engineering (2023–present), and *harness engineering* was named in practitioner writing in February 2026 and treated as a discipline within months (Hashimoto; OpenAI; Trivedy; Böckeler; Osmani), with a single-author academic treatment of harness components and a source-level study of eleven production systems, both preprints. Its application to governance and organizational design is newer and still developing. ⚠️ **The co-evolution claim added in v1.4 is a first-party engineering account**, from Anthropic engineers describing their own harness around their own models, at a third-party conference. It is cited for the *practice pattern* (build scaffolding for a gap, delete it when the gap closes) and for their worked example of components they removed; **the run-length and cost figures in the same talk are self-reported with no published method and are not cited here.** Treat the pattern as a hypothesis worth testing on your own stack rather than as a measured result. ⚠️ **The eleven-system study added in v1.5 is a consultancy preprint** that reads source code rather than measuring behavior. Its Claude Code analysis rests on an unofficial source snapshot, and all its counts date to July 2026 releases, so cite it for structure rather than for current inventory. The dates of first use added in v1.6 come from the posts themselves. An earlier use elsewhere cannot be ruled out, and the OpenAI and LangChain posts are vendor accounts cited only for when and how they used the term. **The web-agent report added in v1.7 is a single-author competition report**, on one model with no same-model baseline on the hidden test set. It shows that harness defects can dominate a score, not how often they do.
 
 ---
 
@@ -114,6 +118,7 @@ Four implications:
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-522 | Han, Jiangang — *WebFovea: When the Model Is Right but the Click Is Wrong — Reliable Round Trips for Vision-Based Web Agents on Live Websites* (arXiv 2610.03036, 2026, technical report) · [link](https://arxiv.org/abs/2610.03036) | Four-stage round trip (parsing, execution, feedback, observation); harness defects on live sites (clicks at 3/4 of intended coordinates, silent failures on dropdowns, iframes and text boxes, chat-template tokens in 4.9% of episodes); same model, score 31.0 to 57.0 from harness changes; stated limits. |
 | SRC-018 | Böckeler, Birgitta — *Harness engineering for coding agent users* (martinfowler.com, 2026) · [link](https://martinfowler.com/articles/harness-engineering.html) | Authoritative definition of the harness as the infrastructure surrounding the model. Introduces guides (feedforward controls that steer before the agent acts) vs sensors (feedback controls that observe after). Direct grounding for the core claim that intelligence and control are separate architectural layers. |
 | SRC-019 | Hu Wei — *Architectural Design Decisions in AI Agent Harnesses* (arXiv:2604.18071, 2026) · [link](https://arxiv.org/html/2604.18071v1) | Systematic academic treatment of harness components: state/persistence, security/governance, orchestration/tool use, memory, observability, and evals. A single-author preprint grounding the harness component list in the technical definition. |
 | SRC-071 | Osmani, Addy — *Agent Harness Engineering* (O'Reilly Radar, 2026) · [link](https://www.oreilly.com/radar/agent-harness-engineering/) | A synthesis (May 2026) of harness engineering as a discipline and of the *agent = model + harness* formulation, which it credits to Trivedy: the observed gap between model capability and system behavior is largely a harness gap. Source for the failure-driven ratchet, in which constraints are earned from observed failures and each rule is traceable to a specific thing that went wrong. |
@@ -139,4 +144,4 @@ Four implications:
 
 ---
 
-*Last updated: v1.6 · November 2026*
+*Last updated: v1.7 · December 2026*
