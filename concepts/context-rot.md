@@ -26,6 +26,8 @@ Context rot is the degradation of a model's performance as its input grows, hold
 
 **The cross-vendor measurement is what turned it into a general claim.** Chroma evaluated 18 frontier models, including releases from four competing vendors, and reports that reliability decreases significantly with longer inputs *even on simple tasks* such as retrieval and text replication. Their framing is the useful one: models **do not use their context uniformly**, and performance grows increasingly unreliable as input length grows.
 
+**Keeping track of what changed is a separate and harder problem.** Most long-context tests ask a model to find one fact. StateBench (Petty, Merrill and Sabharwal, 2026, preprint, Allen Institute for AI) asks it to follow a long series of updates, such as people moving between rooms or spreadsheet cells changing, and to report the final state. It grades the updates in four levels of difficulty. Four frontier models from Google, Anthropic and OpenAI handled the two easier levels well, including values that get overwritten. On the two harder levels, where an update depends on the current value, they fell to chance once inputs reached between 10,000 and 64,000 tokens. Summarizing a long case history, a ledger or an agent's own log can require this kind of tracking rather than lookup.
+
 **Three consequences follow for anything built on long inputs:**
 
 - **A [RAG](rag.md) system that retrieves more passages does not thereby know more.** Adding a twentieth document can lower the answer quality that ten produced, and the retrieval metrics will look better while the answers get worse.
@@ -78,6 +80,7 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 - "It fits in the context window" offered as an assurance that the model considered the whole input
 - Long-context capacity in a vendor claim treated as evidence of uniform attention ([supply chain risk](supply-chain-risk-ai.md))
 - Poor answers met by adding more context, with no test of whether that helps
+- Long-context results that only test finding a fact, for a system whose job is to follow changes across the input
 - Critical instructions or policy text placed in the middle of a long system prompt ([system prompt](system-prompt.md))
 - Agent runs with unbounded context growth and no compaction strategy ([context compaction](context-compaction.md))
 - A model version upgrade assumed to have fixed it, with no re-measurement ([model version and update](model-version-update.md))
@@ -89,6 +92,7 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 - Test retrieval systems for the passage count at which answers stop improving, and cap there rather than at the window limit ([RAG](rag.md))
 - **Prefer selecting the right context over supplying all available context** ([context engineering](context-engineering.md))
 - Give long-running agents an explicit compaction or summarization strategy, and know what it discards ([context compaction](context-compaction.md))
+- Where the task is following changes (a ledger, a case history, an agent's log), test state tracking at production length, not only retrieval of a single fact
 - Re-measure after any model change, because this is a per-model behavior, not a fixed property of the technique
 - Where a long input is unavoidable, chunk the task rather than the prompt, so each pass operates in the reliable regime ([prompt chaining](prompt-chaining.md))
 
@@ -100,7 +104,7 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 
 ## Confidence level
 
-**High on the effect, moderate on the term.** The underlying finding is peer-reviewed (TACL) and independently reproduced at scale across 18 models from four competing vendors, which is unusually strong evidence for a claim about model behavior. **Two caveats worth carrying.** The cross-vendor measurement comes from a **retrieval-infrastructure vendor**, for whom "long context degrades" is a commercially useful finding. The measurement is published with its method and the peer-reviewed antecedent agrees with it, but the framing is not disinterested. And **the magnitude is model-specific and dates quickly**: the direction is robust, the numbers are a snapshot of a particular set of releases, so this entry deliberately quotes no percentage. **A figure sometimes attached to the 2023 paper, a drop of more than thirty points, is not in its abstract and was not verified here**; it is omitted rather than repeated.
+**High on the effect, moderate on the term.** The underlying finding is peer-reviewed (TACL) and independently reproduced at scale across 18 models from four competing vendors, which is unusually strong evidence for a claim about model behavior. **Two caveats worth carrying.** The cross-vendor measurement comes from a **retrieval-infrastructure vendor**, for whom "long context degrades" is a commercially useful finding. The measurement is published with its method and the peer-reviewed antecedent agrees with it, but the framing is not disinterested. And **the magnitude is model-specific and dates quickly**: the direction is robust, the numbers are a snapshot of a particular set of releases, so this entry deliberately quotes no percentage. **A figure sometimes attached to the 2023 paper, a drop of more than thirty points, is not in its abstract and was not verified here**; it is omitted rather than repeated. **StateBench, added in v1.1, is a preprint** from a nonprofit research institute. It tested the frontier models in one answer format, and the authors report that results differ across formats.
 
 ---
 
@@ -128,6 +132,7 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 | SRC-333 | Hong, Kelly; Troynikov, Anton; Huber, Jeff (Chroma) — *Context Rot: How Increasing Input Tokens Impacts LLM Performance* (Chroma Research, 14 July 2025) · [link](https://www.trychroma.com/research/context-rot) | The anchor for the term and the cross-vendor measurement: 18 frontier models across four competing vendors, with reliability decreasing as input length grows even on simple retrieval and replication tasks, and the framing that models **do not use their context uniformly**. ⚠️ Vendor-produced by a retrieval-infrastructure company, and not peer-reviewed, so cite the measurement, not the framing. |
 | SRC-149 | Liu, N.F.; Lin, K.; Hewitt, J.; Paranjape, A.; Bevilacqua, M.; Petroni, F.; Liang, P. — *Lost in the Middle: How Language Models Use Long Contexts* (2023) · [link](https://arxiv.org/abs/2307.03172) | The peer-reviewed antecedent (TACL) and the independent corroboration: performance is highest when relevant information is at the beginning or end and **significantly degrades in the middle of long contexts, even for explicitly long-context models**. ⚠️ No percentage figure is quoted here; the widely repeated 30-point number is not in the abstract. |
 | SRC-342 | Lee, Timothy B. (Understanding AI) — *Context rot: the emerging challenge that could hold back LLM progress* (2025) · [link](https://www.understandingai.org/p/context-rot-the-emerging-challenge) | Registered as **evidence of independent adoption** for the term-status call rather than for any factual claim, with an independent journalist with no product to sell treating the term as a named phenomenon. ⚠️ Secondary; all measurements belong to the two rows above. |
+| SRC-521 | Petty, J.; Merrill, W.; Sabharwal, A. (Allen Institute for AI) — *A Fine-Grained Hierarchy and Benchmark for State Tracking in Language Models* (arXiv 2611.03094, 2026, preprint) · [link](https://arxiv.org/abs/2611.03094) | StateBench: four tiers of state tracking; frontier models from Google, Anthropic and OpenAI do well on the two easier tiers and fall to chance on the two harder ones at 10K to 64K tokens; results vary by format. |
 | SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | The practitioner framing for why agent workloads trend into the degraded regime: long-running loops accumulate context by construction. ⚠️ Vendor-produced, and used for the architectural observation only. |
 
 ---
@@ -143,4 +148,4 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*

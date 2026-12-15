@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.81 — December 2026
+
+**Two entries learn what memory and long inputs fail at. No new entries; count stays at 158.**
+
+- `memory-ai-systems` — v1.0 → **v1.1**
+- `context-rot` — v1.0 → **v1.1**
+
+**Raw history is a strong baseline, and a memory test can measure its own defects.** *Memory (AI Systems)* adds Bao et al., in which plain retrieval over the raw conversation beat more complex memory systems on most long-conversation benchmarks, at a stated privacy cost. It also adds Son et al., who traced an apparent memory benefit to four measurement defects. New watch and practice points cover both.
+
+**Following changes is harder than finding a fact.** *Context Rot* adds StateBench (Petty et al., Allen Institute for AI). Frontier models track simple updates well but fall to chance on harder ones at 10,000 to 64,000 tokens. These sources came from the memory and context group of the Review Pending queue.
+
 ## v1.80 — December 2026
 
 **Three entries learn what an evaluation result can and cannot show. No new entries; count stays at 158.**
