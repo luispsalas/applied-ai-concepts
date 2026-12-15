@@ -30,6 +30,8 @@ Core techniques:
 
 Prompt engineering is task-level work. It shapes a single interaction. It is distinct from, and operates within, the broader environment defined by context engineering.
 
+**Formatting that carries no meaning can still move a score a long way.** Sclar et al. (ICLR 2024) varied only how few-shot prompts were laid out, such as field names, separators, spacing and letter casing, while keeping their content fixed. Several widely used open models proved extremely sensitive, with accuracy on one task differing by up to 76 points for LLaMA-2-13B across formats. The sensitivity persisted with larger models, more examples and instruction tuning. How well a format worked for one model only weakly predicted how well it worked for another, so comparing models on a single fixed format can favor one by accident. The authors recommend reporting a range of results across plausible formats instead of one number.
+
 ---
 
 ## Plain-language version
@@ -62,10 +64,12 @@ That said, prompt engineering is a genuine high-leverage skill at the practition
 **Watch for:**
 - System prompts deployed without version control: no history of what changed, when, or why. An unversioned system prompt cannot be audited.
 - Prompt optimization applied to problems that live at the context or harness layer. Iterating on phrasing when the issue is information architecture or access control is optimizing the wrong lever.
+- A model comparison or prompt change judged on one prompt format, when an equally reasonable format could reverse the result
 - Adversarial input scenarios not assessed: production prompts tested only under cooperative conditions, leaving injection and manipulation vectors unexamined.
 
 **Practice:**
 - Version and change-review system prompts before production deployment. Treat prompt changes the same as configuration changes, so they are staged, reviewed, and logged.
+- When comparing models or prompt versions, test several plausible formats and report the spread, not a single score
 - Separate the prompt engineering task (what does the model need to be told?) from the harness configuration task (what is the model allowed to do?). These are different questions answered at different layers.
 
 **Key accountability owner:** System prompt owner, the role responsible for authoring, versioning, and reviewing the baseline instructions that govern model behavior in production.
@@ -76,7 +80,7 @@ That said, prompt engineering is a genuine high-leverage skill at the practition
 
 ## Confidence level
 
-**High.** Prompt engineering is a recognized discipline with stable core techniques and active research frontiers (2022–present). Some specific techniques evolve as models improve; the underlying principles (clarity, structure, example provision, constraint specification) are durable.
+**High.** Prompt engineering is a recognized discipline with stable core techniques and active research frontiers (2022–present). Some specific techniques evolve as models improve; the underlying principles (clarity, structure, example provision, constraint specification) are durable. **The formatting-sensitivity finding added in v1.2 is peer-reviewed** (ICLR 2024) and was measured on open models in few-shot settings. The size of the effect will differ for current models, though the authors found it did not disappear with scale.
 
 ---
 
@@ -94,6 +98,7 @@ That said, prompt engineering is a genuine high-leverage skill at the practition
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-013 | Anthropic — *Prompt engineering overview* (documentation, 2024) · [link](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | Official taxonomy of prompt engineering techniques: role assignment, few-shot examples, chain-of-thought prompting, constraint specification. Authoritative naming conventions for the core techniques listed in the technical definition. |
+| SRC-530 | Sclar, M.; Choi, Y.; Tsvetkov, Y.; Suhr, A. — *Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting* (ICLR 2024) · [link](https://arxiv.org/abs/2310.11324) | Meaning-preserving format changes move few-shot accuracy by up to 76 points (LLaMA-2-13B); sensitivity persists with size, shots and instruction tuning; best formats correlate weakly across models; FormatSpread reports a range. |
 | SRC-014 | OpenAI — *Prompt engineering* (documentation, 2023) · [link](https://platform.openai.com/docs/guides/prompt-engineering) | Official guide covering system messages, role assignment, formatting, and few-shot patterns. Second authoritative reference corroborating the technique taxonomy. |
 | SRC-011 | Karpathy, Andrej — *"Context engineering is the delicate art and science…"* (X post, 2025) · [link](https://x.com/karpathy/status/1937902205765607626) | Canonical distinction between prompt engineering (short task instructions) and context engineering (designing the full information environment), which grounds the claim that prompt engineering is a distinct, narrower discipline. |
 | SRC-012 | LangChain — *Context Engineering for Agents* (2025) · [link](https://blog.langchain.com/context-engineering-for-agents/) | Practitioner framing distinguishing context engineering from prompt engineering at the system level; argues runtime context construction matters more than prompt wording at production scale. |
@@ -111,4 +116,4 @@ That said, prompt engineering is a genuine high-leverage skill at the practition
 
 ---
 
-*Last updated: v1.1 · May 2026*
+*Last updated: v1.2 · December 2026*

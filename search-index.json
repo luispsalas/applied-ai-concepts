@@ -465,8 +465,8 @@
         "Data Governance",
         "Privacy"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "data-leakage-ai-systems",
         "inference",
@@ -484,7 +484,8 @@
         "SRC-063",
         "SRC-105",
         "SRC-126",
-        "SRC-273"
+        "SRC-273",
+        "SRC-529"
       ],
       "path": "concepts/ai-gateway.md"
     },
@@ -5129,8 +5130,8 @@
       "tags": [
         "Prompting"
       ],
-      "version": "v1.1",
-      "updated": "May 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "guardrails-ai-systems",
@@ -5141,7 +5142,8 @@
         "SRC-011",
         "SRC-012",
         "SRC-013",
-        "SRC-014"
+        "SRC-014",
+        "SRC-530"
       ],
       "path": "concepts/prompt-engineering.md"
     },

@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.84 — December 2026
+
+**Two entries learn what routing and formatting cost. No new entries; count stays at 158.**
+
+- `ai-gateway` — v1.0 → **v1.1**
+- `prompt-engineering` — v1.1 → **v1.2**
+
+**Switching models loses the cache.** *AI Gateway* adds a production study of GitHub Copilot traffic (Liu et al., Microsoft Azure Research). The provider's cache covered 52% of tokens across turns but only 6% after a model switch, so routing a long conversation to a cheaper model can cost more than it saves.
+
+**Layout alone can move a score by tens of points.** *Prompt Engineering* adds Sclar et al. (ICLR 2024): changes to prompt formatting that carry no meaning moved accuracy by up to 76 points, so comparisons should report a range across formats. These sources came from the practice and tooling group of the Review Pending queue.
+
 ## v1.83 — December 2026
 
 **Four entries add new evidence on safety and alignment. No new entries; count stays at 158.**
