@@ -4037,8 +4037,8 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-disclosure-attribution",
@@ -4060,7 +4060,9 @@
         "SRC-121",
         "SRC-129",
         "SRC-199",
-        "SRC-201"
+        "SRC-201",
+        "SRC-536",
+        "SRC-537"
       ],
       "path": "concepts/model-card-system-card.md"
     },

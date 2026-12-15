@@ -24,6 +24,8 @@ A structured disclosure accompanying a released model. The originating proposal 
 
 **Model card versus system card.** A *model card* documents the model, covering capabilities, evaluations, limitations and training data. A *system card* documents the deployed system: the model plus its [guardrails](guardrails-ai-systems.md), retrieval layer, [tools](tool-use.md), [system prompt](system-prompt.md), and human oversight. The distinction matters because **you deploy systems, not models**. The model card describes a component, and most of what determines behavior in production sits outside it.
 
+**Two cards published a week apart show how far the label can drift from the content.** OpenAI's system card for GPT-6.2 in ChatGPT (November 23, 2026) reports its preparedness ratings for biological, chemical, cyber and self-improvement risk, jailbreak and prompt-injection robustness, hallucinations, health, alignment and monitorability. Its safety evaluations with challenging prompts, though, "are run on the model without system-level safeguards," so that the model's own behavior can be judged, and several sections send the reader to the separate GPT-6.2 System Card for detail. Google DeepMind's model card for Gemini 4 Neon (November 18, 2026) defers its training data, architecture and acceptable-use sections to the card of Gemini 4 Carbon, from which Neon was adapted. Its safety results are automated evaluations, "not human evaluation or red teaming," reported as changes against a sibling model. Its frontier-risk determinations are carried forward from Gemini 4 Argon, because the capability gain Google measured fell below the threshold that would have required a full new assessment. Both are the developer's own reports. Neither tells a deployer how the model behaves inside the deployer's own system, so a card has to be read for which model, which configuration and which round of testing each result describes.
+
 **Where it sits in the documentation family.** Datasheets (covered under [Data Provenance / Lineage](data-provenance-lineage.md)) document the *dataset*; model cards document the *model*; system cards document the *deployment*. They share a lineage (the same authors are on both foundational papers) and the same underlying argument: a component released without documented operating characteristics puts the burden of discovering them on whoever uses it.
 
 **Increasingly a duty rather than a courtesy.** The EU AI Act requires technical documentation for high-risk systems and a sufficiently detailed summary of training content from general-purpose model providers. The card is the recognized shape that documentation has converged on, but note what regulation obliges is *documentation*, not specifically a model card, and the two are not automatically the same artifact.
@@ -64,12 +66,14 @@ There is also a distinction worth holding onto. A model card describes the model
 - Provider evaluation populations that do not resemble your users, treated as transferable
 - No system card for internally assembled systems, where the model is documented and the deployment is not
 - Fine-tuned and adapted models inheriting the base model's card, which no longer describes them
+- A vendor card whose results were carried forward from another model, or measured without the safeguards the deployed product runs, read as if it described the product in use
 - Cards treated as launch artifacts and never revised, while the model behind an API changes (see Model Version & Update, and [model/data drift](model-data-drift.md))
 - Regulatory technical documentation and a model card treated as the same deliverable when the obligation may require more
 
 **Practice:**
 - Make card review a gate in model selection, with the limitations section read and its gaps recorded, including "not disclosed," which is a finding
 - **Write a system card for anything you assemble**, covering the components the model card cannot: guardrails, retrieval scope, prompts, tools, oversight, and known failure modes in *your* context
+- For each vendor card, note which model and configuration every result covers, and whether it was measured for this model or carried forward from another
 - Re-evaluate on your own population rather than accepting the provider's disaggregation as covering your users
 - Version the card with the system, and set a re-issue trigger on material change. A card that describes an earlier version is worse than none, because it is trusted
 - Where you fine-tune, document the adaptation set and re-run the evaluations that the base card reports
@@ -83,7 +87,7 @@ There is also a distinction worth holding onto. A model card describes the model
 
 ## Confidence level
 
-**Medium-High.** The format, its purpose and the disaggregation requirement are peer-reviewed and the pattern is now embedded in regulation and platform norms. **The weakness is enforcement, and it is structural:** cards are self-published, self-evaluated and voluntary in most jurisdictions, with no conformance test and no independent verification, so quality varies enormously and a card's presence says little on its own. **System card practice is markedly less mature than model card practice**; there is no established template for documenting an assembled deployment, and the guidance above is a reasoned extension of the model-card argument rather than a settled standard.
+**Medium-High.** The format, its purpose and the disaggregation requirement are peer-reviewed and the pattern is now embedded in regulation and platform norms. **The weakness is enforcement, and it is structural:** cards are self-published, self-evaluated and voluntary in most jurisdictions, with no conformance test and no independent verification, so quality varies enormously and a card's presence says little on its own. **System card practice is markedly less mature than model card practice**; there is no established template for documenting an assembled deployment, and the guidance above is a reasoned extension of the model-card argument rather than a settled standard. **The two worked examples added in v1.1 are vendor self-reports**, chosen from two developers so that neither format stands in for the genre. Both cards are living documents. The OpenAI card was revised on December 14, 2026, after the capture registered for it.
 
 ---
 
@@ -109,6 +113,8 @@ There is also a distinction worth holding onto. A model card describes the model
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-536 | OpenAI — *GPT-6.2 in ChatGPT System Card* (Deployment Safety Hub, November 23, 2026; change log to December 14, 2026) · [link](https://deploymentsafety.openai.com/gpt-6-2-chatgpt) | Worked example of a current system card: preparedness ratings, robustness, health, alignment and monitorability sections; safety evaluations with challenging prompts "run on the model without system-level safeguards"; several sections defer to the GPT-6.2 System Card. Vendor self-report. |
+| SRC-537 | Google DeepMind — *Gemini 4 Neon Model Card* (November 18, 2026) · [link](https://deepmind.google/models/model-cards/gemini-4-neon/) | Worked example of a current model card: training data, architecture and acceptable use deferred to the Gemini 4 Carbon card; automated safety evaluations "not human evaluation or red teaming", reported against a sibling model; frontier-risk determinations carried forward from Gemini 4 Argon below the capability-change threshold. Vendor self-report. |
 | SRC-201 | Mitchell, M.; Wu, S.; Zaldivar, A.; Barnes, P.; Vasserman, L.; Hutchinson, B.; Spitzer, E.; Raji, I.D.; Gebru, T. — *Model Cards for Model Reporting* (ACM FAT*, 2019) · [link](https://doi.org/10.1145/3287560.3287596) | The format, its stated purpose as a scoping instrument, and the disaggregated-evaluation requirement that separates a working card from a brochure. ⚠️ `dl.acm.org` blocks automated clients; the DOI is live. |
 | SRC-199 | Gebru, T.; Morgenstern, J.; Vecchione, B.; Wortman Vaughan, J.; Wallach, H.; Daumé III, H.; Crawford, K. — *Datasheets for Datasets* (CACM 64(12), 2021) · [link](https://doi.org/10.1145/3458723) | The dataset-level ancestor and the component-datasheet analogy the whole documentation family rests on. |
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | Technical documentation duties for high-risk systems and the training-content summary required of general-purpose model providers. |
@@ -129,4 +135,4 @@ There is also a distinction worth holding onto. A model card describes the model
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*
