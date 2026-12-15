@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.86 — December 2026
+
+**Model Card / System Card gains two real cards as worked examples. No new entries; count stays at 158.**
+
+- `model-card-system-card` — v1.0 → **v1.1**
+
+**What a current card actually covers.** The entry adds OpenAI's GPT-6.2 in ChatGPT system card and Google DeepMind's Gemini 4 Neon model card, published a week apart. Despite its name, the system card evaluates the model without the product's safeguards. The model card defers whole sections to the model it was adapted from and carries forward risk ratings measured on another model. Both are vendor self-reports, cited as examples of the genre and not as evidence about either model. This closes the last row of the Review Pending queue.
+
 ## v1.85 — December 2026
 
 **Three entries add evidence on how governance works in practice. No new entries; count stays at 158.**
