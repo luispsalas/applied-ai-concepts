@@ -22,6 +22,8 @@ An AI gateway (also **LLM gateway** or **model gateway**) is a proxy between app
 
 **Routing is the visible feature; centralization is the actual one.** Requests can be routed by cost, latency, task complexity or business rule, but the reason this pattern became infrastructure rather than an optimization is that **it is the only architectural point where every AI request in an organization passes through one place.** By 2026 gateways are widely treated as critical AI infrastructure rather than an optional add-on, precisely because that is where cost, reliability and governance can be controlled at all.
 
+**Switching models mid-conversation has a cost the price table does not show.** A provider caches the processed form of a conversation so that the next request need not reprocess it, and a different model cannot reuse that cache. In sampled production traces of GitHub Copilot's coding agent (Liu et al., 2026, preprint, Microsoft Azure Research), covering 819 million conversations in June and July 2026, the cache covered an average of 90% of tokens within a turn and 52% across turns, but only 6% after a model switch. A router that moves a long conversation to a cheaper model can therefore pay to process the whole history again. The same traces show tool failures setting off retry loops in 9% of turns, which multiplied the compute those turns used about fourfold.
+
 **It is not orchestration.** [Orchestration](orchestration-ai-systems.md) decides *what runs and in what order*, the steps of a task. A gateway decides *which provider serves a call* and enforces what happens around it. One sequences work; the other abstracts suppliers. A system commonly has both, at different layers.
 
 **The provider-abstraction consequence is strategic rather than technical.** When applications address a gateway rather than a vendor SDK, changing model or provider becomes a configuration change instead of a rewrite. That is the practical substance behind most claims of avoiding lock-in, and it is also what makes multi-provider redundancy achievable ([systemic risk](systemic-risk-ai.md)).
@@ -72,6 +74,7 @@ There is a cost, and it deserves saying plainly. Once everything goes through on
 - Fallback to a second provider on failure, where that provider was never assessed for the same data class
 - Gateway treated as infrastructure with no owner for its *policy* configuration, only for its uptime
 - Single point of failure unexamined, with no degraded mode defined for when the gateway is down ([operational readiness](operational-readiness-ai.md))
+- Routing that switches models mid-conversation, judged on per-token price without the cost of losing the provider's cache
 - Cost controls present but usage attribution absent, so spend is bounded while accountability is not
 
 **Practice:**
@@ -80,6 +83,7 @@ There is a cost, and it deserves saying plainly. Once everything goes through on
 - **Decide log content deliberately** (metadata, or full content, with a stated retention period) rather than defaulting to capture-everything
 - Record provider, model and version per request; that record is the only basis for attributing a behavior change later ([audit trail](audit-trail-ai.md))
 - Assess every routing destination and fallback target against the data class permitted to reach it, and pin routing where jurisdiction matters
+- Route at the start of a conversation rather than in the middle where possible, and measure cache hit rates before and after any routing change
 - Define and test the degraded mode for gateway failure before it is needed
 - Name an owner for gateway *policy* distinct from the owner of gateway *uptime*, because they are different jobs and only one is usually staffed
 - Use the aggregate view for what only it can do: real cost per team, real model mix, real usage patterns ([value realization](value-realization-ai.md))
@@ -92,7 +96,7 @@ There is a cost, and it deserves saying plainly. Once everything goes through on
 
 ## Confidence level
 
-**High on the pattern, medium on practice.** The architecture is uncontroversial and implemented in numerous independent, largely open-source projects, which is what establishes the term beyond any single vendor. **The weaker ground is evidential:** most published material on gateways is written by companies selling them, and this entry deliberately cites the pattern rather than any product's claims about it. **No independent measurement is cited here for the central governance argument**, that a chokepoint is the precondition for enforceable AI policy, because it follows structurally rather than being demonstrated, and because no study of how organizations actually govern gateways was found. **The concentration risk is stated symmetrically on purpose:** vendor material describes the control benefit and rarely the data-aggregation and single-point-of-failure costs, and a reader deciding on this pattern needs both. Product names and capabilities will date quickly; the trade will not.
+**High on the pattern, medium on practice.** The architecture is uncontroversial and implemented in numerous independent, largely open-source projects, which is what establishes the term beyond any single vendor. **The weaker ground is evidential:** most published material on gateways is written by companies selling them, and this entry deliberately cites the pattern rather than any product's claims about it. **No independent measurement is cited here for the central governance argument**, that a chokepoint is the precondition for enforceable AI policy, because it follows structurally rather than being demonstrated, and because no study of how organizations actually govern gateways was found. **The concentration risk is stated symmetrically on purpose:** vendor material describes the control benefit and rarely the data-aggregation and single-point-of-failure costs, and a reader deciding on this pattern needs both. Product names and capabilities will date quickly; the trade will not. **The caching figures added in v1.1 come from a preprint by the platform operator's own research group**, on sampled traces of one coding-agent product. They describe that workload, and other traffic may cache differently.
 
 ---
 
@@ -115,6 +119,7 @@ There is a cost, and it deserves saying plainly. Once everything goes through on
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-529 | Liu, B.; Qiu, H.; Goiri, Í.; Fonseca, R.; Bianchini, R.; Choukse, E. (Microsoft Azure Research; UIUC) — *Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale* (arXiv 2608.00101, v2, 2026, preprint) · [link](https://arxiv.org/abs/2608.00101) | Sampled GitHub Copilot coding-agent traces (June to July 2026; 7.4M users, 819M conversations): KV cache hit rates 90% within a turn, 52% across turns, 6% after a model switch; tool failures drive retry loops (9% of turns, about 4× compute). |
 | SRC-273 | LiteLLM (BerriAI) — *LiteLLM Proxy Server (LLM Gateway)* documentation · [link](https://docs.litellm.ai/docs/simple_proxy) | A concrete, open-source instance of the pattern and its standard capability set: a unified interface across many providers, spend tracking and budgets per virtual key or user, rate limiting, logging, and load balancing with routing and failover. Cited as evidence that the pattern is implemented independently of any model vendor. ⚠️ Project documentation, so cite it for what the pattern comprises, not for comparative claims. |
 | SRC-063 | Covin, Chad Kwiwon (Dataiku Blog) — *Unified AI Ops: How to Scale AgentOps, MLOps, DataOps, & LLMOps* (2025) · [link](https://www.dataiku.com/stories/blog/unified-ai-ops) | Vendor treatment of centralized control across AI operations; Dataiku markets this pattern under its own name, *LLM Mesh*, which is why this entry publishes the concept under the neutral term. ⚠️ Vendor-authored. |
 | SRC-105 | Kausar, Rehan (CDO Magazine) — *AI Governance Roles: Who Owns What as AI Scales in the Enterprise* (2026) · [link](https://www.cdomagazine.tech/ai-governance/ai-governance-roles-who-owns-what-as-ai-scales-in-the-enterprise) | The ownership split this entry's accountability line rests on, with policy ownership and platform ownership being separate, and only one of them usually staffed. |
@@ -134,4 +139,4 @@ There is a cost, and it deserves saying plainly. Once everything goes through on
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*
