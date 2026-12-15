@@ -100,7 +100,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Copyright & AI Output](../concepts/copyright-ai-output.md) | Who owns what a model makes, and whether training was lawful. These are two questions, one with a US answer and one genuinely open | ✅ v1.0 |
 | [Grounding](../concepts/grounding.md) | Anchoring model outputs to specific, verifiable sources, reducing hallucination by giving the model something real to reason from | ✅ v1.0 |
 | [Knowledge Base](../concepts/knowledge-base.md) | The collection of documents an AI can look up when answering. The quality of the library determines the quality of the answers | ✅ v1.1 |
-| [Memory (AI Systems)](../concepts/memory-ai-systems.md) | How an AI remembers, covering what it keeps in a conversation, what carries over to future sessions, and what it reuses as learned skill | ✅ v1.0 |
+| [Memory (AI Systems)](../concepts/memory-ai-systems.md) | How an AI remembers, covering what it keeps in a conversation, what carries over to future sessions, and what it reuses as learned skill | ✅ v1.1 |
 | [Domain](../concepts/domain.md) | The specific field the AI is working in. What counts as a "good" or "wrong" answer depends entirely on the domain | ✅ v1.0 |
 | [Context Window](../concepts/context-window.md) | The maximum amount of text an AI model can consider at once, a hard limit on what it can reason about | ✅ v1.0 |
 | [Context (AI Systems)](../concepts/context-ai-systems.md) | Everything the model receives before it answers. It is one bounded, undifferentiated stream, assembled fresh every time | ✅ v1.0 |
@@ -110,7 +110,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Ontology](../concepts/ontology.md) | The agreed list of what kinds of things exist and how they may relate. It is a schema that quietly decides what a system can never record | ✅ v1.1 |
 | [Data Labeling](../concepts/data-labeling.md) | The human work that produces every label a model learns from and every benchmark it is judged against. It is undervalued in exactly the systems that depend on it most | ✅ v1.0 |
 | [Context Anxiety](../concepts/context-anxiety.md) | A model cutting corners because it believes its context is nearly full, degrading on its own estimate of the budget rather than on the actual limit | ✅ v1.0 |
-| [Context Rot](../concepts/context-rot.md) | Reliability falling as the input gets longer. It is the failure the context window does not warn you about, because everything still fits | ✅ v1.0 |
+| [Context Rot](../concepts/context-rot.md) | Reliability falling as the input gets longer. It is the failure the context window does not warn you about, because everything still fits | ✅ v1.1 |
 | [Generated Variables](../concepts/generated-variables.md) | Model output used as data in a later analysis, where high accuracy is not enough because the errors are not noise and the second stage cannot see them | ✅ v1.1 |
 | [Metadata](../concepts/metadata.md) | Data that describes other data, and which AI systems act on without checking, although it strips in transit, is often wrong at source, can stay unchanged while the data changes, and can be written by an attacker | ✅ v1.0 |
 

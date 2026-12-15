@@ -1633,8 +1633,8 @@
         "Evaluation",
         "Architecture"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-agent",
         "context-ai-systems",
@@ -1653,7 +1653,8 @@
         "SRC-104",
         "SRC-149",
         "SRC-333",
-        "SRC-342"
+        "SRC-342",
+        "SRC-521"
       ],
       "path": "concepts/context-rot.md"
     },
@@ -3857,8 +3858,8 @@
         "Architecture",
         "Privacy"
       ],
-      "version": "v1.0",
-      "updated": "July 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "context-engineering",
@@ -3870,7 +3871,9 @@
         "SRC-050",
         "SRC-064",
         "SRC-079",
-        "SRC-137"
+        "SRC-137",
+        "SRC-519",
+        "SRC-520"
       ],
       "path": "concepts/memory-ai-systems.md"
     },
