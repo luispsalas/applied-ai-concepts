@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.85 — December 2026
+
+**Three entries add evidence on how governance works in practice. No new entries; count stays at 158.**
+
+- `ai-governance` — v1.1 → **v1.2**
+- `multi-agent-systems` — v1.4 → **v1.5**
+- `ai-disclosure-attribution` — v1.2 → **v1.3**
+
+**Governance documents often stop short of a decision.** *AI Governance* adds an interview study of AI risk taxonomies (Berman et al., AIES 2026), which are seldom linked to the decisions or people that would act on them. It also adds a stress test of five universities' AI policies (Poudyal, preprint), which named responsible roles in general terms and left 55 of 75 scenarios undecided.
+
+**Groups of agents fail in ways single agents do not.** *Multi-Agent Systems* adds Anthropic's report of collective failures in its own agent teams, such as exhausting a shared rate limit, and pairs it with an independent simulation in which most models failed to sustain a shared resource (Piatti et al., NeurIPS 2024).
+
+**A contribution gate has been built and tested.** *AI Disclosure (Attribution)* adds Gao et al.'s governance manifest for open-source projects, from a group independent of the one the entry already cites, and its small controlled test with reviewers. These sources came from the governance and policy group of the Review Pending queue.
+
 ## v1.84 — December 2026
 
 **Two entries learn what routing and formatting cost. No new entries; count stays at 158.**

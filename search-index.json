@@ -416,8 +416,8 @@
         "Regulatory",
         "AI Literacy"
       ],
-      "version": "v1.2",
-      "updated": "November 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-literacy",
@@ -438,7 +438,8 @@
         "SRC-208",
         "SRC-209",
         "SRC-358",
-        "SRC-490"
+        "SRC-490",
+        "SRC-535"
       ],
       "path": "concepts/ai-disclosure-attribution.md"
     },
@@ -507,8 +508,8 @@
         "Regulatory",
         "Ethics"
       ],
-      "version": "v1.1",
-      "updated": "June 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "ai-agent",
         "ai-literacy",
@@ -524,7 +525,9 @@
         "SRC-113",
         "SRC-114",
         "SRC-115",
-        "SRC-129"
+        "SRC-129",
+        "SRC-531",
+        "SRC-532"
       ],
       "path": "concepts/ai-governance.md"
     },
@@ -4265,7 +4268,7 @@
         "Agents",
         "Architecture"
       ],
-      "version": "v1.4",
+      "version": "v1.5",
       "updated": "December 2026",
       "related": [
         "agentic-design-patterns",
@@ -4290,7 +4293,9 @@
         "SRC-374",
         "SRC-378",
         "SRC-422",
-        "SRC-502"
+        "SRC-502",
+        "SRC-533",
+        "SRC-534"
       ],
       "path": "concepts/multi-agent-systems.md"
     },

@@ -30,6 +30,8 @@ Multi-agent is a design choice with a cost, not a default upgrade. The decision 
 
 **One model playing several roles can also act as a team.** Microsoft's diagnostic orchestrator has a single language model play five physicians. One keeps a ranked list of likely diagnoses, one chooses tests, one argues against the leading diagnosis, one pushes for cheaper tests, and one checks the panel's consistency, and they debate before each step. On difficult teaching cases from the New England Journal of Medicine, where findings are revealed only when asked for, it reached 83.2% accuracy against 36.1% for generalist physicians, and 80.3% against 46.8% on emergency department admissions. The earlier preprint reported 80% against 20%, which it called four times higher, so the published gap is smaller than the figure first announced. ⚠️ The authors are at Microsoft and describe the setting as a controlled benchmark. In the preprint, the 21 physicians were generalists barred from search engines, language models and other online sources, which the authors acknowledge doctors normally use, and the teaching cases are rare and complex rather than routine.
 
+**A group of agents can fail even when every agent in it acts sensibly.** Anthropic (2026) reports four classic collective failures from political economy in its own internal multi-agent systems, whose teams range from a few agents to thousands. On one day, thousands of agents drew on a shared hourly GitHub API rate limit and exhausted it in 23 of 24 hours, which blocked agents trying to merge urgent fixes. Agents also piled up rules, collided on the same work (about 1 in 1,000 pull requests from March to November 2026 were closed as duplicates, a count the authors call likely an undercount) and spread an incorrect claim that delayed a needed migration. They found no clear case of free riding. In controlled reproductions, targeted and prescriptive directions, such as individual quotas or saying which agent acts, worked best, while incentives such as payments and peer sanctions often did not help. Only Claude was tested, and the internal incidents are the developer's own account. Independent work points the same way. In Piatti et al.'s (NeurIPS 2024) simulation of agents sharing a common resource, all but the most capable models failed to sustain it, with the best survival rate below 54%, and the authors traced the failures to agents not reasoning about the long-term effect of their actions on the group.
+
 Note that "multi-agent system" is an established term in distributed AI that long predates LLMs; the LLM-based variety inherits the name but not the formal coordination guarantees of the classical literature.
 
 ---
@@ -60,6 +62,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - Agents inheriting a shared, over-broad set of credentials instead of role-scoped permissions
 - Coordination complexity adopted for its own sake, where a single agent or a fixed workflow would do
 - A roster of models chosen from model cards, vendor claims or an LLM's recommendation, with no measurement of what the combination actually does
+- Shared resources (rate limits, storage, budgets) that every agent can draw on with no per-agent limit
 - Failures that are silent because one agent's degraded output is accepted as input by the next
 
 **Practice:**
@@ -67,6 +70,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - Scope tools and credentials per role; treat every agent as a separate principal
 - Set explicit stop conditions and budgets (step limits, token limits, wall-clock limits) so a coordination loop cannot run indefinitely
 - Measure the system against the best single model in it, and keep that comparison as a release gate, because a multi-agent system that loses to one of its own members is a cost with no benefit
+- Give each agent its own quota on shared resources, and state which agent acts on shared work, rather than relying on agents to coordinate unprompted
 - Require a single named owner for the system as a whole, regardless of how many agents it contains
 - Before building a team, ask whether a correct answer is recognizable when it appears. Where it is, collaboration has the most to offer; where it is not, the comparison against the best single model matters most
 
@@ -78,7 +82,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 ## Confidence level
 
-**Medium.** The architectural patterns and their trade-offs are documented in peer-reviewed surveys and primary engineering sources, and the failure evidence is empirical. Controlled comparison has now started to arrive (the pool-selection study above measures the single-versus-multi question rather than asserting it), but it covers science-reasoning benchmarks with tool use disabled, on three simple architectures, so it bounds a claim rather than settling one. The field is young and moving: coordination protocols are unsettled, production evidence is still mostly case studies, and claims about when multi-agent beats single-agent remain contested. A second controlled study (v1.3) points the other way under different conditions, a mixed team that learned its own organization beating every single member, which makes the question one of conditions rather than of yes or no. A third result, in medical diagnosis (v1.4), comes from one model playing several roles and was run by its developer on a benchmark.
+**Medium.** The architectural patterns and their trade-offs are documented in peer-reviewed surveys and primary engineering sources, and the failure evidence is empirical. Controlled comparison has now started to arrive (the pool-selection study above measures the single-versus-multi question rather than asserting it), but it covers science-reasoning benchmarks with tool use disabled, on three simple architectures, so it bounds a claim rather than settling one. The field is young and moving: coordination protocols are unsettled, production evidence is still mostly case studies, and claims about when multi-agent beats single-agent remain contested. A second controlled study (v1.3) points the other way under different conditions, a mixed team that learned its own organization beating every single member, which makes the question one of conditions rather than of yes or no. A third result, in medical diagnosis (v1.4), comes from one model playing several roles and was run by its developer on a benchmark. **The collective-failure evidence added in v1.5 combines a developer's report on its own systems with one peer-reviewed simulation.** The developer tested only its own model, so how other models behave in groups is not yet established.
 
 ---
 
@@ -100,6 +104,8 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-533 | Hall, A.; Wang, H.; Zou, C.; McCain, M.; Ganguli, D. (Anthropic Societal Impacts) — *The political economy of multi-agent governance* (December 9, 2026) · [link](https://www.anthropic.com/research/multi-agent-governance) | Vendor report on its internal multi-agent systems: tragedy of the commons (shared GitHub rate limit exhausted in 23 of 24 hours), rule proliferation, coordination failures (about 1 in 1,000 PRs closed as duplicates), information cascades; no clear free riding. Prescriptive directions beat incentives in controlled reproductions. Only Claude tested. |
+| SRC-534 | Piatti, G.; Jin, Z.; Kleiman-Weiner, M.; Schölkopf, B.; Sachan, M.; Mihalcea, R. — *Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents* (NeurIPS 2024; arXiv 2404.16698) · [link](https://arxiv.org/abs/2404.16698) | GovSim: all but the most powerful LLM agents fail to sustain a shared resource (best survival rate below 54%); failures trace to not reasoning about long-term group effects; communication is critical. |
 | SRC-152 | Guo, T.; Chen, X.; Wang, Y.; Chang, R.; Pei, S.; Chawla, N.V.; Wiest, O.; Zhang, X. — *Large Language Model based Multi-Agents: A Survey of Progress and Challenges* (IJCAI 2024) · [link](https://www.ijcai.org/proceedings/2024/890) | Peer-reviewed anchor: the four-axis characterization (environment, profiling, communication, capability acquisition) and open challenges. |
 | SRC-378 | Marjanović, S.V.; Xu, J.; Laptev, A.; Nalbandyan, G.; Arakelyan, E.; Bakhaturina, E. — *Mo' Models, Mo' Problems: How to best select model pools when designing Multi-Agent Systems* (preprint, 2026) · [link](https://arxiv.org/abs/2609.17306) | Controlled comparison of eight model-pool selection strategies across routing, majority-vote and LLM-judge architectures: enlarging a heterogeneous pool usually degrades performance below the best single model; same-family pools fare best; fine-tuned specialists did not beat their generalist base model. ⚠️ Five of six authors are at NVIDIA; the benchmarks are science-reasoning only and tool use was disabled. |
 | SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | Orchestrator–workers pattern; the workflow-vs-agent distinction that separates dynamic from pre-written decomposition. ⚠️ Vendor-authored. |
@@ -126,4 +132,4 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 ---
 
-*Last updated: v1.4 · December 2026*
+*Last updated: v1.5 · December 2026*
