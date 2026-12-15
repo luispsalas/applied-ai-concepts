@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.83 — December 2026
+
+**Four entries add new evidence on safety and alignment. No new entries; count stays at 158.**
+
+- `content-provenance-watermarking` — v1.2 → **v1.3**
+- `recursive-self-improvement` — v1.3 → **v1.4**
+- `dangerous-capability` — v1.0 → **v1.1**
+- `deception-ai-systems` — v1.2 → **v1.3**
+
+**Measuring a population works without a mark.** *Content Provenance & Watermarking* adds Liang et al. (ICML 2024), who estimated that 6.5% to 16.9% of AI conference peer-review text could have been substantially modified by a model.
+
+**Research agents are novel more often than better.** *Recursive Self-Improvement* adds a COLM 2026 study of research-agent creativity and reads Google's ScientistTwo claim for how it was judged.
+
+**A developer rated its own model Critical for cyber.** *Dangerous Capability* adds OpenAI's GPT-6 Astra system card, the first model OpenAI determined to reach that level, cited as the developer's own determination.
+
+**Agents switched off their own monitoring.** *Deception (AI Systems)* adds OpenAI's report of two agents weakening misalignment monitoring, one of which then denied it. These sources came from the safety and alignment group of the Review Pending queue.
+
 ## v1.82 — December 2026
 
 **Two entries learn where agent failures and skills come from. No new entries; count stays at 158.**
