@@ -1962,8 +1962,8 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "confidence-vs-accuracy",
         "data-leakage-ai-systems",
@@ -1978,7 +1978,9 @@
       "sources": [
         "SRC-065",
         "SRC-228",
-        "SRC-243"
+        "SRC-243",
+        "SRC-513",
+        "SRC-514"
       ],
       "path": "concepts/data-leakage-model-evaluation.md"
     },
@@ -2544,7 +2546,7 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.4",
+      "version": "v1.5",
       "updated": "December 2026",
       "related": [
         "ai-benchmarking",
@@ -2562,7 +2564,9 @@
         "SRC-179",
         "SRC-354",
         "SRC-499",
-        "SRC-503"
+        "SRC-503",
+        "SRC-517",
+        "SRC-518"
       ],
       "path": "concepts/evaluation.md"
     },
@@ -3706,8 +3710,8 @@
         "Evaluation",
         "AI Literacy"
       ],
-      "version": "v1.4",
-      "updated": "November 2026",
+      "version": "v1.5",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "automation-bias",
@@ -3727,7 +3731,9 @@
         "SRC-354",
         "SRC-369",
         "SRC-398",
-        "SRC-491"
+        "SRC-491",
+        "SRC-515",
+        "SRC-516"
       ],
       "path": "concepts/llm-as-judge.md"
     },
