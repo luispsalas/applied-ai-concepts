@@ -237,8 +237,8 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.1",
-      "updated": "November 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "agent-hooks",
         "ai-agent",
@@ -257,7 +257,8 @@
         "SRC-103",
         "SRC-268",
         "SRC-269",
-        "SRC-486"
+        "SRC-486",
+        "SRC-523"
       ],
       "path": "concepts/agent-skills.md"
     },
@@ -3092,8 +3093,8 @@
         "Architecture",
         "Agents"
       ],
-      "version": "v1.6",
-      "updated": "November 2026",
+      "version": "v1.7",
+      "updated": "December 2026",
       "related": [
         "ai-agent",
         "context-engineering",
@@ -3116,7 +3117,8 @@
         "SRC-493",
         "SRC-494",
         "SRC-495",
-        "SRC-496"
+        "SRC-496",
+        "SRC-522"
       ],
       "path": "concepts/harness-paradigm.md"
     },

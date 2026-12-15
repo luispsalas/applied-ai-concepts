@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.82 — December 2026
+
+**Two entries learn where agent failures and skills come from. No new entries; count stays at 158.**
+
+- `harness-paradigm` — v1.6 → **v1.7**
+- `agent-skills` — v1.1 → **v1.2**
+
+**The model can be right and the click wrong.** *Harness Paradigm* adds Han's web-agent report. On live websites, many failures happened in the code between the model and the page, and fixing them with the same model raised a competition score from 31.0 to 57.0.
+
+**Skills that agents write for themselves may not suit another model.** *Agent Skills* adds WikiSkill (Google Research, preprint). Evolved skills often transfer across models, but some encode one model's workarounds and hold a stronger model back, so skills need retesting when the model changes. These sources came from the harness and agents group of the Review Pending queue.
+
 ## v1.81 — December 2026
 
 **Two entries learn what memory and long inputs fail at. No new entries; count stays at 158.**
