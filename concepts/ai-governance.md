@@ -26,6 +26,10 @@ AI governance refers to the ensemble of rules, processes, roles, and controls ap
 
 The governance landscape is fragmented. A 2023 synthesis found more than 84 AI ethics and governance guidelines in circulation globally; by some estimates that figure has since exceeded 200. Convergence is occurring around a small set of principles (fairness, transparency, accountability, human oversight), but implementation standards remain inconsistent across jurisdictions and sectors.
 
+**Risk taxonomies multiply, but they seldom reach the decisions they are meant to inform.** Berman et al. (AIES 2026) interviewed 25 researchers and practitioners who build or use taxonomies of AI risks and harms, across industry, academia, civil society and government, and count more than 70 such taxonomies in circulation. They found the taxonomies weakly integrated into governance processes, for two reasons. The design choices behind a taxonomy stay invisible to the people who use it, so users treat its categories as a complete account of risk rather than as an aid to interpretation. And most taxonomies list harms without linking them to the decision points or the actors involved, which leaves accountability hard to assign. The authors note that none of their participants were based in the Global South.
+
+**A policy can name the right role and still produce no answer.** Poudyal (2026, preprint, Charles Darwin University) tested the public governance documents of five Western Australian universities, 133 documents in all, against 15 scenarios in which AI moves from assisting staff to acting for them and then replacing them. Of 75 university-scenario encounters, 6 were resolved, 14 were resolved through structured discretion and 55 were indeterminate. Governed pathways fell from 16 of 25 cases at the assisting level to 4 at the acting-for level and none at full substitution. In all 50 cases with a gap in authority, the documents named a responsible role only in general terms, without the criteria or process to decide the case. The author presents the method as a diagnostic for policy learning, not a ranking of the universities.
+
 Two structural challenges are reshaping what governance must address:
 - **The agentic shift**: AI systems that act, not just respond, planning across steps, invoking tools, and operating with reduced human oversight per action cycle. Governance designed for advisory AI does not transfer cleanly to agentic AI.
 - **Local and on-device AI**: Models running outside organizational perimeters remove the data-residency and access-control guarantees that centralized deployment provides. Governance must extend to the edge.
@@ -61,10 +65,13 @@ Three things practitioners need to understand:
 **Watch for:**
 - AI systems deployed without a defined accountability owner: no one responsible for monitoring, updating, or retiring the system. Common in shadow AI adoption where business units deploy tools outside central oversight.
 - Governance frameworks that address data and models but not agents: agentic systems that plan and act require authorization controls on actions, not just outputs. Existing frameworks frequently have no answer for this.
+- A risk taxonomy adopted as a checklist, its categories read as complete and its harms attached to no decision and no owner
+- A policy that names an owner role for AI decisions but gives that role no criteria or process for a case nobody anticipated
 - Regulatory exposure that goes unrecognized: the EU AI Act applies to systems deployed into the EU market regardless of where the deploying organization is headquartered. Organizations operating internationally cannot treat it as out of scope.
 
 **Practice:**
 - Maintain an AI system inventory: every system in use, its risk classification, its owner, its review cadence, and its retirement criteria. An ungoverned AI system is a liability that compounds.
+- Test governance against scenarios of rising autonomy (AI that assists, then acts on someone's behalf, then replaces a task), and check that each yields a named decision-maker, criteria, a process and a review
 - Adopt the NIST AI RMF as an internal reference even if not legally required, because its Govern / Map / Measure / Manage structure maps cleanly to organizational accountability design.
 
 **Key accountability owner:** AI governance owner, the role (individual or function) responsible for maintaining the organization's AI governance framework, system inventory, and compliance posture.
@@ -75,7 +82,7 @@ Three things practitioners need to understand:
 
 ## Confidence level
 
-**High.** Core governance principles (accountability, transparency, human oversight) are stable and widely endorsed. Regulatory frameworks (NIST AI RMF, EU AI Act) are published and in force. Implementation standards and agentic governance norms are active development areas, and this entry will require revision as the regulatory landscape consolidates.
+**High.** Core governance principles (accountability, transparency, human oversight) are stable and widely endorsed. Regulatory frameworks (NIST AI RMF, EU AI Act) are published and in force. Implementation standards and agentic governance norms are active development areas, and this entry will require revision as the regulatory landscape consolidates. **The evidence on governance in practice added in v1.2 is early.** The taxonomy study is peer-reviewed but rests on 25 interviews from the US, Europe, the UK and Australia, and the university stress test is a single-author preprint on five institutions in one region.
 
 ---
 
@@ -94,6 +101,8 @@ Three things practitioners need to understand:
 
 | ID | Source | Contribution to this entry |
 |---|---|---|
+| SRC-531 | Berman, G.; Cooper, N.; Hwang, A.H.-C.; Deng, W.H.; Shelby, R.; Hutchinson, B. (ANU; Cornell; USC; Microsoft Research; Google Research) — *"Death by a thousand taxonomies?": AI Risk Classification In Practice* (AIES 2026; arXiv 2608.06831, v3) · [link](https://arxiv.org/abs/2608.06831) | 25 interviews on how sociotechnical outcome taxonomies are built and used: weakly integrated into governance; categories treated as exhaustive; harms not linked to decision points or actors, so accountability is hard to assign. No Global South participants (stated limitation). |
+| SRC-532 | Poudyal, Biranchi (Charles Darwin University) — *Stress-testing university AI governance: A prospective method for locating policy breakpoints* (arXiv 2608.28925, 2026, preprint) · [link](https://arxiv.org/abs/2608.28925) | Institutional AI Governance Stress Testing on 133 public documents from five Western Australian universities and 15 scenarios: 6 of 75 encounters resolved, 14 by structured discretion, 55 indeterminate; all 50 authority-gap cases named a role only generically. |
 | SRC-001 | NIST — *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023) · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Primary framework reference: four-function structure (Govern, Map, Measure, Manage), risk management posture, organizational accountability design. Authoritative US government publication. |
 | SRC-036 | Jobin, A.; Ienca, M.; Vayena, E. — *The global landscape of AI ethics guidelines* (Nature Machine Intelligence 1(9), pp. 389–399, 2019) · [link](https://doi.org/10.1038/s42256-019-0088-2) | Synthesis of 84+ AI ethics/governance guidelines globally; convergence around fairness, transparency, accountability, human oversight; fragmentation in implementation standards. Peer-reviewed. |
 | SRC-129 | European Parliament — *EU Artificial Intelligence Act* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | Risk-tiered compliance model; extraterritorial scope for EU market deployment; prohibited AI practices; high-risk system requirements. Primary legal source. |
@@ -115,4 +124,4 @@ Three things practitioners need to understand:
 
 ---
 
-*Last updated: v1.1 · June 2026*
+*Last updated: v1.2 · December 2026*
