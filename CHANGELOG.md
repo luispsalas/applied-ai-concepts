@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.87 — December 2026
+
+**Guardrails explains its limits in plain language. No new entries; count stays at 158.**
+
+- `guardrails-ai-systems` — v1.1 → **v1.2**
+
+**Complete coverage, said plainly.** The plain-language version now carries a point the technical definition makes from two 2026 results. Complete coverage is out of reach for the designs those results model, so guardrails need updating and work best alongside other protections, and a promise of total protection describes only the cases that were tested. No new sources.
+
 ## v1.86 — December 2026
 
 **Model Card / System Card gains two real cards as worked examples. No new entries; count stays at 158.**

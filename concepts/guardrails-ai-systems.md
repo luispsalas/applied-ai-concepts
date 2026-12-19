@@ -32,6 +32,8 @@ Neither result makes guardrails pointless. The NIST proof gives attackers no rec
 
 Guardrails are the fences around an AI system: rules that check what goes in and what comes out, and block or flag anything outside the lines. They work like a reviewer that inspects the AI's work before it reaches you, or a lock that stops it from taking actions it shouldn't.
 
+Complete coverage is out of reach. In 2026 two mathematical proofs showed it for fences built from a list of rules and for filters that rewrite a request before the AI sees it. However carefully the rules are written, some cleverly worded request will find a way past them. That does not make guardrails useless. It means they need updating as new tricks appear and work best alongside other protections. Anyone promising total protection is describing only the cases they tested.
+
 ---
 
 ## AI literacy notes
@@ -112,4 +114,4 @@ Guardrails are the fences around an AI system: rules that check what goes in and
 
 ---
 
-*Last updated: v1.1 · October 2026*
+*Last updated: v1.2 · December 2026*
