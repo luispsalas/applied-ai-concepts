@@ -4,11 +4,11 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**213 terms tracked — 158 published, 55 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**214 terms tracked — 159 published, 55 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
-| `established` | Recognized term of art, in independent use. | 146 |
+| `established` | Recognized term of art, in independent use. | 147 |
 | `emerging` | Real and in use, but definitions still vary between sources. | 15 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 4 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
@@ -171,6 +171,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | Pax Silica | `declined` | **no — declined** | DECLINED ON SCOPE, triaged Nov 17 2026. A named US government initiative, not an AI concept. PRIMARY: US State Department fact sheet "Outcomes of the Second Pax Silica Summit" (Jun 26 2026; read from a Wayback capture of Nov 9 2026 because the live page refuses scripts). Launched in December 2025 by Under Secretary for Economic Affairs Jacob Helberg as the Department's flagship effort on AI and supply-chain security, spanning critical minerals, energy, advanced manufacturing, semiconductors and AI infrastructure. The June summit added ten signatories (Argentina, Chile, Costa Rica, El Salvador, the European Union, Germany, Greece, Kazakhstan, the Netherlands, Panama) for 24 in all; Taiwan endorsed the principles through a separate joint statement. About three dozen economies also signed a Joint Statement on AI Opportunity backing a pro-growth, pro-innovation regulatory approach. Other deliverables: a planned AI supply-chain credentialing and provenance pilot with Panama's ports and customs, and a Stanford-State Department advanced manufacturing curriculum. ⚠️ A keynote by Nina Schick (Nov 13 2026, auto-captions) says all EU countries are signatories and the Netherlands was among the first; the fact sheet shows the EU signing as a bloc with five member states signing individually, and the Netherlands joining in June 2026. ROUTE: cite the fact sheet as a source in a future Sovereign AI entry rather than as an entry of its own. |
 | [Performativity (LLMs)](../concepts/performativity-llms.md) | `emerging` | yes | Performativity is established in philosophy (Austin) and in ML as 'performative prediction' (Perdomo et al.); its application to LLM effects on human language is recent and still settling. |
 | [Permission Model (AI)](../concepts/permission-model-ai.md) | `established` | yes |  |
+| [Perplexity (LLMs)](../concepts/perplexity-llms.md) | `established` | yes | DRAFTED v1.0 Dec 22 2026 (perplexity-llms), user request. The ML metric, not the AI search company (collision noted on the entry). CHECK 1: Jelinek et al. 1977 (SRC-538); standard metric in Jurafsky and Martin (SRC-246). CHECK 3: definition stable, applications vary. CHECK 4: not covered before. Pertinence score 3 set by Claude, for the owner to confirm. |
 | [Persistent Synthesis](../concepts/persistent-synthesis.md) | `emerging` | yes | Rests on a widely validated practitioner insight; the extended framework carries known specification gaps. |
 | [Power Seeking](../concepts/power-seeking.md) | `established` | yes |  |
 | [Pre-training](../concepts/pre-training.md) | `established` | yes |  |

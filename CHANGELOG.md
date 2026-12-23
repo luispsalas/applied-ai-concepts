@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.88 — December 2026
+
+**One new entry. Count 158 → 159.**
+
+- `perplexity-llms` — **new**, v1.0
+
+**A measure of surprise, often read as something else.** Perplexity scores how predictable a text is to a language model. The entry explains the metric, where it came from, and why a better score does not mean a more truthful or useful system. It is about the metric, not the AI search company of the same name.
+
+**The AI-detector question, with both studies.** A 2023 study in English found that detectors often flagged essays by second-language writers as machine-written, and linked this to low perplexity. A 2026 study in Czech, with newer detectors, did not find that bias. The entry reports both and asks for detectors to be tested on the people they will be used on. It also covers perplexity filters against jailbreaks, including what they miss and how many harmless requests they reject.
+
+**Links back.** Evaluation, Jailbreak, and Content Provenance & Watermarking now link to the new entry.
+
 ## v1.87 — December 2026
 
 **Guardrails explains its limits in plain language. No new entries; count stays at 158.**

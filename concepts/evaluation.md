@@ -115,6 +115,7 @@ Five things practitioners need to understand:
 - [Persistent Synthesis](persistent-synthesis.md) — evaluation findings should be synthesized into the knowledge base; accumulated evaluation results without synthesis produce noise, not signal
 - [AI Benchmarking](ai-benchmarking.md) — the standardized test set methodology; HELM is the most comprehensive current framework
 - [Red Teaming](red-teaming.md) — adversarial evaluation practice; identifies failure modes that benchmarks miss
+- [Perplexity (LLMs)](perplexity-llms.md) — a built-in language-model metric that measures predictability and does not replace a task-level evaluation
 
 ---
 
