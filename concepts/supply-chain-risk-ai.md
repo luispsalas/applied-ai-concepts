@@ -108,6 +108,7 @@ So you are inheriting two things at once: risk you cannot inspect, and possibly 
 - [Systemic Risk (AI)](systemic-risk-ai.md) — concentration, when everyone depends on the same few suppliers
 - [Frontier AI](frontier-ai.md) — the upstream suppliers with the least disclosure
 - [Model Card / System Card](model-card-system-card.md) — the documentation that stops describing your model once you change it
+- [Model Weight Security](model-weight-security.md) — the outbound side: keeping a model you hold from being taken
 
 ---
 

@@ -128,6 +128,7 @@ The useful question is never "is it open source?" It is **"which of these specif
 - [Dual Use](dual-use.md) — the argument that release decisions are safety decisions
 - [Bluewashing](bluewashing.md) — the general pattern of which open-washing is one instance
 - [AI Governance](ai-governance.md) — where the determination is made and owned
+- [Model Weight Security](model-weight-security.md) — protecting weights that were not released, a question that ends once they are
 
 ---
 

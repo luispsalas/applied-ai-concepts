@@ -105,6 +105,7 @@ The word itself is a moving target. Whatever counts as frontier today will be or
 - [Model/Data Drift](model-data-drift.md) — provider capability changes as a change to your system
 - [AI Incident (Reporting)](ai-incident-reporting.md) — the reporting duties attached to designated models
 - [Reasoning Models](reasoning-models.md) — a capability axis that moves the frontier without moving parameter counts
+- [Model Weight Security](model-weight-security.md) — protecting the most capable models from theft, now part of the rules for their developers
 
 ---
 
