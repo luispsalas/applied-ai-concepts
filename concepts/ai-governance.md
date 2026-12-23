@@ -94,6 +94,7 @@ Three things practitioners need to understand:
 - [AI Agent](ai-agent.md) — agentic systems introduce governance requirements (action authorization, multi-step accountability) that advisory AI does not
 - [Black Box](black-box.md) — opacity is a governance risk; systems that cannot be interpreted cannot be audited
 - [AI Literacy](ai-literacy.md) — governance frameworks require the people responsible for them to understand what they are governing
+- [Sovereign AI](sovereign-ai.md) — a policy goal to define before it is adopted, since the term has no settled meaning
 
 ---
 

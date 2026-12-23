@@ -116,6 +116,7 @@ Everything else you were quietly getting from the provider now belongs to you: k
 - [Data Poisoning](data-poisoning.md) — the backdoor a downloaded or modified model can carry
 - [Lethal Trifecta](lethal-trifecta.md) — what a triggered local model with tools, files and network access adds up to
 - [Model Weight Security](model-weight-security.md) — storing the weights safely, which becomes your job when you host them
+- [Sovereign AI](sovereign-ai.md) — the wider aim that running your own model partly serves
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 161,
+  "count": 162,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -516,7 +516,8 @@
         "black-box",
         "harness-paradigm",
         "human-in-the-loop",
-        "observability"
+        "observability",
+        "sovereign-ai"
       ],
       "sources": [
         "SRC-001",
@@ -3790,7 +3791,8 @@
         "privacy-ai-systems",
         "scalability-ai-systems",
         "shadow-ai",
-        "small-language-models"
+        "small-language-models",
+        "sovereign-ai"
       ],
       "sources": [
         "SRC-039",
@@ -4608,6 +4610,7 @@
         "local-llms",
         "model-card-system-card",
         "model-weight-security",
+        "sovereign-ai",
         "supply-chain-risk-ai",
         "third-party-audit",
         "training-data"
@@ -6025,6 +6028,57 @@
       "path": "concepts/small-language-models.md"
     },
     {
+      "slug": "sovereign-ai",
+      "term": "Sovereign AI",
+      "category": "Observability & Governance",
+      "essence": "The aim of keeping meaningful control over the AI a country or organization depends on. What counts as control, and who should hold it, changes with the speaker.",
+      "short": "Having control over the AI you depend on. The word covers national self-reliance, legal control of data, company control and a sales label, so ask which one is meant",
+      "aliases": [
+        "AI sovereignty",
+        "sovereignty in AI",
+        "digital sovereignty",
+        "sovereign cloud",
+        "sovereign model",
+        "national AI",
+        "sovereignty washing",
+        "AI strategic autonomy"
+      ],
+      "tags": [
+        "Regulatory",
+        "Data Governance",
+        "Ethics"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-governance",
+        "bluewashing",
+        "compliance-ai-systems",
+        "environmental-cost-of-ai",
+        "frontier-ai",
+        "homogenization-ai",
+        "local-llms",
+        "model-weight-security",
+        "open-source-ai",
+        "privacy-ai-systems",
+        "supply-chain-risk-ai",
+        "systemic-risk-ai"
+      ],
+      "sources": [
+        "SRC-564",
+        "SRC-565",
+        "SRC-566",
+        "SRC-567",
+        "SRC-568",
+        "SRC-569",
+        "SRC-570",
+        "SRC-571",
+        "SRC-572",
+        "SRC-573"
+      ],
+      "path": "concepts/sovereign-ai.md"
+    },
+    {
       "slug": "structured-output",
       "term": "Structured Output",
       "category": "System Architecture",
@@ -6104,6 +6158,7 @@
         "model-weight-security",
         "prompt-injection",
         "shadow-ai",
+        "sovereign-ai",
         "systemic-risk-ai",
         "training-data"
       ],
