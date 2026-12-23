@@ -4,13 +4,13 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**214 terms tracked — 160 published, 54 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**214 terms tracked — 161 published, 53 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
-| `established` | Recognized term of art, in independent use. | 147 |
+| `established` | Recognized term of art, in independent use. | 148 |
 | `emerging` | Real and in use, but definitions still vary between sources. | 15 |
-| `unassessed` | Candidate not yet put through the term-status checks. | 4 |
+| `unassessed` | Candidate not yet put through the term-status checks. | 3 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
 | `covered` | A real term, already covered by another entry — findable there as an alias. | 28 |
 
@@ -152,7 +152,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | Model Risk Management | `declined` | **no — declined** | DECLINED AS A TERM — user decision Sep 15 2026: fix the citation only. A general financial-services discipline; its AI-specific content is a single fact, and that fact belongs in the entry that already names the framework. ⭐ THE FACT: the Federal Reserve's SR 26-2 (April 17 2026, jointly with OCC and FDIC) supersedes and replaces SR 11-7 (2011) and states that generative AI and agentic AI models are not within its scope — verified from the Fed PDF Sep 14 2026. ⚠️ ACTION RECORDED IN CONTEXT.md BACKLOG: compliance-ai-systems still names SR 11-7 as the financial-services model-risk framework; correct it to SR 26-2, state the genAI/agentic exclusion, and register SR 26-2. Surfaced by Outstanding row 138, whose article linked the wrong letter (SR 12-7). Revisit as a term only if an AI-specific model-risk framework appears. |
 | Model Specification | `unassessed` | not yet | Candidate added Nov 12 2026 from a review of the 2026 Hinton Lectures (Paul Christiano); not yet assessed. Check against the vendor rule first: both examples are vendor documents (OpenAI's Model Spec, Anthropic's constitution), so publish only under this neutral name, if at all; Constitutional AI is already covered by rlhf. Sources: SRC-480, SRC-481. |
 | [Model Version & Update](../concepts/model-version-update.md) | `established` | yes |  |
-| Model Weight Security | `unassessed` | not yet | Candidate added Nov 12 2026 from a review of the 2026 Hinton Lectures (Paul Christiano); not yet assessed. Leaning established. Check overlap with supply-chain-risk-ai and data-leakage-ai-systems. Source: SRC-483 (RAND, Securing AI Model Weights, 2024). |
+| [Model Weight Security](../concepts/model-weight-security.md) | `established` | yes | Admitted Dec 23 2026 (WIKI-42): independent use in the EU GPAI Code of Practice (Appendix 4.2, as "model parameters"), California SB 53 and a peer-reviewed study (SRC-560); stable meaning; no overlap with supply-chain-risk-ai (what is brought in), data-leakage-ai-systems (what outputs reveal) or privacy-attacks-ai-models (copying through queries). DRAFTED v1.0 (model-weight-security). Score 3 proposed by Claude, owner to confirm. Raised Nov 12 2026 from the Hinton Lectures review. |
 | [Model/Data Drift](../concepts/model-data-drift.md) | `established` | yes |  |
 | [Moral Crumple Zone](../concepts/moral-crumple-zone.md) | `established` | yes |  |
 | [Multi-Agent Systems](../concepts/multi-agent-systems.md) | `established` | yes |  |

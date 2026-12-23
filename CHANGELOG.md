@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.90 — December 2026
+
+**One new entry. Count 160 → 161.**
+
+- `model-weight-security` — **new**, v1.0
+
+**Protecting the model itself.** A trained model is stored in files, and whoever copies them has the model for good, without the owner's safeguards. The entry explains why these files need their own protection, the five security levels proposed by RAND, and how the EU Code of Practice and California's SB 53 now address the subject.
+
+**For organizations that are not frontier labs.** A fine-tuned or hosted model is also an asset someone can take. The entry covers what to track, what to ask a hosting provider, and a disclosed 2026 case in which customers' model files were accessed.
+
+**Links back.** Privacy Attacks (AI Models), Supply Chain Risk (AI), Open-Source AI, Local LLMs, and Frontier AI now link to the new entry.
+
 ## v1.89 — December 2026
 
 **One new entry. Count 159 → 160.**

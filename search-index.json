@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 160,
+  "count": 161,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -2867,6 +2867,7 @@
         "evaluation",
         "model-card-system-card",
         "model-data-drift",
+        "model-weight-security",
         "power-seeking",
         "reasoning-models",
         "red-teaming",
@@ -3783,6 +3784,7 @@
         "guardrails-ai-systems",
         "lethal-trifecta",
         "model-data-drift",
+        "model-weight-security",
         "operational-readiness-ai",
         "ownership-ai-systems",
         "privacy-ai-systems",
@@ -4171,6 +4173,54 @@
       "path": "concepts/model-version-update.md"
     },
     {
+      "slug": "model-weight-security",
+      "term": "Model Weight Security",
+      "category": "Observability & Governance",
+      "essence": "Protecting the files that contain a trained model from theft, copying and unauthorized transfer. A stolen copy works without the owner's controls and cannot be taken back.",
+      "short": "Keeping a trained model's weights from being stolen or copied. Whoever holds a full copy can run the model without the owner's safeguards, and the copy cannot be recalled",
+      "aliases": [
+        "weight security",
+        "securing model weights",
+        "weight theft",
+        "weight exfiltration",
+        "stolen model weights",
+        "protecting model weights",
+        "security levels SL1 to SL5"
+      ],
+      "tags": [
+        "Security",
+        "Regulatory",
+        "Safety"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-incident-reporting",
+        "checkpointing",
+        "data-leakage-ai-systems",
+        "dual-use",
+        "fine-tuning",
+        "frontier-ai",
+        "guardrails-ai-systems",
+        "local-llms",
+        "open-source-ai",
+        "privacy-attacks-ai-models",
+        "supply-chain-risk-ai",
+        "systemic-risk-ai"
+      ],
+      "sources": [
+        "SRC-472",
+        "SRC-483",
+        "SRC-558",
+        "SRC-559",
+        "SRC-560",
+        "SRC-561",
+        "SRC-562",
+        "SRC-563"
+      ],
+      "path": "concepts/model-weight-security.md"
+    },
+    {
       "slug": "model-data-drift",
       "term": "Model/Data Drift",
       "category": "Reliability & Quality",
@@ -4557,6 +4607,7 @@
         "frontier-ai",
         "local-llms",
         "model-card-system-card",
+        "model-weight-security",
         "supply-chain-risk-ai",
         "third-party-audit",
         "training-data"
@@ -5111,6 +5162,7 @@
         "anonymization-and-pseudonymization",
         "data-leakage-ai-systems",
         "fine-tuning",
+        "model-weight-security",
         "observability",
         "overfitting",
         "permission-model-ai",
@@ -6049,6 +6101,7 @@
         "frontier-ai",
         "model-card-system-card",
         "model-version-update",
+        "model-weight-security",
         "prompt-injection",
         "shadow-ai",
         "systemic-risk-ai",

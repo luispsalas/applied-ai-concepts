@@ -199,6 +199,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Third-Party Audit](../concepts/third-party-audit.md) | Assurance by someone with no stake in the answer, whose value is set almost entirely by what access they were granted, not by their independence | ✅ v1.0 |
 | [Whistleblowing](../concepts/whistleblowing.md) | Protected disclosure by an insider. It is the control that operates when every internal one has failed, and whose legal protection covers illegality rather than danger | ✅ v1.0 |
 | [NIST AI Risk Management Framework (AI RMF)](../concepts/nist-ai-rmf.md) | A voluntary US framework for managing AI risk through four functions, Govern, Map, Measure and Manage. Laws now point to it by reference, and it is being rewritten | ✅ v1.0 |
+| [Model Weight Security](../concepts/model-weight-security.md) | Keeping a trained model's weights from being stolen or copied. Whoever holds a full copy can run the model without the owner's safeguards, and the copy cannot be recalled | ✅ v1.0 |
 
 ### Organizational Readiness
 *The human and organizational conditions for responsible AI adoption*
