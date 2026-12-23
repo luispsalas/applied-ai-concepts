@@ -109,6 +109,7 @@ With today's large models there is a newer version: they were trained on huge am
 - [Model Card / System Card](model-card-system-card.md) — where a contamination statement belongs
 - [Confidence vs Accuracy](confidence-vs-accuracy.md) — a strong number and a reliable system are different claims
 - [Verification](verification.md) — reproduction as the check on a result that looks too good
+- [Autoresearch](autoresearch.md) — a loop that chooses every change on the same data, so the final test needs data of its own
 
 ---
 

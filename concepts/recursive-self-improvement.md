@@ -126,6 +126,7 @@ Treated as a prediction, this is an argument nobody can win. Treated as a questi
 - [Systemic Risk (AI)](systemic-risk-ai.md) — the regulatory frame this sits inside
 - [Agency (AI Systems)](agency-ai-systems.md) — the scope of autonomous action a self-improvement loop would require
 - [Harness Paradigm](harness-paradigm.md) — where the first self-rewriting loops run: the code around the model changes while the model stays fixed
+- [Autoresearch](autoresearch.md) — a working loop of automated experiments, with people still choosing the goal and the score
 
 ---
 
