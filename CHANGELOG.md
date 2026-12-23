@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.89 — December 2026
+
+**One new entry. Count 159 → 160.**
+
+- `training-data-attribution` — **new**, v1.0
+
+**Which training data shaped this answer?** Training data attribution estimates how much each training example influenced a model's output. The entry explains the main approaches in plain terms and why the result is an estimate instead of a receipt. The example that most influenced an answer may not be the one that contains it, and a method that looks good on a small test can fail when it has to search everything.
+
+**Payments and copyright.** Attribution is often proposed as a way to pay creators or settle whether a work was used. The entry covers the case for it, how contributors could game it, and why provenance records kept from the start are the better foundation. It also separates attribution from text matching and from retrieval, which are often described as if they were the same.
+
+**Links back.** Training Data, Data Provenance / Lineage, Copyright & AI Output, and Explainability (XAI) now link to the new entry.
+
 ## v1.88 — December 2026
 
 **One new entry. Count 158 → 159.**

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 159,
+  "count": 160,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -1772,7 +1772,8 @@
         "ownership-ai-systems",
         "prompt-engineering",
         "synthetic-media-deepfakes",
-        "training-data"
+        "training-data",
+        "training-data-attribution"
       ],
       "sources": [
         "SRC-129",
@@ -2109,7 +2110,8 @@
         "ownership-ai-systems",
         "privacy-ai-systems",
         "rag",
-        "training-data"
+        "training-data",
+        "training-data-attribution"
       ],
       "sources": [
         "SRC-001",
@@ -2609,7 +2611,8 @@
         "confidence-vs-accuracy",
         "hallucination",
         "human-responsibility-in-ai-use",
-        "observability"
+        "observability",
+        "training-data-attribution"
       ],
       "sources": [
         "SRC-024",
@@ -6529,7 +6532,8 @@
         "model-card-system-card",
         "pre-training",
         "privacy-ai-systems",
-        "synthetic-data"
+        "synthetic-data",
+        "training-data-attribution"
       ],
       "sources": [
         "SRC-142",
@@ -6540,6 +6544,60 @@
         "SRC-202"
       ],
       "path": "concepts/training-data.md"
+    },
+    {
+      "slug": "training-data-attribution",
+      "term": "Training Data Attribution",
+      "category": "Knowledge & Memory",
+      "essence": "A family of methods for estimating which training examples shaped a particular model output. They produce statistical estimates of influence, and they do not yet work as proof of where an answer came from.",
+      "short": "Estimating which training examples shaped a model's answer. The result is a statistical estimate, not a receipt, which matters for any payment or copyright claim built on it",
+      "aliases": [
+        "TDA",
+        "data attribution",
+        "influence functions",
+        "fact tracing",
+        "which training data caused this answer",
+        "where did the model learn this",
+        "paying creators for training data"
+      ],
+      "tags": [
+        "Data Governance",
+        "Evaluation",
+        "Regulatory"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-disclosure-attribution",
+        "content-provenance-watermarking",
+        "copyright-ai-output",
+        "data-leakage-ai-systems",
+        "data-provenance-lineage",
+        "explainability-xai",
+        "fine-tuning",
+        "hallucination",
+        "mechanistic-interpretability",
+        "rag",
+        "training-data"
+      ],
+      "sources": [
+        "SRC-543",
+        "SRC-544",
+        "SRC-545",
+        "SRC-546",
+        "SRC-547",
+        "SRC-548",
+        "SRC-549",
+        "SRC-550",
+        "SRC-551",
+        "SRC-552",
+        "SRC-553",
+        "SRC-554",
+        "SRC-555",
+        "SRC-556",
+        "SRC-557"
+      ],
+      "path": "concepts/training-data-attribution.md"
     },
     {
       "slug": "transformers",
