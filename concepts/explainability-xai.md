@@ -80,6 +80,7 @@ The catch with modern AI: a system can produce a confident, fluent explanation t
 - [Accountability (AI Systems)](accountability-ai-systems.md) — being answerable for a decision depends on being able to give a faithful account of it
 - [AI Governance](ai-governance.md) — explainability is moving from research aspiration to regulatory requirement
 - [Observability (AI Systems)](observability.md) — observability instruments the system boundary; explainability interprets the decision. The two are complementary, not the same
+- [Training Data Attribution](training-data-attribution.md) — explains a behavior through the training examples behind it
 
 ---
 

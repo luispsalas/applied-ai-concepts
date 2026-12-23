@@ -114,6 +114,7 @@ The honest summary is that this is genuinely unsettled, not that the answer exis
 - [Content Provenance & Watermarking (C2PA)](content-provenance-watermarking.md) — the record of what was machine-made, useful evidence in an ownership dispute
 - [Local LLMs](local-llms.md) — open weights say nothing about training-data licensing
 - [Ownership (AI Systems)](ownership-ai-systems.md) — governance ownership, a different sense of the word entirely
+- [Training Data Attribution](training-data-attribution.md) — estimates of which works shaped an output, often proposed for royalties and too uncertain to settle a claim alone
 
 ---
 
