@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.91 — December 2026
+
+**One new entry. Count 161 → 162.**
+
+- `sovereign-ai` — **new**, v1.0, status `emerging`
+
+**One word, five meanings.** Sovereign AI can mean national self-reliance, room to choose suppliers, legal control of data, an organization running its own systems, or a label on a product. The entry names all five and the main risk of each, because the term has no agreed definition.
+
+**What control really covers.** Holding the data center, the data or the model does not give control of the rest. The entry shows what each layer gives you and what you still depend on others for. It also explains why storing data locally does not settle which country's law applies to it.
+
+**Links back.** Supply Chain Risk (AI), Open-Source AI, Local LLMs, and AI Governance now link to the new entry.
+
 ## v1.90 — December 2026
 
 **One new entry. Count 160 → 161.**
