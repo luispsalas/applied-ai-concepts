@@ -85,6 +85,7 @@ A jailbreak is talking a model into something it was trained to refuse, using a 
 - [Tool Use](tool-use.md) — what determines whether a jailbreak yields bad text or a real-world action
 - [Permission Model (AI)](permission-model-ai.md) — the enforced boundary that makes model refusal non-load-bearing
 - [Alignment (AI Systems)](alignment-ai-systems.md) — safety training is an alignment technique; jailbreaks are evidence of its limits
+- [Perplexity (LLMs)](perplexity-llms.md) — the signal some filters use to spot machine-generated attack strings, which misses attacks written by people
 
 ---
 

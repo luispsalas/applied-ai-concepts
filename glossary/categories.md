@@ -158,6 +158,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Inter-Rater Reliability](../concepts/inter-rater-reliability.md) | How much independent raters actually agree. It is the ceiling on what any evaluation built on their judgments can demonstrate, and almost never published beside the score it caps | ✅ v1.0 |
 | [Overrefusal](../concepts/overrefusal.md) | A model refusing work that was perfectly safe. It is the failure safety measures cause rather than prevent, and the one almost nobody puts a number on | ✅ v1.0 |
 | [Formal Verification](../concepts/formal-verification.md) | Proving a claim with software that checks every logical step. The result is as trustworthy as the statement that was proved and the checker that checked it | ✅ v1.0 |
+| [Perplexity (LLMs)](../concepts/perplexity-llms.md) | How surprised a language model is by a text. It measures predictability, not truth or quality, and it sits behind some AI-text detectors and jailbreak filters | ✅ v1.0 |
 
 ### Observability & Governance
 *Making AI system behavior visible and accountable*

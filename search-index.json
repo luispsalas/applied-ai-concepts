@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 158,
+  "count": 159,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -1430,6 +1430,7 @@
         "explainability-xai",
         "human-in-the-loop",
         "model-card-system-card",
+        "perplexity-llms",
         "privacy-ai-systems",
         "synthetic-media-deepfakes",
         "verification"
@@ -2563,6 +2564,7 @@
         "hallucination",
         "human-in-the-loop",
         "observability",
+        "perplexity-llms",
         "persistent-synthesis",
         "rag",
         "red-teaming"
@@ -3451,6 +3453,7 @@
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
         "permission-model-ai",
+        "perplexity-llms",
         "prompt-injection",
         "red-teaming",
         "system-prompt",
@@ -4864,6 +4867,52 @@
         "SRC-160"
       ],
       "path": "concepts/permission-model-ai.md"
+    },
+    {
+      "slug": "perplexity-llms",
+      "term": "Perplexity (LLMs)",
+      "category": "Reliability & Quality",
+      "essence": "A measure of how surprised a language model is by a piece of text. Low perplexity means the model found the text predictable, which says nothing about whether it is true, well written or produced by a machine.",
+      "short": "How surprised a language model is by a text. It measures predictability, not truth or quality, and it sits behind some AI-text detectors and jailbreak filters",
+      "aliases": [
+        "perplexity score",
+        "PPL",
+        "perplexity metric",
+        "perplexity filter",
+        "language model perplexity",
+        "how surprised is the model",
+        "low perplexity text"
+      ],
+      "tags": [
+        "Evaluation",
+        "Model Behavior",
+        "AI Literacy",
+        "Security"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-benchmarking",
+        "bias-ai-systems",
+        "confidence-vs-accuracy",
+        "content-provenance-watermarking",
+        "data-leakage-model-evaluation",
+        "evaluation",
+        "guardrails-ai-systems",
+        "hallucination",
+        "jailbreak",
+        "large-language-models",
+        "tokenization"
+      ],
+      "sources": [
+        "SRC-246",
+        "SRC-538",
+        "SRC-539",
+        "SRC-540",
+        "SRC-541",
+        "SRC-542"
+      ],
+      "path": "concepts/perplexity-llms.md"
     },
     {
       "slug": "persistent-synthesis",

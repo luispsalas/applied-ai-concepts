@@ -118,6 +118,7 @@ Two things are worth understanding about what they can actually tell you. A vali
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — the editorial review the public-interest text exemption depends on
 - [Synthetic Media (Deepfakes)](synthetic-media-deepfakes.md) — the harm this infrastructure is built against
 - [AI Disclosure (Attribution)](ai-disclosure-attribution.md) — the human practice that complements machine marking without substituting for it
+- [Perplexity (LLMs)](perplexity-llms.md) — the predictability score behind some AI-text detectors, which guess from the text instead of reading a mark
 
 ---
 
