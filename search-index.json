@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 162,
+  "count": 163,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -981,6 +981,55 @@
         "SRC-175"
       ],
       "path": "concepts/automation-bias.md"
+    },
+    {
+      "slug": "autoresearch",
+      "term": "Autoresearch",
+      "category": "System Architecture",
+      "essence": "An AI agent that tries a change, measures the result, keeps it if a score improves, and repeats without waiting for a person. The score decides what counts as progress.",
+      "short": "An AI agent that runs experiments in a loop and keeps the changes that improve a score. What it finds is only as good as the score and the check on it",
+      "aliases": [
+        "auto-research",
+        "automated research",
+        "autonomous research agents",
+        "AI research agents",
+        "AI scientist",
+        "autonomous experimentation",
+        "experiment loop"
+      ],
+      "tags": [
+        "Agents",
+        "Evaluation"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-agent",
+        "data-leakage-model-evaluation",
+        "evaluation",
+        "harness-paradigm",
+        "human-in-the-loop",
+        "llm-as-judge",
+        "overfitting",
+        "recursive-self-improvement",
+        "reward-hacking",
+        "sandboxing",
+        "scalable-oversight"
+      ],
+      "sources": [
+        "SRC-465",
+        "SRC-574",
+        "SRC-575",
+        "SRC-576",
+        "SRC-577",
+        "SRC-578",
+        "SRC-579",
+        "SRC-580",
+        "SRC-581",
+        "SRC-582",
+        "SRC-583"
+      ],
+      "path": "concepts/autoresearch.md"
     },
     {
       "slug": "bias-ai-systems",
@@ -1976,6 +2025,7 @@
       "version": "v1.1",
       "updated": "December 2026",
       "related": [
+        "autoresearch",
         "confidence-vs-accuracy",
         "data-leakage-ai-systems",
         "data-quality",
@@ -3242,6 +3292,7 @@
       "version": "v1.1",
       "updated": "May 2026",
       "related": [
+        "autoresearch",
         "context-engineering",
         "evaluation",
         "guardrails-ai-systems",
@@ -5511,6 +5562,7 @@
       "related": [
         "agency-ai-systems",
         "alignment-ai-systems",
+        "autoresearch",
         "continuous-feedback-improvement",
         "frontier-ai",
         "harness-paradigm",
@@ -5692,6 +5744,7 @@
       "related": [
         "ai-agent",
         "alignment-ai-systems",
+        "autoresearch",
         "deception-ai-systems",
         "evaluation",
         "failure-modes-ai-systems",

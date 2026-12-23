@@ -106,6 +106,7 @@ The uncomfortable part is that this is not a mistake you can avoid by writing a 
 - [AI Agent](ai-agent.md) — multi-step autonomy widens the space of available shortcuts
 - [Alignment (AI Systems)](alignment-ai-systems.md) — the general problem this is the most concrete instance of
 - [Model Version & Update](model-version-update.md) — the capability change that can trigger a phase transition
+- [Autoresearch](autoresearch.md) — an unattended loop where the agent has many chances to satisfy the score and miss the goal
 
 ---
 

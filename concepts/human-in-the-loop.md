@@ -88,6 +88,7 @@ A practical tension: human review does not scale at the same rate as AI throughp
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — the normative principle that HITL operationalizes
 - [Guardrails (AI Systems)](guardrails-ai-systems.md) — automated controls that complement HITL; not a substitute for it
 - [Evaluation (AI Systems)](evaluation.md) — structured evaluation pipelines as a scalable form of HITL
+- [Autoresearch](autoresearch.md) — a design that removes check-ins during the run, which makes review of the results more important
 
 ---
 

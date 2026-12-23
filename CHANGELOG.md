@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.92 — December 2026
+
+**One new entry. Count 162 → 163.**
+
+- `autoresearch` — **new**, v1.0, status `emerging`
+
+**An agent that experiments on its own.** In autoresearch, an AI agent tries a change, measures it, keeps it if a score improves, and repeats without a person. The entry describes the original loop and the wider uses of the name, which now include whole research systems and several products.
+
+**Results to check before using.** The loop can keep changes that only got lucky, and an agent can improve the score without serving the goal. The entry gathers the evidence for both and turns it into practical checks, such as measuring noise first and keeping the final test out of the agent's reach.
+
+**Links back.** Reward Hacking, Recursive Self-Improvement, Human-in-the-Loop, and Data Leakage in Model Evaluation now link to the new entry.
+
 ## v1.91 — December 2026
 
 **One new entry. Count 161 → 162.**
