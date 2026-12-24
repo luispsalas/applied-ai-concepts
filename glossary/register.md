@@ -4,7 +4,7 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**218 terms tracked — 165 published, 53 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**219 terms tracked — 165 published, 54 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
@@ -12,7 +12,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | `emerging` | Real and in use, but definitions still vary between sources. | 16 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
-| `covered` | A real term, already covered by another entry — findable there as an alias. | 31 |
+| `covered` | A real term, already covered by another entry — findable there as an alias. | 32 |
 
 ---
 
@@ -185,6 +185,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Prompt Chaining](../concepts/prompt-chaining.md) | `established` | yes | ESTABLISHED — published Sep 8 2026. Not covered by Orchestration, which defines the control layer but never the technique; Agentic Design Patterns only names it in a list. Founding definition and the transparency finding from Wu, Terry & Cai (SRC-290, CHI 2022): people edited intermediate results rather than accepting one opaque answer. ⚠️ Distinct from CHAIN-OF-THOUGHT — separate calls with real artifacts, not generated reasoning text. Governance hook: decomposition adds failure points and no checks. |
 | [Prompt Engineering](../concepts/prompt-engineering.md) | `established` | yes |  |
 | [Prompt Injection](../concepts/prompt-injection.md) | `established` | yes |  |
+| Promptware | `covered` | **covered by [Prompt Injection](../concepts/prompt-injection.md)** | COVERED Dec 23 2026 as an alias of Prompt Injection. Earliest paper found for this sense: Cohen, Bitton and Nassi (arXiv 2408.05061, 2024) and used independently at ETH Zurich (arXiv 2612.11588). In software engineering it also means programs built out of prompts (ACM TOSEM, 2026). |
 | Pseudonymization | `covered` | **covered by [Anonymization and Pseudonymization](../concepts/anonymization-and-pseudonymization.md)** | COVERED by Anonymization and Pseudonymization — folded Sep 8 2026. The consolidated entry defines this term directly and exists precisely to separate it from its twin: pseudonymized data is still personal data, which is the single most common misunderstanding in the pair. Queued separately by the vocabulary check; folded once the target was published. |
 | [Quantization](../concepts/quantization.md) | `established` | yes | PUBLISHED v1.34, Sep 9 2026, score raised 3 → 4. The row's predicted governance point — a quantized model is a DIFFERENT model with its own evaluation status — is the entry's spine and it turned out to have a mechanism behind it. ⭐ FROM Dettmers et al.: quantization error is CONCENTRATED in a small set of outlier features, not spread evenly. That is why aggregate benchmarks can hold steady while specific behaviours move a lot — the failure hides in the average by construction. ⭐ FROM Kharinaev et al. (66 quantized variants, six methods, four safety benchmarks): both PTQ and QAT CAN degrade safety, method-dependently, and a model that has lost safety training still sounds fluent. ⚠ DISTRIBUTIONAL CLAIM STATED AS AN EXPECTATION TO TEST, not a measured universal: weakest capabilities break first, so minority languages and specialist domains suffer most. |
 | [RACI](../concepts/raci.md) | `established` | yes |  |

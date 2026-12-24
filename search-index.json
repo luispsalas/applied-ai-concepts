@@ -5448,13 +5448,14 @@
         "hidden instructions",
         "prompt hijacking",
         "injection attack",
-        "malicious input"
+        "malicious input",
+        "promptware"
       ],
       "tags": [
         "Security",
         "Prompting"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
         "data-leakage-ai-systems",
@@ -5473,7 +5474,10 @@
         "SRC-487",
         "SRC-488",
         "SRC-489",
-        "SRC-625"
+        "SRC-625",
+        "SRC-626",
+        "SRC-627",
+        "SRC-628"
       ],
       "path": "concepts/prompt-injection.md"
     },
