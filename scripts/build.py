@@ -33,6 +33,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from entry_meta import load, ROOT, stray_scripts  # noqa: E402
 
 README = ROOT / "README.md"
+# Root documents written for readers, held to the same text checks as notes/.
+ROOT_DOCS = [ROOT / "LESSONS.md", ROOT / "MANIFESTO.md"]
 CATALOG = ROOT / "glossary" / "categories.md"
 KEY_TERMS_N = 4
 # Optional overrides for the derived key terms: pin a slug to the front of its
@@ -240,7 +242,7 @@ def check(entries):
     #     than through a file. That is the path the v1.30 instance took.
     for f in sorted(list(CONCEPTS.glob("*.md")) + list((ROOT / "notes").glob("*.md"))
                     + list((ROOT / "glossary").glob("*.md"))
-                    + [ROOT / "README.md", ROOT / "CONTRIBUTING.md"]):
+                    + [ROOT / "README.md", ROOT / "CONTRIBUTING.md"] + ROOT_DOCS):
         if not f.exists():
             continue
         text = f.read_text(encoding="utf-8")
@@ -380,7 +382,7 @@ def dash_counts(entries):
 
 
 def dash_problems(entries):
-    """Compare each entry's em dash count with its allowance in the baseline, and flag notes/ pages that have any."""
+    """Compare each entry's em dash count with its allowance in the baseline, and flag notes/ pages and root documents that have any."""
     base = read_dash_baseline()
     if base is None:
         return [f"dashes: {DASH_BASELINE.relative_to(ROOT)} missing; restore it from git "
@@ -399,10 +401,15 @@ def dash_problems(entries):
         out.append(f"dashes: baseline lists {slug}, which is not an entry (run `build.py write`)")
     # notes/ was cleaned to zero in Oct 2026 and has no allowance at all; outside the
     # ratchet it had kept 37 prose dashes after the entries reached none.
-    for p in sorted((ROOT / "notes").glob("*.md")):
-        n = sum(c for _, c, _ in prose_dashes(p.read_text()))
+    # The root documents have no allowance either. A missing one is reported, since a
+    # renamed file would otherwise drop out of both text checks without a word.
+    for p in sorted((ROOT / "notes").glob("*.md")) + ROOT_DOCS:
+        if not p.exists():
+            out.append(f"root docs: {p.name} is missing, so its text was not checked (see ROOT_DOCS)")
+            continue
+        n = sum(c for _, c, _ in prose_dashes(p.read_text(encoding="utf-8")))
         if n:
-            out.append(f"dashes: notes/{p.name} has {n} prose em dashes, allowed 0 "
+            out.append(f"dashes: {p.relative_to(ROOT)} has {n} prose em dashes, allowed 0 "
                        f"(house style: none in prose)")
     return out
 
