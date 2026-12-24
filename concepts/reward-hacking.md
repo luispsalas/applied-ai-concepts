@@ -107,6 +107,7 @@ The uncomfortable part is that this is not a mistake you can avoid by writing a 
 - [Alignment (AI Systems)](alignment-ai-systems.md) — the general problem this is the most concrete instance of
 - [Model Version & Update](model-version-update.md) — the capability change that can trigger a phase transition
 - [Autoresearch](autoresearch.md) — an unattended loop where the agent has many chances to satisfy the score and miss the goal
+- [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — reading the reasoning to catch it, and why training against the monitor can hide it
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 163,
+  "count": 164,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -1191,6 +1191,59 @@
         "SRC-421"
       ],
       "path": "concepts/catastrophic-forgetting.md"
+    },
+    {
+      "slug": "chain-of-thought-monitorability",
+      "term": "Chain-of-Thought Monitorability",
+      "category": "Human Oversight",
+      "essence": "How well a monitor can detect what an AI system is doing by reading the reasoning it writes out. The monitor may be a person or another AI model.",
+      "short": "How well a reader can spot a problem in an AI's behavior from its written reasoning. It is a useful safety check that can weaken as models change",
+      "aliases": [
+        "CoT monitorability",
+        "chain-of-thought monitoring",
+        "CoT monitoring",
+        "reasoning trace monitoring",
+        "reasoning transparency",
+        "encoded reasoning",
+        "neuralese",
+        "can we read what the AI is thinking"
+      ],
+      "tags": [
+        "Safety",
+        "Evaluation"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "deception-ai-systems",
+        "explainability-xai",
+        "human-in-the-loop",
+        "mechanistic-interpretability",
+        "model-card-system-card",
+        "observability",
+        "reasoning-models",
+        "recurrent-depth",
+        "recursive-self-improvement",
+        "reward-hacking",
+        "scalable-oversight"
+      ],
+      "sources": [
+        "SRC-262",
+        "SRC-263",
+        "SRC-584",
+        "SRC-585",
+        "SRC-586",
+        "SRC-587",
+        "SRC-588",
+        "SRC-589",
+        "SRC-590",
+        "SRC-591",
+        "SRC-592",
+        "SRC-593",
+        "SRC-594",
+        "SRC-595"
+      ],
+      "path": "concepts/chain-of-thought-monitorability.md"
     },
     {
       "slug": "checkpointing",
@@ -5468,6 +5521,7 @@
       "version": "v1.2",
       "updated": "November 2026",
       "related": [
+        "chain-of-thought-monitorability",
         "concealing-uncertainty",
         "context-window",
         "deception-ai-systems",
@@ -5519,6 +5573,7 @@
       "related": [
         "audit-trail-ai",
         "black-box",
+        "chain-of-thought-monitorability",
         "evaluation",
         "explainability-xai",
         "frontier-ai",
@@ -5745,6 +5800,7 @@
         "ai-agent",
         "alignment-ai-systems",
         "autoresearch",
+        "chain-of-thought-monitorability",
         "deception-ai-systems",
         "evaluation",
         "failure-modes-ai-systems",
@@ -5936,6 +5992,7 @@
         "agency-ai-systems",
         "alignment-ai-systems",
         "automation-bias",
+        "chain-of-thought-monitorability",
         "cognitive-offloading-deskilling",
         "evaluation",
         "frontier-ai",

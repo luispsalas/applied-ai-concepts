@@ -108,6 +108,7 @@ Most models answer immediately, like someone blurting out the first thing that c
 - [Evaluation (AI Systems)](evaluation.md) — outcome correctness must be measured separately from whether the reasoning reads well
 - [RLHF (Reinforcement Learning from Human Feedback)](rlhf.md) — the adjacent training paradigm; reasoning models use RL with rule-based rather than human-preference rewards
 - [Inference](inference.md) — the phase where this additional compute is spent
+- [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — whether the written reasoning gives away a problem, even when it is not fully faithful
 
 ---
 
