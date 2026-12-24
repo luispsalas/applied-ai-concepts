@@ -5552,8 +5552,8 @@
       "slug": "recurrent-depth",
       "term": "Recurrent Depth",
       "category": "Foundations",
-      "essence": "An architecture that adds reasoning effort by looping information through the same layers instead of by generating more text. It gives more depth without more parameters, and reasoning that leaves no readable trace.",
-      "short": "Spending more compute by looping a model's own layers rather than by writing more tokens. It adds capability without extra parameters, and thinking that produces nothing to read",
+      "essence": "An architecture that adds reasoning effort by looping information through the same layers instead of by generating more text. It gives more depth without more parameters, and the added computation leaves no readable trace of its own.",
+      "short": "Spending more compute by looping a model's own layers rather than by writing more tokens. It adds capability without extra parameters, and some of the thinking happens where nobody can read it",
       "aliases": [
         "looped transformer",
         "depth-recurrent",
@@ -5568,8 +5568,8 @@
         "Safety",
         "Architecture"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "black-box",
@@ -5588,7 +5588,8 @@
         "SRC-240",
         "SRC-253",
         "SRC-254",
-        "SRC-258"
+        "SRC-258",
+        "SRC-592"
       ],
       "path": "concepts/recurrent-depth.md"
     },
