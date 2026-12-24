@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.06 — December 2026
+
+**The manifesto moves to v0.3. No new entries. Count stays at 167.**
+
+**How a system stops, and who decides.** The [manifesto](MANIFESTO.md) asked organizations to name owners and escalation paths, and never said who may halt a system, who may start it again, or how it is retired. Asset J now covers all three. Its position is that stopping should be easy and restarting should be harder. Thesis 5 adds the principle behind it.
+
 ## v2.05 — December 2026
 
 **Two entries extended. Count stays at 167.**

@@ -4,7 +4,7 @@
 
 *A manifesto for the Applied AI Concepts wiki*
 
-> **Status: draft v0.2 · November 2026 · for review.** This document will keep developing. Links point to wiki entries and resolve from the wiki repository's root.
+> **Status: draft v0.3 · December 2026 · for review.** This document will keep developing. Links point to wiki entries and resolve from the wiki repository's root.
 
 ---
 
@@ -52,7 +52,7 @@ That makes context a design surface, not a prompt-writing trick ([context engine
 
 **This wiki holds that control is designed in, not bolted on.** Intelligence and control are separate layers: a model generates, and the system around it decides what the model may see, do and change ([harness paradigm](concepts/harness-paradigm.md)). Most governance that works lives in that surrounding system. It shows up as permissions, checkpoints, logs and escalation paths, not in the model and not in a policy document.
 
-Design choices become practice whether anyone intends it or not. A review step placed after an action cannot prevent it. A log that records outputs but not inputs cannot explain them. A human in the loop without the information or authority to intervene is a signature, not a safeguard ([human-in-the-loop](concepts/human-in-the-loop.md)). **Every entry in this wiki ends with governance notes for this reason:** a concept is not understood until its control, accountability and oversight implications are understood too.
+Design choices become practice whether anyone intends it or not. A review step placed after an action cannot prevent it. A log that records outputs but not inputs cannot explain them. A human in the loop without the information or authority to intervene is a signature, not a safeguard ([human-in-the-loop](concepts/human-in-the-loop.md)). A system that nobody is both able and allowed to stop is not under control, whatever its policy says ([agency](concepts/agency-ai-systems.md)). **Every entry in this wiki ends with governance notes for this reason:** a concept is not understood until its control, accountability and oversight implications are understood too.
 
 ### 6. Synthesize, don't accumulate.
 
@@ -140,9 +140,21 @@ For each asset, it names the **service levels an organization must decide**: how
 
 ### J. Operating commitments for each system
 
-**What it is:** the service-level objectives a system is run against, including what reliability can even mean when outputs are probabilistic ([service-level objective](concepts/service-level-objective.md)), and evidence that the organization can actually operate the system ([operational readiness](concepts/operational-readiness-ai.md)).
+**What it is:** the service-level objectives a system is run against, including what reliability can even mean when outputs are probabilistic ([service-level objective](concepts/service-level-objective.md)), and evidence that the organization can actually operate the system ([operational readiness](concepts/operational-readiness-ai.md)). They include how the system is stopped, restarted and retired, and who decides each.
 **Why it matters:** a number committed before anyone is upset is a decision; a number chosen during an incident is an excuse.
-**Service levels to decide:** the objectives themselves, and who is told, how fast, when they are missed. **Driven by:** what users depend on the system for, and what a failure costs them.
+**Service levels to decide:** the objectives themselves, and who is told, how fast, when they are missed; how quickly the system can be stopped, and how often the stop is tested. **Driven by:** what users depend on the system for, and what a failure costs them.
+
+**Stopping, restarting and retiring are three decisions, and each needs a name before launch.** This wiki holds that stopping should be easy and restarting should be harder:
+
+| Decision | Who decides | What to settle in advance |
+|---|---|---|
+| **Stop** | Anyone who operates or watches the system, without asking first. The owner is told straight away. | What triggers a stop, what a safe halt looks like, and how the work continues without the system |
+| **Restart** | The named owner, once the cause is understood and the fix has been checked. | What evidence is enough, and who takes the decision when the owner is away |
+| **Retire** | The named owner, together with the people who depend on the system. | What ends its life, what replaces it, which records must be kept, and which access and credentials are removed |
+
+A stop that has never been exercised is an assumption, so test it, time it, and confirm that the system halts in a safe state ([agency](concepts/agency-ai-systems.md)). Stopping does not undo what the system has already done: a message sent or a payment made stays made ([checkpointing](concepts/checkpointing.md)). It can also cause harm of its own where people rely on the system, which is why the fallback is settled first.
+
+**The law sets part of this for some systems.** Under the EU AI Act, a high-risk system must be designed so that the people overseeing it can interrupt it and bring it to a halt in a safe state (Art. 14(4)(e)). A deployer with reason to consider that using it as instructed may present a risk, in the sense of Art. 79(1), must inform the provider or distributor and the authority, and suspend its use (Art. 26(5)). These duties follow the high-risk dates given under asset E. Outside the law, the voluntary NIST AI Risk Management Framework asks for assigned responsibility for deactivating a system (Manage 2.4) and for a safe process for retiring one (Govern 1.7).
 
 ### K. An AI literacy record
 
@@ -173,6 +185,12 @@ The README's four design principles are the short form of theses 4, 5, 6 and 2. 
 It will change. Principles that the evidence stops supporting will be revised, and each version will say what changed and why.
 
 ---
+
+## What changed in v0.3
+
+- **How a system is stopped, restarted and retired** (asset J), with who decides each. Version 0.2 named escalation paths and never said how a system ends or who may halt it.
+- **Thesis 5** now says that a system nobody is able and allowed to stop is not under control.
+- **Two more duties from the EU AI Act** (Art. 14(4)(e) and 26(5)), read from the consolidated text of 27 July 2026.
 
 ## What changed in v0.2
 
