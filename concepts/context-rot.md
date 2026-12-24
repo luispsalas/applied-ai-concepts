@@ -134,7 +134,6 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 | SRC-149 | Liu, N.F.; Lin, K.; Hewitt, J.; Paranjape, A.; Bevilacqua, M.; Petroni, F.; Liang, P. — *Lost in the Middle: How Language Models Use Long Contexts* (2023) · [link](https://arxiv.org/abs/2307.03172) | The peer-reviewed antecedent (TACL) and the independent corroboration: performance is highest when relevant information is at the beginning or end and **significantly degrades in the middle of long contexts, even for explicitly long-context models**. ⚠️ No percentage figure is quoted here; the widely repeated 30-point number is not in the abstract. |
 | SRC-342 | Lee, Timothy B. (Understanding AI) — *Context rot: the emerging challenge that could hold back LLM progress* (2025) · [link](https://www.understandingai.org/p/context-rot-the-emerging-challenge) | Registered as **evidence of independent adoption** for the term-status call rather than for any factual claim, with an independent journalist with no product to sell treating the term as a named phenomenon. ⚠️ Secondary; all measurements belong to the two rows above. |
 | SRC-521 | Petty, J.; Merrill, W.; Sabharwal, A. (Allen Institute for AI) — *A Fine-Grained Hierarchy and Benchmark for State Tracking in Language Models* (arXiv 2611.03094, 2026, preprint) · [link](https://arxiv.org/abs/2611.03094) | StateBench: four tiers of state tracking; frontier models from Google, Anthropic and OpenAI do well on the two easier tiers and fall to chance on the two harder ones at 10K to 64K tokens; results vary by format. |
-| SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | The practitioner framing for why agent workloads trend into the degraded regime: long-running loops accumulate context by construction. ⚠️ Vendor-produced, and used for the architectural observation only. |
 
 ---
 
@@ -149,4 +148,4 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 
 ---
 
-*Last updated: v1.1 · December 2026*
+*Last updated: v1.2 · December 2026*

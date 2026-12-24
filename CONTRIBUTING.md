@@ -127,6 +127,19 @@ All entries follow a consistent schema:
 
 New entries must follow this schema in full.
 
+## Sources from vendors
+
+Companies that build AI systems publish much of the practical guidance on using them. That guidance is useful, and each company has an interest in it. Four rules apply.
+
+- **A vendor source is background.** It can describe a technique, a product or a stated policy. It is never the independent evidence for a claim, and its row in the Sources table says that it comes from a vendor.
+- **One vendor should not be the only practical voice on a topic.** When it is, add another vendor or an independent source that supports the same point. If neither exists, say so. Read the new source first and add it only where it supports a specific sentence.
+- **A standard that began at one vendor is labeled.** The entry says where it started and who looks after it now.
+- **What a vendor reports about itself is a statement.** It can be cited as a stated policy or as a reported case. It is not evidence that the policy was followed, and reports a vendor chose to publish cannot show how often something happens.
+
+This wiki is written with help from Claude, a model made by Anthropic. That is a reason to check the balance deliberately, and the check covers every vendor.
+
+---
+
 ## Writing style
 
 **No em dashes in prose.** When a sentence leans on a dash, restructure it. Swapping the dash for a colon or a semicolon misses the point, because the aim is prose that reads naturally, and it usually reads better as two shorter sentences.

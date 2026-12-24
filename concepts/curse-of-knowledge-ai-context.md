@@ -26,7 +26,7 @@ Applied to AI: a person specifying a task has a rich internal model of the situa
 
 - **Expertise makes it worse, not better.** The more fluent you are in a domain, the more of it has become tacit and the less of it you think to state. Domain experts frequently write worse task specifications than newcomers, while being far better at judging the output.
 - **The model does not surface the gap.** A colleague asks a clarifying question. A model produces a confident answer to the question it inferred, so **underspecification returns as a wrong result rather than as a request**, and the diagnosis has to run backwards from the output to the omission.
-- **Awareness does not fix it.** The original experiments found the bias survived incentives to overcome it. Knowing about the curse of knowledge does not let you introspect your way out, which is why the remedy has to be procedural rather than attitudinal.
+- **Awareness does not fix it.** The original experiments found the bias survived incentives to overcome it. Knowing about the curse of knowledge does not let you introspect your way out, which is why the remedy has to be procedural rather than attitudinal. Vendor guidance points the same way. Google's prompting guide tells users to include the information a problem needs instead of assuming the model has it, which works best as a standing step in how requests are written.
 
 **This is the mechanism underneath [Human–LLM Communication Skills](human-llm-communication-skills.md)**, which names the broader competence. This entry names the specific cognitive reason its hardest component is hard, and it is separated because the remedy follows from the mechanism: if the failure were carelessness, the answer would be to try harder; because it is a structural feature of knowing things, the answer is a checklist.
 
@@ -112,6 +112,7 @@ The frustrating part is that expertise makes this worse. The more you know a sub
 | SRC-041 | White, J. et al. (Vanderbilt University) — *A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT* (2023) · [link](https://arxiv.org/abs/2302.11382) | That specification has teachable structure, the basis for a checklist remedy rather than an appeal to care. |
 | SRC-190 | Perry, N.; Srivastava, M.; Kumar, D.; Boneh, D. — *Do Users Write More Insecure Code with AI Assistants?* (ACM CCS, 2023) · [link](https://arxiv.org/abs/2211.03622) | Measured evidence that reworking the request changes the result: participants who reframed prompts produced fewer vulnerabilities. |
 | SRC-069 | Anthropic — *Effective Context Engineering for AI Agents* (2025) · [link](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | The systematic answer, capturing context deliberately rather than relying on recall. ⚠️ Vendor-produced. |
+| SRC-618 | Google — *Prompt design strategies* (Gemini API documentation, read December 2026) · [link](https://aistudio.google.com/docs/prompting-strategies) | Supplying context as a step in writing a prompt, instead of assuming the model has it. ⚠️ Vendor documentation. |
 
 ---
 
@@ -126,4 +127,4 @@ The frustrating part is that expertise makes this worse. The more you know a sub
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

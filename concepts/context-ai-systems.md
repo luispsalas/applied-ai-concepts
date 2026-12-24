@@ -28,7 +28,7 @@ Three properties govern what context can do:
 - **Position matters, and not linearly.** Model performance degrades on information placed in the *middle* of a long input relative to the beginning or end, and the degradation grows with length. Where something sits changes whether it is used.
 - **It does not persist.** Each generation starts from whatever was assembled for it. Apparent [memory](memory-ai-systems.md) is context being reconstructed and re-sent, which is why "it forgot" is usually "it was not included this time."
 
-**Context is the layer most under your control.** The model's weights are fixed; the [prompt](prompt-engineering.md) is one part of the input; but *what gets assembled into the window* is an engineering and governance decision made by the application on every request. That is why [context engineering](context-engineering.md) exists as a discipline. This entry covers the object, and that one covers the practice.
+**Context is the layer most under your control.** The model's weights are fixed; the [prompt](prompt-engineering.md) is one part of the input; but *what gets assembled into the window* is an engineering and governance decision made by the application on every request. That is why [context engineering](context-engineering.md) exists as a discipline. This entry covers the object, and that one covers the practice. Vendors give the same basic advice. Anthropic describes context as a limited budget to be spent carefully, and Google's prompting guide tells users to supply the information a problem needs instead of assuming the model has it.
 
 ---
 
@@ -114,6 +114,7 @@ The practical consequence is that most disappointing AI output is a context prob
 | SRC-070 | Manus — *Context Engineering for AI Agents: Lessons from Building Manus* (2025) · [link](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus) | Production experience of context assembly and its failure modes in a long-running agent. ⚠️ Vendor-produced. |
 | SRC-142 | Zhao, W.X.; Zhou, K.; Li, J. et al. (Renmin University + multi-institution) — *A Survey of Large Language Models* (2023) · [link](https://arxiv.org/abs/2303.18223) | Where conditioning-on-input sits in the broader model lifecycle, and the vocabulary used consistently across this wiki. |
 | SRC-146 | Greshake, K.; Abdelnabi, S.; Mishra, S.; Endres, C.; Holz, T.; Fritz, M. — *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection* (2023) · [link](https://arxiv.org/abs/2302.12173) | That content entering context as data can act as instruction, the security consequence of a single undifferentiated stream. |
+| SRC-618 | Google — *Prompt design strategies* (Gemini API documentation, read December 2026) · [link](https://aistudio.google.com/docs/prompting-strategies) | Supplying the information a problem needs instead of assuming the model has it. ⚠️ Vendor documentation. |
 
 ---
 
@@ -128,4 +129,4 @@ The practical consequence is that most disappointing AI output is a context prob
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

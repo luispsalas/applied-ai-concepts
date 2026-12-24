@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.99 — December 2026
+
+**Thirteen entries revised. Count stays at 165.**
+
+- `ai-literacy`, `context-rot` — v1.1 → **v1.2**
+- `agent-skills`, `structured-output`, `tool-use`, `value-realization-ai` — v1.2 → **v1.3**
+- `context-ai-systems`, `curse-of-knowledge-ai-context`, `human-llm-communication-skills`, `permission-model-ai`, `scalable-oversight`, `system-prompt`, `zero-shot-few-shot-learning` — v1.0 → **v1.1**
+
+**Three citations corrected.** `ai-literacy` said that literacy is becoming a basic job requirement and cited two sources that do not show it. The claim now says only what they support. `context-rot` and `structured-output` each cited a vendor article for points it does not make, and those citations are gone.
+
+**More than one vendor's view.** In these entries Anthropic was the main or only company giving practical guidance. They now also draw on OpenAI, Google, Microsoft and the Linux Foundation, each where it supports a specific point. `tool-use` also records that the Model Context Protocol moved to a foundation in December 2025.
+
+**A rule for vendor sources.** The contributing guide now says how vendor material may be used, and when a second voice is needed.
+
 ## v1.98 — December 2026
 
 **One entry extended. Count stays at 165.**
