@@ -72,7 +72,7 @@ After the themes come the [accountability checklist](#accountability-checklist) 
 - **Knowledge bases accumulate without synthesis.** A knowledge base that grows by addition drifts from current reality, because older entries carry the same apparent authority as newer ones. The system doesn't know what it doesn't know.
 - **RAG retrieval quality is assumed, not monitored.** Retrieval-augmented systems inherit the quality of the underlying knowledge base. Stale, inconsistent, or low-quality source material produces stale, inconsistent outputs regardless of model capability.
 - **Context decay is invisible.** Injected context goes stale. A system prompt written six months ago may reference outdated policies, deprecated products, or superseded procedures, and it will present them with the same authority as current information.
-- **Grounding is treated as a solution rather than a mitigation.** Grounded systems (RAG, tool use, source attribution) reduce hallucination risk without eliminating it. Source hallucination (invented citations), context override (model defaults to training priors over retrieved content), and stale grounding (outdated knowledge base) are all failure modes that survive grounding.
+- **Grounding is treated as a solution rather than a mitigation.** Grounded systems (RAG, tool use, source attribution) reduce hallucination risk without eliminating it. Source hallucination (invented citations), source conflicts (the model repeats an error in a document, or ignores a correct document in favor of its training), and stale grounding (outdated knowledge base) are all failure modes that survive grounding.
 - **Citation presence is mistaken for citation accuracy.** When a model attributes a claim to a source, that attribution is itself a generated output subject to hallucination risk. A cited answer is not a verified answer.
 - **What the model saw is not what was sent.** Answers degrade quietly as inputs grow long, and compaction drops or rewrites earlier context by a rule that is rarely recorded. An evaluation run on short inputs says little about a system that runs on long ones.
 - **The context a task needs was never gathered.** Complex work depends on knowledge spread across systems or held in people's heads. A capable model given a partial picture underperforms, and the shortfall is easily blamed on the model.
@@ -363,4 +363,4 @@ Cross-cutting questions to ask before deploying or operating any AI system cover
 
 ---
 
-*Last updated: v1.4 · October 2026*
+*Last updated: v1.5 · December 2026*

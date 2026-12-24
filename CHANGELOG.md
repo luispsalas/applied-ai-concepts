@@ -1,5 +1,21 @@
 # Changelog
 
+## v2.10 — December 2026
+
+**One correction and five entries strengthened. Count stays at 167.**
+
+- [Agent Identity](concepts/agent-identity.md)
+- [Data Quality](concepts/data-quality.md)
+- [Formal Verification](concepts/formal-verification.md)
+- [Grounding](concepts/grounding.md), corrected
+- [Harness Paradigm](concepts/harness-paradigm.md)
+
+**Correction: what a model does when a document contradicts it.** The grounding entry said that models frequently ignore documents that disagree with their training, and cited a study on a different question. Recent studies often find the reverse, with models repeating a wrong document over their own correct answer. Both failures exist, so the entry now advises testing for both. The governance notes are fixed too.
+
+**Formal verification now covers software.** In three verified systems, researchers found 16 bugs, none of them in the core protocols that had been proved.
+
+**The effect of a harness now has a measurement.** The same model solved 11.0% of a set of software problems with an ordinary command line and 18.0% with tools designed for it.
+
 ## v2.09 — December 2026
 
 **One correction and seven entries strengthened. Count stays at 167.**

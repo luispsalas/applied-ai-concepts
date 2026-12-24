@@ -30,6 +30,8 @@ An identifier alone proves nothing, because anyone can copy a name. An IETF work
 
 **Impersonation and delegation look alike from the outside.** When an agent uses a person's login, every system it touches records that person. The OpenID Foundation's 2025 whitepaper says agents often work this way today, and that it leaves a gap in accountability. With delegation, the access token names both the person who gave the authority and the agent that is using it. The log can then show who asked and what acted.
 
+**Researchers proposed this before the standards work began.** Chan et al. (ACM FAccT, 2024) listed agent identifiers among three ways to see where agents are used and by whom, along with monitoring and activity logs, and warned that such measures can harm privacy and concentrate power. South et al. (ICML, 2025) proposed extending the login standards already in use, OAuth 2.0 and OpenID Connect, so that a person can delegate limited authority to an agent and the chain stays traceable.
+
 **Agents strain identity systems built for people and ordinary software.** Four problems recur in the sources:
 
 - **Chains.** An agent can hand work to another agent, which can hand it on again. Each step should carry less authority than the one before, and the last system in the chain should be able to trace the request back to a person. Without that, permissions can accumulate along the way, which is a form of privilege escalation.
@@ -98,7 +100,7 @@ A badge does not make anyone behave well. It tells you who was there, which is w
 
 ## Confidence level
 
-**High that agents need an identity separate from their user's.** The OpenID Foundation, the IETF draft and nearly everyone who commented to NIST agree on this, and it follows from long-standing access control practice.
+**High that agents need an identity separate from their user's.** The OpenID Foundation, the IETF draft and nearly everyone who commented to NIST agree on this, and it follows from long-standing access control practice. Two peer-reviewed papers argue the same. Both propose measures and do not test them in use, and the lead author of one also led the OpenID paper.
 
 **Low on how it will be done.** No final standard for agents was found as of December 2026. NIST has published a concept paper and a summary of more than 600 responses, and it plans a draft project description next. Most commenters wanted to build on existing identity standards, with no agreement on the technical means. The IETF text is a work in progress that expires in March 2027 unless it is renewed, and it can change.
 
@@ -127,6 +129,8 @@ A badge does not make anyone behave well. It tells you who was there, which is w
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-629 | South, T. (lead ed.) et al. (OpenID Foundation) — *Identity Management for Agentic AI: The New Frontier of Authorization, Authentication, and Security for an AI Agent World* (2025) · [link](https://arxiv.org/abs/2510.25819) | Impersonation against delegation, chains of agents, revocation, shared agents, browser agents and consent fatigue. ⚠️ Whitepaper, not peer-reviewed. Written with support from WorkOS, an identity vendor. |
+| SRC-689 | Chan, A.; Ezell, C.; Kaufmann, M. et al. — *Visibility into AI Agents* (ACM FAccT, pp. 958–973, 2024) · [link](https://doi.org/10.1145/3630106.3658948) | Agent identifiers as one of three ways to see where agents are used, with the risks to privacy and concentration of power. Peer-reviewed. Abstract read. |
+| SRC-690 | South, T.; Marro, S.; Hardjono, T. et al. — *Position: AI Agents Need Authenticated Delegation* (ICML, PMLR 267, pp. 82211–82231, 2025) · [link](https://arxiv.org/abs/2501.09674) | A way to extend existing login standards so that a token shows who delegated what to an agent. ⚠️ A peer-reviewed position paper whose lead author also led SRC-629. Abstract read. |
 | SRC-630 | Kasselman, P.; Lombardo, J.; Rosomakho, Y.; Campbell, B.; Steele, N.; Parecki, A. (IETF WIMSE Working Group) — *AI Identity Management System* (draft-ietf-wimse-aims-00, 2026) · [link](https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/) | Identifiers, short-lived credentials, why fixed API keys are unsuitable, keeping credentials away from the model, and approval outside the agent's own interface. ⚠️ Work in progress that expires March 19, 2027. Authors work for identity, security, cloud and AI companies. |
 | SRC-631 | NIST National Cybersecurity Center of Excellence — *Summary of Comments on the Concept Paper (Software and AI Agent Identity and Authorization)* (2026) · [link](https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html) | What more than 600 responses agreed and disagreed on, including the need for distinct agent identities, chains of delegation and consent fatigue. ⚠️ Reports what commenters said and is not NIST guidance. NIST states that it was edited with an AI tool. |
 | SRC-632 | Booth, H.; Fisher, W.; Galluzzo, R.; Roberts, J. (NIST) — *Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization* (draft concept paper, 2026) · [link](https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd) | The official framing of the problem, which asks how existing identity standards apply to agents. ⚠️ A draft that asks questions and gives no guidance. |
@@ -147,4 +151,4 @@ A badge does not make anyone behave well. It tells you who was there, which is w
 
 ---
 
-*Last updated: v1.0 · December 2026*
+*Last updated: v1.1 · December 2026*
