@@ -3428,23 +3428,30 @@
         "Ethics",
         "Agents"
       ],
-      "version": "v1.1",
-      "updated": "May 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "agent-identity",
+        "automation-bias",
         "autoresearch",
         "context-engineering",
         "evaluation",
         "guardrails-ai-systems",
         "hallucination",
         "harness-paradigm",
-        "human-responsibility-in-ai-use"
+        "human-responsibility-in-ai-use",
+        "scalable-oversight"
       ],
       "sources": [
         "SRC-015",
         "SRC-016",
         "SRC-017",
-        "SRC-034"
+        "SRC-034",
+        "SRC-109",
+        "SRC-174",
+        "SRC-192",
+        "SRC-658",
+        "SRC-659"
       ],
       "path": "concepts/human-in-the-loop.md"
     },
@@ -6454,8 +6461,8 @@
         "Model Behavior",
         "Ethics"
       ],
-      "version": "v1.1",
-      "updated": "September 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "ai-literacy",
         "alignment-ai-systems",
@@ -6473,7 +6480,11 @@
         "SRC-001",
         "SRC-010",
         "SRC-167",
-        "SRC-354"
+        "SRC-354",
+        "SRC-654",
+        "SRC-655",
+        "SRC-656",
+        "SRC-657"
       ],
       "path": "concepts/sycophancy-llms.md"
     },
