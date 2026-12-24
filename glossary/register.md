@@ -4,11 +4,11 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**224 terms tracked — 167 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**225 terms tracked — 168 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
-| `established` | Recognized term of art, in independent use. | 149 |
+| `established` | Recognized term of art, in independent use. | 150 |
 | `emerging` | Real and in use, but definitions still vary between sources. | 18 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
@@ -233,6 +233,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Training Data Attribution](../concepts/training-data-attribution.md) | `established` | yes | DRAFTED v1.0 Dec 23 2026 (training-data-attribution, WIKI-38), sources SRC-543 to SRC-557. QUEUED as `established`, triaged Nov 17 2026 as the established name for the technique behind Data Dignity (see that row). Independent research literature under this exact name, from an OpenAlex title/abstract search on Nov 17 2026 (first authors as returned): Akyürek et al., "Towards Tracing Knowledge in Language Models Back to the Training Data" (Findings of EMNLP 2022, 134 citations); Park et al., "TRAK: Attributing Model Behavior at Scale" (arXiv 2023, 289); Bae et al., "Training Data Attribution via Approximate Unrolling" (NeurIPS 2024). Neighbor term: data valuation (Shapley-value methods, Jia et al. 2019). Not in the wiki: no entry mentions training data attribution or influence functions (grep-verified). Governance content to establish from the papers: attribution is statistical and approximate, which matters for any payment or copyright claim built on it (copyright-ai-output), and Lanier's proposal to use it as an independent safety check is unevaluated. |
 | Transfer Learning | `covered` | **covered by [Fine-tuning](../concepts/fine-tuning.md)** | COVERED by Fine-tuning — triaged Sep 8 2026. That entry's technical definition explains the mechanism directly: continued training of an EXISTING model on a smaller targeted dataset, sitting between prompting and pre-training. Transfer learning is the general-ML name for the same move, and in this corpus's scope fine-tuning is the form a reader will meet. Folded by alias. |
 | [Transformers](../concepts/transformers.md) | `established` | yes |  |
+| [Trust Calibration](../concepts/trust-calibration.md) | `established` | yes | DRAFTED v1.0 Dec 24 2026 (trust-calibration, WIKI-57), sources SRC-691 to SRC-699 plus SRC-191. Covers both directions, overtrust and distrust; automation-bias covers only the first. Appropriate reliance is an alias here, though the literature separates trust (attitude) from reliance (behavior). |
 | [Types of AI Systems](../concepts/types-of-ai-systems.md) | `established` | yes |  |
 | Underfitting | `covered` | **covered by [Overfitting](../concepts/overfitting.md)** | COVERED by Overfitting — decided Sep 8 2026. Not redundancy but structure: Geman, Bienenstock & Doursat (SRC-282) define overfitting and underfitting as the two ends of ONE bias/variance axis, and the Overfitting entry's technical definition names and explains underfitting in those terms. Splitting them would mean two entries describing one dial. Underfitting is also the easy case — it fails visibly everywhere — which is why the axis is named for the dangerous end. Folded by alias. |
 | [Value Realization (AI)](../concepts/value-realization-ai.md) | `emerging` | yes | Standard business term; the AI-specific application rests on evidence from prior general-purpose technologies rather than from AI. |

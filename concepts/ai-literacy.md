@@ -93,6 +93,7 @@ Three things practitioners need to understand:
 - [Context Engineering](context-engineering.md) — operational literacy includes the ability to frame requests effectively and understand how context shapes outputs
 - [Observability (AI Systems)](observability.md) — governance literacy includes understanding what should be monitored, why, and what the signals mean
 - [Persistent Synthesis](persistent-synthesis.md) — the synthesis model this wiki is built on is itself a literacy practice: compiling understanding rather than accumulating information
+- [Trust Calibration](trust-calibration.md) — one of the practical goals of literacy
 
 ---
 

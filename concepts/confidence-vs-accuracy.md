@@ -95,6 +95,7 @@ An AI system sounding certain tells you nothing about whether it is right. The c
 - [Determinism vs Probabilism](determinism-vs-probabilism.md) — the underlying reason outputs carry no inherent certainty
 - [Model/Data Drift](model-data-drift.md) — a drifting system stays confident while becoming less accurate
 - [Deception (AI Systems)](deception-ai-systems.md) — why misleading output is persuasive: the register never changes
+- [Trust Calibration](trust-calibration.md) — the person's side: whether their trust matches what the system can do
 
 ---
 

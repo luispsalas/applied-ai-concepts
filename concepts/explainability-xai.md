@@ -81,6 +81,7 @@ The catch with modern AI: a system can produce a confident, fluent explanation t
 - [AI Governance](ai-governance.md) — explainability is moving from research aspiration to regulatory requirement
 - [Observability (AI Systems)](observability.md) — observability instruments the system boundary; explainability interprets the decision. The two are complementary, not the same
 - [Training Data Attribution](training-data-attribution.md) — explains a behavior through the training examples behind it
+- [Trust Calibration](trust-calibration.md) — explanations can raise trust in wrong answers as well as right ones
 
 ---
 

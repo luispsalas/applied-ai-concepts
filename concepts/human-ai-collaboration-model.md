@@ -90,6 +90,7 @@ Most teams never actually decide who does what when a person and an AI system sh
 - [Explainability (XAI)](explainability-xai.md) — a reviewer needs a reason, not just an output, to add anything
 - [Evaluation (AI Systems)](evaluation.md) — whether oversight changes outcomes is an empirical question
 - [RACI](raci.md) — the coarser organizational counterpart: who is responsible, accountable, consulted, informed
+- [Trust Calibration](trust-calibration.md) — how over-reliance and under-reliance are defined and measured
 
 ---
 
