@@ -23,8 +23,8 @@
         "Regulatory",
         "Ethics"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "ai-literacy",
@@ -41,7 +41,10 @@
         "SRC-001",
         "SRC-129",
         "SRC-313",
-        "SRC-314"
+        "SRC-314",
+        "SRC-639",
+        "SRC-660",
+        "SRC-661"
       ],
       "path": "concepts/acceptable-use-policy.md"
     },
@@ -1775,8 +1778,8 @@
         "Prompting",
         "Architecture"
       ],
-      "version": "v1.2",
-      "updated": "October 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "context-window",
         "harness-paradigm",
@@ -1789,7 +1792,12 @@
         "SRC-007",
         "SRC-011",
         "SRC-012",
-        "SRC-433"
+        "SRC-066",
+        "SRC-149",
+        "SRC-433",
+        "SRC-666",
+        "SRC-667",
+        "SRC-668"
       ],
       "path": "concepts/context-engineering.md"
     },
@@ -6594,7 +6602,7 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "context-engineering",
@@ -6610,7 +6618,11 @@
         "SRC-014",
         "SRC-018",
         "SRC-069",
-        "SRC-480"
+        "SRC-480",
+        "SRC-662",
+        "SRC-663",
+        "SRC-664",
+        "SRC-665"
       ],
       "path": "concepts/system-prompt.md"
     },

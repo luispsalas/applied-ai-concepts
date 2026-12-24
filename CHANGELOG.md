@@ -1,5 +1,21 @@
 # Changelog
 
+## v2.08 — December 2026
+
+**Three entries strengthened. Count stays at 167.**
+
+- [Acceptable Use Policy](concepts/acceptable-use-policy.md)
+- [Context Engineering](concepts/context-engineering.md)
+- [System Prompt](concepts/system-prompt.md)
+
+**These three rested mostly on vendor documentation and practitioner writing.** Each now has independent evidence, and each reads a little differently because of it.
+
+**A system prompt can lose to a user who asks for the opposite.** The entry already called it a soft control. It now reports how often that has been measured, and how much it varies between models.
+
+**Context matters, and so does the model.** The entry said that good context can compensate for model limitations, without saying how far. The evidence supports the value of ordering and trimming context, and one large comparison found the choice of model mattered more. A claim of practitioner consensus since 2023 is corrected, since the term spread in 2025.
+
+**Punishment is only weakly linked to following a policy.** That comes from older research on security rules, and the acceptable use entry says so. No source yet shows that a given wording of an AI policy changes behavior.
+
 ## v2.07 — December 2026
 
 **Two entries strengthened. Count stays at 167.**
