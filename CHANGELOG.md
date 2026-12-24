@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.05 — December 2026
+
+**Two entries extended. Count stays at 167.**
+
+- `inference` — v1.1 → **v1.2**
+- `ai-gateway` — v1.1 → **v1.2**
+
+**Two shortcuts that make models faster.** Prompt caching reuses work already done on repeated text, and speculative decoding lets a small model draft what a large one checks. Neither has to change the answers. A cache shared with strangers can reveal what they sent, so the entry explains whom to ask about it.
+
+**Choosing a model for each request.** Routing easy questions to a cheaper model can save money, and the saving is only as good as the check on quality. The gateway entry also covers a less visible risk, where sharing one provider account removes the separation between customers.
+
 ## v2.04 — December 2026
 
 **One new entry. Count 166 → 167.**
