@@ -30,6 +30,20 @@ Unsanctioned AI use: employees pasting work into consumer chatbots, teams wiring
 
 **Suppression alone has a poor track record.** The Shadow IT literature is consistent that prohibition without a usable alternative displaces the behavior rather than ending it, and it does so *downward*, into channels with even less visibility. Personal devices and personal accounts are worse than an unsanctioned corporate tool, because they remove the last remaining observability.
 
+**Studies of shadow AI itself now exist, and they add detail to that picture.** Three from 2026 are peer-reviewed. All rely on what people say about themselves at one point in time, so they show associations and not causes.
+
+- **It fills gaps.** Petersson et al. analyzed free-text survey answers from physicians in Sweden. They described using unauthorized tools for second opinions, paperwork and research, partly to make up for what hospital systems did not provide.
+- **It becomes a habit.** Lovett and Yang surveyed 510 employed adults, recruited online, who already used generative AI at work. Habit was the strongest predictor of unapproved use, well ahead of curiosity. Training provided by the employer went with less of it. If habit works this way, a good official tool that arrives late may not be enough to change the routine.
+- **A policy can work as permission.** Ortez et al. studied 453 US workers who used generative AI. Those whose employer had a policy expected to use it more in the office, and the authors found little sign that having no policy pushes use into hidden places. Nearly all the policies were supportive, so the study says nothing about bans.
+
+**One widely quoted breach figure needs care.** IBM's 2026 *Cost of a Data Breach* report says that security incidents involving shadow AI rose from 20% to 43% in a year, and that the breaches involved cost USD 5.39 million on average. Three things limit what this shows:
+
+- Every one of the 602 organizations studied had already suffered a breach. The figure cannot say how common shadow AI is, or how likely it is to lead to a breach.
+- The report does not say which security incidents the 43% is a share of, and articles quoting it have described it in at least three different ways.
+- It compares the cost with the previous year's and not with breaches where shadow AI played no part. The overall average was USD 4.99 million, and the report does not show that shadow AI caused the difference.
+
+The report itself says that its sample was not scientific and that margins of error cannot be applied to its results.
+
 ---
 
 ## Plain-language version
@@ -53,6 +67,7 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 5. **Your governance covers only what you can see.** And you have no measurement of how much that is, which makes any claim about AI governance coverage unverifiable.
 6. **The most valuable uses are the most invisible.** Cheap and fast means the highest-leverage use is a browser tab, and browser tabs leave no record.
 7. **Local and on-device deployment can be Shadow AI with better cover.** "The data never leaves" is a genuine argument that also makes unsanctioned adoption easier to justify and harder to detect (see [Local LLMs](local-llms.md)).
+8. **A breach survey cannot tell you how common shadow AI is.** It only asks organizations that were breached. Before repeating a percentage, ask what it is a percentage of.
 
 ---
 
@@ -67,6 +82,7 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 - Consumer-tier terms in use for work material, with data-use and retention terms nobody has read
 - Unsanctioned use surfacing only through incidents, which is the most expensive possible detection method
 - Individual and departmental use treated as out of scope because it is not a "system"
+- A published shadow AI statistic used as if it described your own organization
 - Discovery framed punitively, which reliably drives the behavior further out of sight
 
 **Practice:**
@@ -74,6 +90,7 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 - Run discovery through what you already have: network and DNS telemetry, SSO and OAuth grants, expense and card data, browser extension inventories and, most productively, asking people without consequence
 - Treat amnesty as a governance instrument: a stated, non-punitive window to register existing use surfaces more than any scan
 - Read the tier that people actually use, not the enterprise agreement you signed, and publish the difference in plain language
+- Offer the approved tool and training on it early, before unapproved use becomes routine
 - Make registration cheap and fast enough to be worth doing; a heavyweight intake process is itself a cause of Shadow AI
 - Track the *ratio* of sanctioned to discovered use over time as a program metric, because it is the only measure of whether governance coverage is improving
 - Feed discovered use back into provisioning: repeated unsanctioned use of a capability is a requirements document
@@ -86,7 +103,7 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 
 ## Confidence level
 
-**Medium-High.** The organizational mechanism is well established in the peer-reviewed Shadow IT literature, and the compliance consequences follow directly from obligations that are themselves binding. **Two honest limits.** The three properties that distinguish Shadow AI from Shadow IT are this entry's argument from the technology's characteristics, not findings from a study of Shadow AI specifically, because the phenomenon is too recent for a solid empirical base. And **prevalence figures should be treated with suspicion**: most circulating numbers come from vendor-commissioned surveys measuring salience rather than incidence, and this entry deliberately cites none. If you need a number, generate it internally through discovery.
+**Medium-High.** The organizational mechanism is well established in the peer-reviewed Shadow IT literature, and the compliance consequences follow directly from obligations that are themselves binding. **Two honest limits.** The three properties that distinguish Shadow AI from Shadow IT are this entry's argument from the technology's characteristics, not findings from a study of Shadow AI specifically. Direct research has begun, but the studies cited here are single surveys of people's own reports, two of them limited to one country and one to a single profession. And **prevalence figures should be treated with suspicion**: most circulating numbers come from vendor-commissioned surveys measuring salience rather than incidence. This entry deliberately cites none as a measure of how common Shadow AI is, and it includes IBM's breach figure only to explain how to read it. If you need a number, generate it internally through discovery.
 
 ---
 
@@ -117,6 +134,10 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 | SRC-039 | European Parliament / Council of the EU — *General Data Protection Regulation (EU) 2016/679* · [link](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | The obligations that continue to apply to use the organization has not sanctioned and cannot see. |
 | SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | Deployer duties that presuppose the deployer knows the system is in use. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | The map function assumes an inventory; shadow use is the gap between the inventory and reality. |
+| SRC-636 | IBM; Ponemon Institute — *Cost of a Data Breach Report 2026* (2026) · [link](https://www.ibm.com/reports/data-breach) | The 43% and USD 5.39 million figures, and the report's own statement of its limits. ⚠️ IBM sells security products. Nonstatistical sample made up only of breached organizations. |
+| SRC-637 | Petersson, L.; Irgang, L.; Mauritzon, I.; Holmén, M. — *Shadow AI in Swedish Health Care: Qualitative Analysis of Physicians' Free-Text Answers* (Journal of Medical Internet Research, 2026) · [link](https://doi.org/10.2196/93484) | What physicians use unauthorized tools for, and the gaps in hospital systems behind it. ⚠️ One country and profession, with possible self-selection. Answers date from December 2023 and January 2024. |
+| SRC-638 | Lovett, N.; Yang, M. — *Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI* (Computers in Human Behavior 188, 2027, online 2026) · [link](https://doi.org/10.1016/j.chb.2026.109243) | Habit as the strongest predictor of unapproved use, and employer training associated with less of it. ⚠️ Online panel that is not a random sample. Measures association only. |
+| SRC-639 | Ortez, M. A.; Smith, M. L.; Widmar, N. O. — *From Shadow to Sanctioned? Company Generative AI Policy and Employees' Anticipated Use Across Locations and Devices* (SN Business & Economics 7, 2026) · [link](https://doi.org/10.1007/s43546-026-01622-7) | Company policy working as permission, with little sign that its absence pushes use out of sight. ⚠️ Anticipated use, self-reported. Nearly all policies were supportive. |
 
 ---
 
@@ -131,4 +152,4 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

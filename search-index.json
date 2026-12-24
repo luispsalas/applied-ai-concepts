@@ -6205,8 +6205,8 @@
         "Data Governance",
         "Regulatory"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "ai-literacy",
@@ -6227,7 +6227,11 @@
         "SRC-039",
         "SRC-077",
         "SRC-129",
-        "SRC-207"
+        "SRC-207",
+        "SRC-636",
+        "SRC-637",
+        "SRC-638",
+        "SRC-639"
       ],
       "path": "concepts/shadow-ai.md"
     },
