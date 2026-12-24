@@ -56,7 +56,7 @@ Three things practitioners need to understand:
 
 1. **Literacy is tiered, and different roles need different tiers.** A customer service representative using an AI drafting tool needs awareness literacy: they need to know outputs require review, not the mechanics of transformer architecture. A data steward designing a knowledge base for a RAG system needs operational literacy. A Chief Risk Officer approving AI deployment needs governance literacy. One-size-fits-all literacy programs address none of these adequately.
 2. **AI literacy changes what people do, not just what they know.** The test of literacy is behavioral: does a user verify AI outputs before using them in a consequential decision? Do they recognize hallucinated confidence? Do they know when to escalate a governance question? Literacy programs that produce knowledge without changing behavior have not produced literacy.
-3. **The labor market is restructuring around AI competency, and the timeline is compressing.** Research on AI and labor market impact suggests that AI literacy is becoming a baseline employment competency, not a specialist credential. Organizations that do not build this capability are building an organizational deficit that will compound.
+3. **People are building AI literacy on their own, and what it means for jobs is still being measured.** Stanford's 2026 AI Index reports that people learn AI skills outside formal education and list them on their resumes, and that AI literacy has grown faster than engineering-oriented AI skills in most countries. This shows people think the skill is worth having. It does not show that employers require it. An Anthropic study of jobs exposed to AI found no systematic rise in unemployment among the most exposed workers, with early signs that hiring of younger workers has slowed. Neither source shows that AI literacy is already a basic job requirement.
 
 ---
 
@@ -102,8 +102,8 @@ Three things practitioners need to understand:
 |---|---|---|
 | SRC-067 | OECD / European Commission — *Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education* (OECD Publishing, 2026) · [link](https://doi.org/10.1787/65cd27d4-en) | Four-domain framework (Engage/Create/Manage/Design); institutional definition of AI literacy competencies. Joint OECD/EC publication and an authoritative institutional source. ⚠️ Scope: **primary and secondary education**, per the full subtitle. It is strong evidence of what institutions mean by AI literacy, but not a workforce or organizational source. ⚠️ The four domains were read from the **May 2025 review draft**; re-confirm against the final June 2026 edition now cited. |
 | SRC-068 | Long, D. & Magerko, B. — *What is AI Literacy? Competencies and Design Considerations* (CHI 2020) · [link](https://dl.acm.org/doi/10.1145/3313831.3376727) | Foundational competency cluster taxonomy (capabilities, learning, societal implications, critical evaluation, design); widely cited baseline for AI literacy curriculum design. Peer-reviewed. |
-| SRC-056 | Massenkoff, M. & McCrory, P. (Anthropic) — *Labor Market Impacts of AI: A New Measure and Early Evidence* (2026) · [link](https://www.anthropic.com/research/labor-market-impacts) | AI literacy as an emerging baseline employment competency; structural shift in labor market requirements; organizational implications of literacy deficits at workforce scale. Anthropic-affiliated research, so use it as background reference for labor market framing; not cited as an independent authority. |
-| SRC-115 | Stanford HAI — *AI Index Report* (annual, 2026 ed.) · [link](https://hai.stanford.edu/ai-index) | Annual data on AI adoption rates, labor market restructuring, and organizational competency gaps. Supports the AI literacy note that literacy is becoming a baseline employment competency, and that organizations not building this capability are compounding an organizational deficit. |
+| SRC-056 | Massenkoff, M. & McCrory, P. (Anthropic) — *Labor Market Impacts of AI: A New Measure and Early Evidence* (2026) · [link](https://www.anthropic.com/research/labor-market-impacts) | No systematic rise in unemployment among highly exposed workers since late 2022, and suggestive evidence of slower hiring of younger workers. ⚠️ Vendor-authored. It measures exposure to AI and says nothing about AI literacy. |
+| SRC-115 | Stanford HAI — *AI Index Report* (annual, 2026 ed.) · [link](https://hai.stanford.edu/ai-index) | Education chapter, 2026 edition: AI skills learned outside formal education and advertised on resumes, with AI literacy growing faster than engineering-oriented AI skills in most countries. ⚠️ Annual publication, so re-check before citing a later edition. |
 
 ---
 
@@ -118,4 +118,4 @@ Three things practitioners need to understand:
 
 ---
 
-*Last updated: v1.1 · June 2026*
+*Last updated: v1.2 · December 2026*

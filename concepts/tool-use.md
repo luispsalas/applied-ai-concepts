@@ -24,7 +24,7 @@ Execution is always external, and where it happens matters for governance: a too
 
 Tool use is the action half of the reason–act loop introduced by ReAct, in which a model interleaves reasoning traces with actions and observations rather than reasoning in one pass, the pattern underneath most agent architectures.
 
-The **Model Context Protocol (MCP)** is an open standard for exposing tools, data sources, and workflows to AI applications through a common interface (described by its authors as "a USB-C port for AI applications"), so that an integration is built once and reusable across clients, instead of re-implemented per model or per vendor.
+The **Model Context Protocol (MCP)** is an open standard for exposing tools, data sources, and workflows to AI applications through a common interface (described by its authors as "a USB-C port for AI applications"), so that an integration is built once and reusable across clients, instead of re-implemented per model or per vendor. It began at Anthropic, which contributed it in December 2025 to the Agentic AI Foundation, part of the Linux Foundation. Its platinum members include Anthropic, Google, Microsoft and OpenAI, so the standard no longer belongs to one vendor, and large vendors still fund its home.
 
 At scale, tool selection becomes its own engineering problem: as a tool catalog grows, models degrade at choosing correctly and begin invoking tools that do not fit the task or do not exist. Practical mitigations include gating (exposing only relevant tools), retrieval over the tool catalog, routing, explicit planning, and fallback logic.
 
@@ -115,6 +115,7 @@ On its own, a model can only produce text. Tools are how it does things, such as
 | SRC-507 | Anthropic — *Programmatic tool calling* (Claude Platform documentation, 2026) · [link](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling) | Intermediate results kept out of the model's context; the `caller` field; programmatic tool results excluded from token usage; `allowed_callers` not a security boundary; 30-day container retention, not ZDR eligible. ⚠️ Vendor-authored, live documentation. |
 | SRC-508 | Varda, K.; Pai, S. (Cloudflare) — *Code Mode: the better way to use MCP* (Cloudflare blog, September 26, 2025) · [link](https://blog.cloudflare.com/code-mode/) | MCP tools presented as a TypeScript API; generated code runs in an isolated sandbox that reaches tools only through bindings, with access tokens held outside it. ⚠️ Vendor-authored. |
 | SRC-154 | Olumide, Shittu — *The Complete Guide to Tool Selection in AI Agents* (Machine Learning Mastery, 2026) · [link](https://machinelearningmastery.com/the-complete-guide-to-tool-selection-in-ai-agents/) | Tool-selection degradation at catalog scale; gating, retrieval, routing, planning, fallback, and benchmarking as mitigations. |
+| SRC-620 | Linux Foundation — *Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)* (press release, December 9, 2025) · [link](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) | MCP contributed by Anthropic to a foundation under the Linux Foundation, and the list of platinum members. ⚠️ A press release by the host organization. |
 
 ---
 
@@ -129,4 +130,4 @@ On its own, a model can only produce text. Tools are how it does things, such as
 
 ---
 
-*Last updated: v1.2 · December 2026*
+*Last updated: v1.3 · December 2026*

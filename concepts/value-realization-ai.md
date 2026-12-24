@@ -40,7 +40,7 @@ The consequence is a **J-curve**: measured productivity dips first, because the 
 - **Trust ceiling.** Output is good and nobody relies on it, so the human work is duplicated rather than replaced.
 - **Cost of assurance under-counted.** [Verification](verification.md), review and governance are part of the running cost, and pilots almost never carry them.
 
-**Measure outcomes, not activity.** Prompts issued, seats licensed and queries served are consumption metrics that rise when nothing improves. The measurable question is whether the *process* got cheaper, faster, or better, against a baseline recorded before.
+**Measure outcomes, not activity.** Prompts issued, seats licensed and queries served are consumption metrics that rise when nothing improves. The measurable question is whether the *process* got cheaper, faster, or better, against a baseline recorded before. Large usage studies have the same limit. A study of ChatGPT written with OpenAI staff found that messages unrelated to work grew from 53% to more than 70% of use by mid-2025. Microsoft researchers classified 200,000 Bing Copilot conversations by work activity, and state that their measures do not capture the effect on productivity. Both show where AI is used, on each vendor's own product, and neither shows what an organization gained.
 
 ---
 
@@ -139,6 +139,8 @@ The leak points and the practice recommendations are practitioner synthesis, not
 | SRC-105 | Kausar, R. (CDO Magazine) — *AI Governance Roles: Who Owns What as AI Scales in the Enterprise* (2026) · [link](https://www.cdomagazine.tech/ai-governance/ai-governance-roles-who-owns-what-as-ai-scales-in-the-enterprise) | The ownership split between system and process, and where accountability for outcomes is typically left unassigned. ⚠️ Trade publication, used as a background reference. |
 | SRC-056 | Massenkoff, M.; McCrory, P. (Anthropic) — *Labor Market Impacts of AI: A New Measure and Early Evidence* (2026) · [link](https://www.anthropic.com/research/labor-market-impacts) | Early measurement of where AI use is concentrating in practice, against which claimed organizational impact can be sanity-checked. ⚠️ Vendor-authored. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | The govern function, where intended benefit and its measurement belong alongside risk rather than in a separate business track. |
+| SRC-623 | Chatterji, A.; Cunningham, T.; Deming, D.J.; Hitzig, Z.; Ong, C.; Shan, C.Y.; Wadman, K. — *How People Use ChatGPT* (NBER Working Paper 34255, 2025) · [link](https://www.nber.org/papers/w34255) | What people used ChatGPT for through July 2025, including the share unrelated to work. Abstract read. ⚠️ Written with OpenAI staff on OpenAI's own data. |
+| SRC-624 | Tomlinson, K.; Jaffe, S.; Wang, W.; Counts, S.; Suri, S. (Microsoft Research) — *Working with AI: Measuring the Applicability of Generative AI to Occupations* (arXiv 2507.07935, version 7, October 2026) · [link](https://arxiv.org/abs/2507.07935) | Work activities in 200,000 Bing Copilot conversations, and the authors' statement that their measures do not capture productivity. ⚠️ Vendor-authored, on 2024 data from its own product. |
 
 ---
 
@@ -153,4 +155,4 @@ The leak points and the practice recommendations are practitioner synthesis, not
 
 ---
 
-*Last updated: v1.2 · October 2026*
+*Last updated: v1.3 · December 2026*

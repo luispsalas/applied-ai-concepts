@@ -35,6 +35,8 @@ The volume case is a resourcing question. The difficulty case is not solved by m
 
 **The circularity is the open problem and does not have a solution.** If a model can judge output a human cannot, its judgment is itself unverifiable by that human. Every proposed answer (debate between models, decomposing a task into checkable parts, recursive supervision, [LLM-as-judge](llm-as-judge.md)) pushes the trust question somewhere else rather than closing it. **This is an active research direction, not an available control.**
 
+**A second laboratory frames the problem the same way.** Google DeepMind's 2025 safety agenda calls it *amplified oversight*. The goal is a judgment as good as one from a person who understood every reason behind the system's output. The authors plan to focus mainly on debate between models, and they name the weakness themselves. If an honest debater cannot efficiently answer bad-faith arguments, debate fails at its purpose. The paper sets out a plan and does not show that it works.
+
 **The near-term honest position:** AI-assisted oversight is a real productivity gain on tasks where a human can still adjudicate, and an unproven substitute for oversight where they cannot. The distinction is between using a model to *help you check* and using it to *check for you*, and only the first is currently defensible.
 
 ---
@@ -127,6 +129,7 @@ So the honest summary: using AI to *help you* review is often genuinely useful. 
 | SRC-174 | Goddard, K.; Roudsari, A.; Wyatt, J.C. — *Automation bias: a systematic review of frequency, effect mediators, and mitigators* (JAMIA, 2012) · [link](https://doi.org/10.1136/amiajnl-2011-000089) | The mechanism behind the counter-evidence: a confident automated aid degrades human judgment rather than being weighed against it. |
 | SRC-191 | Vasconcelos, H.; Jörke, M.; Grunde-McLaughlin, M.; Gerstenberg, T.; Bernstein, M.; Krishna, R. — *Explanations Can Reduce Overreliance on AI Systems During Decision-Making* (CSCW, 2023) · [link](https://arxiv.org/abs/2212.06823) | When assistance helps versus hurts, framed as a cost-benefit decision, the nearest thing to a predictor of which way a task falls. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Requires controls to be measured rather than assumed, the standard an automated reviewer presented as oversight has to meet. |
+| SRC-621 | Shah, R.; Irpan, A.; Turner, A.M. et al. (Google DeepMind) — *An Approach to Technical AGI Safety and Security* (arXiv 2504.01849, 2025, preprint) · [link](https://arxiv.org/abs/2504.01849) | Section 6.1, amplified oversight: its goal, the choice of debate as the main method, and the authors' own open problems. ⚠️ Vendor-authored research agenda, so it states a plan and gives no evidence that the plan works. |
 
 ---
 
@@ -141,4 +144,4 @@ So the honest summary: using AI to *help you* review is often genuinely useful. 
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*

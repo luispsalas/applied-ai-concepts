@@ -247,7 +247,7 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
         "agent-hooks",
@@ -269,7 +269,9 @@
         "SRC-268",
         "SRC-269",
         "SRC-486",
-        "SRC-523"
+        "SRC-523",
+        "SRC-619",
+        "SRC-620"
       ],
       "path": "concepts/agent-skills.md"
     },
@@ -603,8 +605,8 @@
       "tags": [
         "AI Literacy"
       ],
-      "version": "v1.1",
-      "updated": "June 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "context-engineering",
@@ -1585,8 +1587,8 @@
         "Prompting",
         "Security"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "context-engineering",
@@ -1608,7 +1610,8 @@
         "SRC-141",
         "SRC-142",
         "SRC-146",
-        "SRC-149"
+        "SRC-149",
+        "SRC-618"
       ],
       "path": "concepts/context-ai-systems.md"
     },
@@ -1756,7 +1759,7 @@
         "Evaluation",
         "Architecture"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "ai-agent",
@@ -1774,7 +1777,6 @@
         "system-prompt"
       ],
       "sources": [
-        "SRC-104",
         "SRC-149",
         "SRC-333",
         "SRC-342",
@@ -1919,8 +1921,8 @@
         "AI Literacy",
         "Prompting"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-literacy",
         "anthropomorphism-ai",
@@ -1939,7 +1941,8 @@
         "SRC-068",
         "SRC-069",
         "SRC-190",
-        "SRC-206"
+        "SRC-206",
+        "SRC-618"
       ],
       "path": "concepts/curse-of-knowledge-ai-context.md"
     },
@@ -3444,8 +3447,8 @@
         "AI Literacy",
         "Prompting"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-literacy",
         "anthropomorphism-ai",
@@ -3467,7 +3470,8 @@
         "SRC-067",
         "SRC-068",
         "SRC-172",
-        "SRC-190"
+        "SRC-190",
+        "SRC-618"
       ],
       "path": "concepts/human-llm-communication-skills.md"
     },
@@ -5034,8 +5038,8 @@
         "Agents",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "agency-ai-systems",
@@ -5052,7 +5056,8 @@
         "SRC-055",
         "SRC-060",
         "SRC-104",
-        "SRC-160"
+        "SRC-160",
+        "SRC-622"
       ],
       "path": "concepts/permission-model-ai.md"
     },
@@ -6053,8 +6058,8 @@
         "Evaluation",
         "AI Literacy"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "agency-ai-systems",
@@ -6076,7 +6081,8 @@
         "SRC-179",
         "SRC-191",
         "SRC-210",
-        "SRC-220"
+        "SRC-220",
+        "SRC-621"
       ],
       "path": "concepts/scalable-oversight.md"
     },
@@ -6278,8 +6284,8 @@
         "Evaluation",
         "Prompting"
       ],
-      "version": "v1.2",
-      "updated": "October 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "agent-interoperability-a2a",
         "concealing-uncertainty",
@@ -6295,12 +6301,13 @@
         "verification"
       ],
       "sources": [
-        "SRC-104",
         "SRC-339",
         "SRC-340",
         "SRC-341",
         "SRC-356",
-        "SRC-401"
+        "SRC-401",
+        "SRC-616",
+        "SRC-617"
       ],
       "path": "concepts/structured-output.md"
     },
@@ -6494,8 +6501,8 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.0",
-      "updated": "July 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "guardrails-ai-systems",
@@ -6507,8 +6514,10 @@
       ],
       "sources": [
         "SRC-013",
+        "SRC-014",
         "SRC-018",
-        "SRC-069"
+        "SRC-069",
+        "SRC-480"
       ],
       "path": "concepts/system-prompt.md"
     },
@@ -6760,7 +6769,7 @@
         "Architecture",
         "Security"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
         "agent-interoperability-a2a",
@@ -6785,7 +6794,8 @@
         "SRC-377",
         "SRC-506",
         "SRC-507",
-        "SRC-508"
+        "SRC-508",
+        "SRC-620"
       ],
       "path": "concepts/tool-use.md"
     },
@@ -6988,8 +6998,8 @@
         "Architecture",
         "Evaluation"
       ],
-      "version": "v1.2",
-      "updated": "October 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "ai-literacy",
@@ -7011,7 +7021,9 @@
         "SRC-219",
         "SRC-432",
         "SRC-433",
-        "SRC-436"
+        "SRC-436",
+        "SRC-623",
+        "SRC-624"
       ],
       "path": "concepts/value-realization-ai.md"
     },
@@ -7178,8 +7190,8 @@
         "Model Behavior",
         "Prompting"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-use-case",
         "bias-ai-systems",
@@ -7194,10 +7206,12 @@
       ],
       "sources": [
         "SRC-013",
+        "SRC-014",
         "SRC-041",
         "SRC-142",
         "SRC-259",
-        "SRC-260"
+        "SRC-260",
+        "SRC-618"
       ],
       "path": "concepts/zero-shot-few-shot-learning.md"
     }

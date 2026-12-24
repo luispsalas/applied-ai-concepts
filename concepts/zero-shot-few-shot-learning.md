@@ -28,6 +28,8 @@ Brown et al. (2020) established this as a general capability of scale: GPT-3, at
 
 **Read plainly: your examples are mostly demonstrating form, not teaching correctness.** The widespread belief that supplying correct examples teaches the model to be correct is not supported for this class of task. That belief underlies a lot of practice, and a lot of assurance language.
 
+**Vendor guidance is consistent with that reading.** Google's guide says few-shot prompts are often used to regulate the format, phrasing and scope of responses, and recommends always including examples. OpenAI's guide says the model picks up a pattern from the examples, and advises showing a diverse range of inputs. Both describe their own models and neither reports a measurement.
+
 **It is a capability, not a technique**, which distinguishes it from [prompt engineering](prompt-engineering.md). Few-shot prompting is one technique that exploits this capability; the capability itself is a property of the model, and it is also what makes a model attempt tasks nobody scoped for it.
 
 ---
@@ -120,6 +122,8 @@ There is a second consequence. Because the model will attempt almost anything as
 | SRC-142 | Zhao, W.X.; Zhou, K.; Li, J. et al. (Renmin University of China + multi-institution) — *A Survey of Large Language Models* (2023) · [link](https://arxiv.org/abs/2303.18223) | Situates in-context learning within the pre-train / adapt / utilize pipeline, and as a utilization rather than a training stage. |
 | SRC-041 | White, Jules et al. (Vanderbilt University) — *A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT* (2023) · [link](https://arxiv.org/abs/2302.11382) | The technique layer built on this capability, and the basis for treating example sets as reviewable artifacts rather than ad-hoc text. |
 | SRC-013 | Anthropic — *Prompt engineering overview* (documentation, 2024) · [link](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | Vendor guidance on supplying examples in practice. ⚠️ Vendor documentation that describes recommended use, not independent evidence of effectiveness. |
+| SRC-014 | OpenAI — *Prompt engineering* (documentation, 2023) · [link](https://platform.openai.com/docs/guides/prompt-engineering) | Few-shot examples as a pattern the model picks up, with advice to vary them. ⚠️ Vendor documentation. |
+| SRC-618 | Google — *Prompt design strategies* (Gemini API documentation, read December 2026) · [link](https://aistudio.google.com/docs/prompting-strategies) | Few-shot prompts used to regulate format, phrasing and scope, with advice to include examples always. ⚠️ Vendor documentation. |
 
 ---
 
@@ -134,4 +138,4 @@ There is a second consequence. Because the model will attempt almost anything as
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*

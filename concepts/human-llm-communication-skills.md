@@ -22,7 +22,7 @@ The practical competence of working with a language model as a *counterpart* rat
 
 Three capabilities, and the second and third are the ones that separate practitioners:
 
-- **Externalizing what you know.** A model has none of your situation unless you supply it. The hardest part is not phrasing but *noticing what you have not said*, such as the constraints, audience, prior decisions and standards of "good" that feel too obvious to state. This is the curse of knowledge operating against you: expertise makes tacit assumptions less visible, so the people best placed to judge the output are often worst placed to specify it.
+- **Externalizing what you know.** A model has none of your situation unless you supply it. The hardest part is not phrasing but *noticing what you have not said*, such as the constraints, audience, prior decisions and standards of "good" that feel too obvious to state. This is the curse of knowledge operating against you: expertise makes tacit assumptions less visible, so the people best placed to judge the output are often worst placed to specify it. Google's prompting guide gives the same advice in practical terms: put the information the model needs in the prompt instead of assuming it already has it.
 - **Reading output for what it can and cannot tell you.** Fluency is generated independently of correctness, so tone carries no reliability signal. Recognizing a plausible-but-unsupported answer, noticing an absent caveat and spotting where a confident passage crosses a gap are all reading skills, and they are not the same as domain expertise.
 - **Calibrating trust per task.** Knowing which classes of work this system is reliable at, which it is confidently bad at, and which need [verification](verification.md) you can actually afford. The competence is *deciding*, not *trusting less*.
 
@@ -116,6 +116,7 @@ The third is judgment about when to rely on it at all, meaning which tasks it do
 | SRC-190 | Perry, N.; Srivastava, M.; Kumar, D.; Boneh, D. — *Do Users Write More Insecure Code with AI Assistants?* (ACM CCS, 2023) · [link](https://arxiv.org/abs/2211.03622) | The measured payoff: participants who stayed skeptical and reworked their prompts produced fewer vulnerabilities, while the assisted group overall did worse *and* felt more confident. |
 | SRC-172 | Zhou, K.; Hwang, J.D.; Ren, X.; Sap, M. — *Relying on the Unreliable: The Impact of Language Models' Reluctance to Express Uncertainty* (ACL, 2024) · [link](https://aclanthology.org/2024.acl-long.198/) | Why reading output is a learned skill: the uncertainty signal a reader would use was trained out, and overreliance is the documented result. |
 | SRC-013 | Anthropic — *Prompt engineering overview* (2024) · [link](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | Standard technique vocabulary. ⚠️ Vendor documentation, used for naming conventions only, not authority. |
+| SRC-618 | Google — *Prompt design strategies* (Gemini API documentation, read December 2026) · [link](https://aistudio.google.com/docs/prompting-strategies) | Supplying the information a task needs instead of assuming the model has it. ⚠️ Vendor documentation. |
 
 ---
 
@@ -130,4 +131,4 @@ The third is judgment about when to rely on it at all, meaning which tasks it do
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

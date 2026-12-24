@@ -20,6 +20,8 @@ The behind-the-scenes instructions that set up how an AI behaves before you star
 
 A system prompt is the standing set of instructions supplied to a language model before any user input, establishing role, task framing, tone, constraints, and available context for the session. It is distinct from the user prompt (the turn-by-turn input) and is authored using prompt-engineering technique (SRC-013); in context terms it is the baseline layer of engineered context the model always receives (SRC-069). Architecturally it is a harness component (one of the "guides" that steer behavior before the model acts, SRC-018), not a property of the model: the same model behaves differently under different system prompts. It is also a soft control, not a hard boundary: a system prompt shapes behavior probabilistically and can be undermined by adversarial user input (see [Prompt Injection](prompt-injection.md)), which is why it complements rather than replaces enforced controls like the permission model and guardrails.
 
+**Vendors now write down whose instructions win.** OpenAI's Model Spec gives instructions different levels of authority. OpenAI's own rules come first, then the developer's, then the user's. Some defaults can be changed by a user, and others only by the developer. Its developer documentation applies the same order, with developer instructions taking priority over user messages. This describes how the model is trained to behave. Training makes the order likely to hold and does not enforce it.
+
 ---
 
 ## Plain-language version
@@ -82,6 +84,8 @@ Before you type anything, the AI has usually already been given a set of instruc
 | SRC-013 | Anthropic — *Prompt engineering overview* (2024) · [link](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) | The system prompt as role/instruction layer and its authoring technique. |
 | SRC-069 | Anthropic — *Effective Context Engineering for AI Agents* (2025) · [link](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | The system prompt as the baseline layer of engineered context the model always receives. |
 | SRC-018 | Böckeler, B. — *Harness engineering for coding agent users* (martinfowler.com, 2026) · [link](https://martinfowler.com/articles/harness-engineering.html) | The system prompt as a harness-layer "guide" (feedforward control), owned and versioned at the system layer, not the model. |
+| SRC-480 | OpenAI — *OpenAI Model Spec* (version of October 29, 2026) · [link](https://model-spec.openai.com/2026-10-29.html) | The order of authority between OpenAI, developers and users, and which defaults each can override. ⚠️ Vendor statement of intended behavior, not evidence of how the models behave. |
+| SRC-014 | OpenAI — *Prompt engineering* (documentation, 2023) · [link](https://platform.openai.com/docs/guides/prompt-engineering) | Developer instructions take priority over user messages in the API. ⚠️ Vendor documentation. |
 
 ---
 
@@ -96,4 +100,4 @@ Before you type anything, the AI has usually already been given a set of instruc
 
 ---
 
-*Last updated: v1.0 · July 2026*
+*Last updated: v1.1 · December 2026*

@@ -28,6 +28,8 @@ A workable permission model specifies, at minimum: the action inventory (what th
 
 The enforcement point is the critical design decision. Permissions checked in the prompt are advisory; permissions checked at the execution boundary (where a [tool call](tool-use.md) becomes a real effect) are controls.
 
+**Limiting an agent and asking for approval are two separate controls.** OpenAI's Codex shows the difference. A sandbox sets what the agent can technically do, such as where it can write and whether it can reach the network. An approval policy sets when it must stop and ask. By default on a user's own machine it has no network access and can write only inside the active project. The two work together, because an approval step protects little if the agent can already act without it ([sandboxing](sandboxing.md)). This is one vendor's account of its own product.
+
 ---
 
 ## Plain-language version
@@ -98,8 +100,9 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 | SRC-160 | Saltzer, J.H.; Schroeder, M.D. (MIT) — *The Protection of Information in Computer Systems*, Proc. IEEE 63(9) (1975) · [link](https://doi.org/10.1109/PROC.1975.9939) | The principle of least privilege and its companions (fail-safe defaults, complete mediation, economy of mechanism). Grounds the claim that this is inherited practice, not a new discipline. |
 | SRC-055 | Huang, Ken (DistributedApps.ai) — *Intent-Based Access Control: A Technical Primer* (2026) · [link](https://kenhuangus.substack.com/p/intentbased-access-control-a-technical) | The semantic gap RBAC/ABAC leave for agentic systems, and intent-to-policy enforcement at runtime as a proposed response. ⚠️ Practitioner source, not peer-reviewed. |
 | SRC-060 | He, Yifeng et al. (UC Davis) — *Security of AI Agents* (2024) · [link](https://arxiv.org/abs/2406.08689) | Agent vulnerability taxonomy across confidentiality, integrity and availability; why agent authority is a distinct security problem from model safety. |
-| SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | Human-approval checkpoints and sandboxing as concrete patterns in agent workflows. ⚠️ Vendor-authored. |
+| SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | Agents that pause for human feedback at checkpoints, and testing agents in sandboxed environments. ⚠️ Vendor-authored. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places authority and control decisions inside a recognized risk-management lifecycle. |
+| SRC-622 | OpenAI — *Agent approvals & security* (Codex documentation, read December 2026) · [link](https://learn.chatgpt.com/docs/agent-approvals-security) | Two separate controls in one product: a sandbox that limits what the agent can do, and an approval policy for when it must ask. ⚠️ Vendor documentation of its own product, cited as one implementation. |
 
 ---
 
@@ -114,4 +117,4 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*
