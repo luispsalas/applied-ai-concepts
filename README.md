@@ -82,7 +82,7 @@ The search data is also published as [`search-index.json`](search-index.json) fo
 
 **Term status.** Every entry says what kind of term it is: an established term of art, an emerging one, a label this wiki coined, or one coined by a single vendor. That is judged separately from how strong the evidence is. → [Term register](glossary/register.md) · [The admission test](CONTRIBUTING.md#term-status--the-admission-test)
 
-**Sources.** Every claim traces to a checkable source with a registered ID. Vendor material is flagged, and a gap is marked `⚠️ Source needed` rather than papered over. → [Sourcing standard](CONTRIBUTING.md)
+**Sources.** Every claim traces to a checkable source with a registered ID. Vendor material is flagged, and a gap is marked `⚠️ Source needed` rather than papered over. → [Sourcing standard](CONTRIBUTING.md) · [How an entry gets published](CONTRIBUTING.md#how-an-entry-gets-published)
 
 **Entry structure.** One-line essence · technical definition · plain-language version · AI literacy notes · governance notes · confidence level · sources.
 

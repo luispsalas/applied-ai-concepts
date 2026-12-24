@@ -49,6 +49,9 @@ TEMPLATE = ROOT / "scripts" / "search-template.html"
 CONCEPTS = ROOT / "concepts"
 REGISTER = ROOT / "glossary" / "register.md"
 EXPORT = ROOT / "scripts" / "tracker-export.tsv"
+PIPELINE = ROOT / "assets" / "publishing-pipeline.svg"
+# Scripts left out of the diagram on purpose: a shared module and a picture tool.
+PIPELINE_SKIP = {"entry_meta.py", "make_context_graph.py"}
 # Prose em dashes each entry may still hold (house style since Oct 2026: none).
 # A ratchet: check fails if an entry goes above its number, and an entry not
 # listed is allowed none, so new entries start clean. write() only ever LOWERS
@@ -250,6 +253,21 @@ def check(entries):
             problems.append(f"charset: {f.name}:{line} contains {name} character "
                             f"{ch!r} (U+{cp:04X}){'' if n == 1 else f', {n}x'} — "
                             f"non-Latin script or invisible character in published content")
+
+    # 0e. the publishing diagram names real scripts. It is drawn by hand, so a rename
+    #     or a new script would leave it wrong with nothing else noticing.
+    if not PIPELINE.exists():
+        problems.append(f"diagram: {PIPELINE.relative_to(ROOT)} missing")
+    else:
+        drawn = re.findall(r">([\w-]+\.py)(?: (\w+))?<", PIPELINE.read_text(encoding="utf-8"))
+        have = {p.name for p in (ROOT / "scripts").glob("*.py")}
+        for name, mode in drawn:
+            if name not in have:
+                problems.append(f"diagram: names {name}, which is not in scripts/")
+            elif mode and f'"{mode}"' not in (ROOT / "scripts" / name).read_text(encoding="utf-8"):
+                problems.append(f"diagram: names `{name} {mode}`, but {name} has no such mode")
+        for name in sorted(have - {n for n, _ in drawn} - PIPELINE_SKIP):
+            problems.append(f"diagram: {name} is not shown; draw it or add it to PIPELINE_SKIP")
 
     # 1. schema completeness
     for e in entries:

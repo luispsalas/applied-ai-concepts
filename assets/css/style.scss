@@ -8,9 +8,10 @@
 @import "jekyll-theme-primer";
 
 // Primer paints every image on white, which would show at the rounded corners of
-// images that carry their own dark panel (the banner, the README's concept graph).
+// images that carry their own dark panel (the banner, the README's concept graph, the publishing diagram).
 .markdown-body img[src$="banner.svg"],
-.markdown-body img[src$="context-graph.svg"] { background-color: transparent; }
+.markdown-body img[src$="context-graph.svg"],
+.markdown-body img[src$="publishing-pipeline.svg"] { background-color: transparent; }
 
 @mixin dark {
   color-scheme: dark;
