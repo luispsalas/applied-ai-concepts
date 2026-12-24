@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.07 — December 2026
+
+**Two entries strengthened. Count stays at 167.**
+
+- [Human-in-the-Loop](concepts/human-in-the-loop.md)
+- [Sycophancy](concepts/sycophancy-llms.md)
+
+**Adding a reviewer is not the same as adding a safeguard.** The human-in-the-loop entry rated its confidence high while resting on two vendor pages, a vendor blog post and one university article. It now reports the peer-reviewed evidence, which is uncomfortable: in experiments, people and AI together decided worse on average than the better of the two alone. Confidence stays high on the pattern and drops to medium on how well it works. The entry also explains that the term has a stricter meaning in EU guidance.
+
+**Sycophancy has more than one cause.** The entry traced the behavior to human ratings alone, mostly on one paper by a vendor's researchers. Independent studies now confirm that it exists and show what it does to people. Newer evidence suggests that some deference is already in a model before that training, so the explanation is corrected.
+
 ## v2.06 — December 2026
 
 **The manifesto moves to v0.3. No new entries. Count stays at 167.**
