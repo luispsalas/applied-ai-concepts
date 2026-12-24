@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.03 — December 2026
+
+**One entry extended. Count stays at 166.**
+
+- `shadow-ai` — v1.0 → **v1.1**
+
+**Direct evidence, where there was only analogy.** The entry rested on research about older kinds of unapproved software. It now adds three peer-reviewed studies of shadow AI itself. They describe it filling gaps in official systems, becoming a habit, and responding to company policy as a form of permission.
+
+**How to read a popular number.** A 2026 breach report is often quoted for its 43% shadow AI figure. The entry explains why that number cannot say how common shadow AI is. It still gives no estimate of its own.
+
 ## v2.02 — December 2026
 
 **One new entry. Count 165 → 166.**
