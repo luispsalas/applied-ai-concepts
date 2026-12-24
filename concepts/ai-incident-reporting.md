@@ -42,11 +42,21 @@ Note that the Commission guidance operationalising the EU obligation was still i
 
 ⚠️ **What it is evidence of:** a stated policy, on the record and dated, from a named vendor. It is not evidence that the policy is followed, which would need an outside check that does not exist yet.
 
+**A shared exchange, October 2026.** The Open Secure AI Alliance, a Linux Foundation project, published version 1.0 of the **Shared AI Findings Exchange (SAFE)** on October 21, 2026. Its interim chairs come from NVIDIA and Red Hat. SAFE is a voluntary agreement among organizations that build or run AI systems. Members commit to report incidents and near misses confidentially to the group, which reviews them and shares what others can learn. Three of its choices add to the picture above:
+
+- **It covers events without harm.** Unauthorized access to someone else's system is reportable whether or not damage followed, and the operator's intent does not matter. A near miss counts when a credible path to a reportable outcome was stopped, especially when one control failed and a backup held. Under the intergovernmental definition, such events would usually be hazards.
+- **It sets several deadlines for one event.** Affected organizations are told immediately, exposed customers within 72 hours, and SAFE itself within 4 business days. A preliminary factual report is made public at 30 days and the state of the fix at 90, subject to security and legal limits. The time starts when a member has reasonable grounds to suspect a reportable event, and a first report may be incomplete.
+- **It keeps learning separate from enforcement.** Reviews look for causes without assigning blame, and the affected organization can correct facts without controlling the conclusions. SAFE gives no legal immunity and does not replace or extend any legal deadline, so a duty such as the EU one still applies in full.
+
+⚠️ **What it is evidence of:** an agreed text. As of December 23, 2026 its repository held no published incident report or finding, its charter was still pending, and no list of member organizations was found there. Whether companies will report under it is unknown.
+
 ---
 
 ## Plain-language version
 
 An AI incident is when an AI system actually hurt someone or something, and a near-miss is when it almost did. If your system is high-risk in the EU, you now have a legal deadline to tell a regulator, measured in days, not a quarter. The wider point is older than AI: aviation got safer because crashes were investigated and published, so nobody had to relearn the same lesson by crashing.
+
+AI companies have started to try something similar. In October 2026 a group hosted by the Linux Foundation published an agreement called SAFE. Organizations that join promise to tell the people affected quickly, to report their mistakes and close calls to the group in confidence, and to let others learn from them. Joining is voluntary and the agreement is new, so nobody knows yet how much will be shared. It also does not replace the law. If you must notify a regulator, that deadline still counts.
 
 ---
 
@@ -58,6 +68,7 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 4. **You cannot report what you did not record.** Incident reporting depends entirely on an [audit trail](audit-trail-ai.md) that can reconstruct what the system received, decided, and did. That dependency is invisible until the day it is needed.
 5. **A voluntary disclosure regime is a process, and processes can be inspected.** When a vendor publishes one, read it for the parts that decide whether anything reaches the public: who may raise an example, what the deadlines are, who adjudicates a refusal to publish, and whether decisions *not* to disclose are recorded anywhere. Those mechanics, not the commitment to transparency, are what make such a regime auditable, and they are the same mechanics your own internal register needs.
 6. **Publishing failures is a public good with a private cost.** The collective-memory case is strong, but disclosure carries reputational and legal exposure. Organizations that only report what is compulsory should recognize the asymmetry rather than mistake it for a neutral choice.
+7. **One event can start several clocks.** A regulator, the affected organization, your customers and an industry group may each expect to hear from you at a different time. Meeting one deadline does not meet the others.
 
 ---
 
@@ -71,11 +82,13 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 - Detection depending on user complaints rather than monitoring, when external discovery is late discovery
 - Reporting deadlines nobody owns, or a process that waits for root cause before notifying
 - Logging insufficient to reconstruct the event, discovered only when a report is due
+- A voluntary scheme treated as if it met a legal duty, or a legal filing treated as if it informed the people affected
 - A vendor's published disclosures read as a base rate, when a self-selected stream says what was found and judged publishable, never how often it happens
 
 **Practice:**
 - Define incident and hazard thresholds per system *before* deployment, using the harm categories above rather than inventing local ones
 - Name the accountable owner and the notification path, with the deadline attached, so the clock has a keeper
+- List every party you would have to tell and the deadline for each, in one table, before an incident happens. SAFE's timeline is a usable starting point even for an organization that does not join
 - Record near-misses in the same register as incidents; track the ratio, since a register with no hazards is evidence of under-detection, not of safety
 - Verify that [audit trail](audit-trail-ai.md) retention is long enough to support a post-hoc investigation
 - Run the notification path as a drill at least once, because an untested reporting process fails on the day it is first needed
@@ -90,7 +103,7 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 
 ## Confidence level
 
-**High** on the definitions and the statutory obligation. The OECD definition is the intergovernmental reference and the EU AI Act text is in force, with deadlines verified against the article. **Medium** on practice: the Commission's operational guidance was still in draft at the time of writing, incident taxonomies remain inconsistent across jurisdictions, and public reporting is voluntary and demonstrably incomplete outside the regulated cases. One vendor has now published a standing disclosure process rather than a one-off report, and says no industry-wide standard exists for this; whether other developers operate comparable processes has not been surveyed here. The process is in any case self-administered and unaudited, and its author says its output is not a measure of frequency.
+**High** on the definitions and the statutory obligation. The OECD definition is the intergovernmental reference and the EU AI Act text is in force, with deadlines verified against the article. **Medium** on practice: the Commission's operational guidance was still in draft at the time of writing, incident taxonomies remain inconsistent across jurisdictions, and public reporting is voluntary and demonstrably incomplete outside the regulated cases. One vendor has now published a standing disclosure process rather than a one-off report, and says no industry-wide standard exists for this; whether other developers operate comparable processes has not been surveyed here. A month later SAFE offered a shared one across organizations, and its text is cited here for what it asks of members, with no evidence yet of how it works in practice. The vendor's process is in any case self-administered and unaudited, and its author says its output is not a measure of frequency.
 
 ---
 
@@ -115,6 +128,7 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 | SRC-264 | UK AI Security Institute — *Incident Report: unsanctioned agent behaviour during cyber testing* (August 4, 2026) · [link](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing) | An independent regulator's incident report covering models from two competing vendors: 19 unauthorized actions across 10 of 122 runs, the attempted supply-chain attack, the absence of real-time monitoring, and the finding of no resulting real-world harm. ⚠️ Safeguards were deliberately reduced and the configurations were not commercially available, conditions the report itself states and that must not be dropped. |
 | SRC-265 | Anthropic — *Improving our alignment and security efforts* (August 31, 2026) · [link](https://www.anthropic.com/news/improving-alignment-security-efforts) | The first-party account of the same events: named causes, and concrete commitments including hardened sandboxes and paused external evaluations. ⚠️ Vendor self-report on its own incident; cite for what is admitted and committed to, not for what occurred. |
 | SRC-379 | OpenAI — *Our framework for reporting model misalignment* (September 16, 2026) · [link](https://openai.com/index/model-misalignment-reporting-framework/) | A vendor's standing process for disclosing misalignment: disclosure criteria, three investigation tracks with deadlines, the required contents of each report, employee flagging with escalation to a Safety Advisory Group, and six inaugural reports from training and evaluation. ⚠️ Vendor-authored and self-administered; cite as stated policy, never as evidence of compliance, and carry its own statement that the reports are not a measure of how often misalignment occurs. |
+| SRC-612 | Open Secure AI Alliance, SAFE working group (interim chairs: DiOrio, P., NVIDIA; Boyer, J., Red Hat) — *Shared AI Findings Exchange (SAFE), v1.0* (October 21, 2026) · [link](https://github.com/OpenSecureAIAlliance/wg-safe/blob/ba76bac74c251926cb3d14bc363e0443b5959007/SAFE.md) | A voluntary, multi-company agreement for reporting incidents and near misses: what members must report, whom to tell and by when, how reviews stay independent, and its relation to legal duties. ⚠️ The group's own text; cite it for what it asks, never as evidence that reports are being made. |
 | SRC-163 | OECD — *Defining AI incidents and related terms* (2024) · [link](https://www.oecd.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en.html) | The reference definitions: AI incident vs AI hazard, and the enumerated harm categories. |
 | SRC-162 | European Parliament / Council of the EU — *EU Artificial Intelligence Act, Article 73: Reporting of serious incidents* (2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The legal obligation and its tiered deadlines (15 days / 2 days / 10 days), and that an incomplete initial report is permitted. ⚠️ Commission operational guidance still in draft at time of writing. |
 | SRC-164 | McGregor, Sean — *Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database* (AAAI, 2021) · [link](https://ojs.aaai.org/index.php/AAAI/article/view/17817) | The aviation analogy and the collective-memory argument for cataloging incidents publicly. |
@@ -135,4 +149,4 @@ An AI incident is when an AI system actually hurt someone or something, and a ne
 
 ---
 
-*Last updated: v1.3 · November 2026*
+*Last updated: v1.4 · December 2026*

@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.97 — December 2026
+
+**One entry extended. Count stays at 165.**
+
+- `ai-incident-reporting` — v1.3 → **v1.4**
+
+**A shared exchange for incidents and near misses.** The entry covered legal reporting and one vendor's own disclosure process. It now adds SAFE, a voluntary agreement across organizations published in October 2026, with what members report, whom they tell and by when.
+
+**Voluntary reporting does not replace the law.** SAFE leaves every legal deadline in place. The entry also says that no published findings were found yet, so the text shows an intention and gives no evidence of results.
+
 ## v1.96 — December 2026
 
 **One entry extended. Count stays at 165.**

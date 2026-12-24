@@ -178,7 +178,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Data Minimization](../concepts/data-minimization.md) | Collecting and keeping only the data a system actually needs. Less data means less risk and lower cost | ✅ v1.0 |
 | [Privacy (AI Systems)](../concepts/privacy-ai-systems.md) | The rights and obligations that govern how personal data is used in AI training and deployment, and the responsibility to uphold them | ✅ v1.0 |
 | [Data Leakage (AI Systems)](../concepts/data-leakage-ai-systems.md) | When sensitive information from training data or context surfaces in model outputs, exposing what was never meant to be accessible | ✅ v1.0 |
-| [AI Incident (Reporting)](../concepts/ai-incident-reporting.md) | A documented event where an AI system caused or nearly caused harm. There are now legal deadlines to report it, not just fix it quietly | ✅ v1.3 |
+| [AI Incident (Reporting)](../concepts/ai-incident-reporting.md) | A documented event where an AI system caused or nearly caused harm. There are now legal deadlines to report it, not just fix it quietly | ✅ v1.4 |
 | [AI Management System (ISO 42001)](../concepts/ai-management-system-iso-42001.md) | The certifiable standard for governing AI across its lifecycle. It certifies the process, not the product | ✅ v1.0 |
 | [Shadow AI](../concepts/shadow-ai.md) | Unsanctioned AI use, invisible to the processes meant to govern it, and usually a signal about the sanctioned option | ✅ v1.0 |
 | [Model Card / System Card](../concepts/model-card-system-card.md) | The transparency artifact, a scoping document whose job is to say where *not* to use a model | ✅ v1.1 |

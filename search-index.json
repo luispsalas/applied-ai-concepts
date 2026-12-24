@@ -560,8 +560,8 @@
         "Regulatory",
         "Safety"
       ],
-      "version": "v1.3",
-      "updated": "November 2026",
+      "version": "v1.4",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-governance",
@@ -582,7 +582,8 @@
         "SRC-264",
         "SRC-265",
         "SRC-379",
-        "SRC-497"
+        "SRC-497",
+        "SRC-612"
       ],
       "path": "concepts/ai-incident-reporting.md"
     },
