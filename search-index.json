@@ -6664,8 +6664,8 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-management-system-iso-42001",
@@ -6685,7 +6685,10 @@
         "SRC-201",
         "SRC-312",
         "SRC-349",
-        "SRC-350"
+        "SRC-350",
+        "SRC-613",
+        "SRC-614",
+        "SRC-615"
       ],
       "path": "concepts/third-party-audit.md"
     },
