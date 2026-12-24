@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.96 — December 2026
+
+**One entry extended. Count stays at 165.**
+
+- `agent-interoperability-a2a` — v1.0 → **v1.1**
+
+**How agents find each other.** The entry covered how agents call tools and delegate to other agents, and skipped the step before both. It now explains agent registries and Agentic Resource Discovery (ARD), which reached version 1.0 in December 2026.
+
+**Being found is not being vetted.** A search result shows that a listing matches the request. It does not show that the service is safe. The entry adds evidence that listings change after approval and that a description can carry hidden instructions, with governance steps for both.
+
+**Links back.** Tool Use and Agent Skills now point to the discovery section.
+
 ## v1.95 — December 2026
 
 **One new entry and one extended. Count 164 → 165.**
