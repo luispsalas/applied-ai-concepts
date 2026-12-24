@@ -24,6 +24,8 @@ The unintended disclosure of information through an AI system's outputs. Three d
 - **Context leakage.** Information supplied at inference (retrieved documents, [system prompt](system-prompt.md) contents, prior turns, tool results) surfaced to a user who was not entitled to it. The model has no concept of who is authorized to see what; anything in its context is a candidate for its output.
 - **Cross-tenant or cross-session leakage.** Data from one user, customer, or session appearing in another, typically caused by shared [memory](memory-ai-systems.md), a shared retrieval index, or caching that ignores an authorization boundary.
 
+**Some disclosure needs no leaked text at all.** OWASP's 2026 list, which keeps sensitive information disclosure in second place, also counts what an observer can infer from the outside, such as how long a response takes, how long it is, or signs that it came from a cache (SRC-625).
+
 Note that "data leakage" also has an unrelated meaning in machine learning evaluation, where training and test data contaminate each other and inflate measured performance. That is a *measurement* defect, not a disclosure one. This entry covers disclosure; the wiki tracks the evaluation sense separately.
 
 The governance consequence is that data minimization at *training* time and access control at *retrieval* time are different controls addressing different pathways, and neither substitutes for the other.
@@ -96,9 +98,9 @@ Sometimes a model repeats things it shouldn't: fragments memorized from its trai
 |---|---|---|
 | SRC-150 | Carlini, N.; Tramer, F.; Wallace, E.; Jagielski, M. et al. — *Extracting Training Data from Large Language Models* (USENIX Security, 2021) · [link](https://arxiv.org/abs/2012.07805) | Foundational demonstration that models memorize and can be made to reproduce verbatim training data, including PII; larger models are more vulnerable. |
 | SRC-161 | Nasr, M.; Carlini, N.; Hayase, J.; Jagielski, M. et al. — *Scalable Extraction of Training Data from (Production) Language Models* (2023) · [link](https://arxiv.org/abs/2311.17035) | Extraction at scale against aligned production models, and the divergence attack; establishes that alignment does not eliminate memorization. |
-| SRC-148 | OWASP Foundation (GenAI Security Project) — *OWASP Top 10 for LLM Applications* (2025) · [link](https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Industry-standard treatment of sensitive-information disclosure as an application security risk. |
 | SRC-039 | European Parliament / Council of the EU — *General Data Protection Regulation (EU) 2016/679* · [link](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | The legal frame: unauthorized disclosure of personal data is a breach with defined obligations, whatever the mechanism. |
 | SRC-060 | He, Yifeng et al. (UC Davis) — *Security of AI Agents* (2024) · [link](https://arxiv.org/abs/2406.08689) | Confidentiality failures in agent architectures, where context and tool results cross boundaries. |
+| SRC-625 | OWASP GenAI Security Project — *OWASP Top 10 for Large Language Model Applications* (2026 edition) · [link](https://doi.org/10.5281/zenodo.22109015) | Sensitive information disclosure in second place, including what can be inferred from timing, length and cache behavior. |
 
 ---
 
@@ -113,4 +115,4 @@ Sometimes a model repeats things it shouldn't: fragments memorized from its trai
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

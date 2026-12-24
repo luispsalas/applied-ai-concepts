@@ -2050,8 +2050,8 @@
         "Security",
         "Privacy"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "data-leakage-model-evaluation",
@@ -2066,9 +2066,9 @@
       "sources": [
         "SRC-039",
         "SRC-060",
-        "SRC-148",
         "SRC-150",
-        "SRC-161"
+        "SRC-161",
+        "SRC-625"
       ],
       "path": "concepts/data-leakage-ai-systems.md"
     },
@@ -3585,8 +3585,8 @@
         "Security",
         "Safety"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "alignment-ai-systems",
         "failure-modes-ai-systems",
@@ -3600,8 +3600,8 @@
       ],
       "sources": [
         "SRC-060",
-        "SRC-148",
-        "SRC-157"
+        "SRC-157",
+        "SRC-625"
       ],
       "path": "concepts/jailbreak.md"
     },
@@ -5442,7 +5442,7 @@
       "term": "Prompt Injection",
       "category": "System Architecture",
       "essence": "A trick where someone hides malicious instructions in text the AI reads, hijacking its behavior, like a fake note slipped into a document that overrides the real instructions.",
-      "short": "A trick where malicious instructions hidden in text the AI reads hijack its behavior. It is the top-ranked LLM application security risk",
+      "short": "A trick where malicious instructions hidden in text the AI reads hijack its behavior. It ranks first on OWASP's list of LLM application risks",
       "aliases": [
         "indirect prompt injection",
         "hidden instructions",
@@ -5454,8 +5454,8 @@
         "Security",
         "Prompting"
       ],
-      "version": "v1.1",
-      "updated": "November 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
         "data-leakage-ai-systems",
         "data-poisoning",
@@ -5470,10 +5470,10 @@
       "sources": [
         "SRC-146",
         "SRC-147",
-        "SRC-148",
         "SRC-487",
         "SRC-488",
-        "SRC-489"
+        "SRC-489",
+        "SRC-625"
       ],
       "path": "concepts/prompt-injection.md"
     },
@@ -5735,8 +5735,8 @@
         "Evaluation",
         "Safety"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "compliance-ai-systems",
         "data-leakage-ai-systems",
@@ -5749,10 +5749,10 @@
       ],
       "sources": [
         "SRC-001",
-        "SRC-148",
         "SRC-157",
         "SRC-158",
-        "SRC-159"
+        "SRC-159",
+        "SRC-625"
       ],
       "path": "concepts/red-teaming.md"
     },
@@ -5965,8 +5965,8 @@
         "Security",
         "Architecture"
       ],
-      "version": "v1.2",
-      "updated": "October 2026",
+      "version": "v1.3",
+      "updated": "December 2026",
       "related": [
         "ai-agent",
         "data-leakage-ai-systems",
@@ -5983,7 +5983,6 @@
       ],
       "sources": [
         "SRC-034",
-        "SRC-148",
         "SRC-160",
         "SRC-245",
         "SRC-264",
@@ -5991,7 +5990,8 @@
         "SRC-388",
         "SRC-389",
         "SRC-390",
-        "SRC-391"
+        "SRC-391",
+        "SRC-625"
       ],
       "path": "concepts/sandboxing.md"
     },
