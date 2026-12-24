@@ -5243,8 +5243,8 @@
         "Architecture",
         "Data Governance"
       ],
-      "version": "v1.3",
-      "updated": "November 2026",
+      "version": "v1.4",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "hallucination",

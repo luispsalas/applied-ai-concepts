@@ -67,7 +67,7 @@ Three implications:
 
 1. **Accumulation without synthesis creates drift.** A knowledge base that grows by addition drifts gradually away from current reality. Entries written months ago carry the same apparent authority as entries written today. The system doesn't know what it doesn't know.
 2. **AI systems inherit the quality of their knowledge inputs.** A retrieval-augmented system or a context-engineered workflow is only as current as the knowledge base it draws from. Garbage-in-garbage-out applies to knowledge architecture, not just to data pipelines.
-3. **The wiki as an artifact.** This repository is itself an application of persistent synthesis: source documents are inputs, resolved entries are outputs, and contradictions between sources are addressed in the entries rather than surfaced to the reader as conflicting references.
+3. **The wiki as an artifact.** This repository is itself an application of persistent synthesis: source documents are inputs, resolved entries are outputs, and contradictions between sources are addressed in the entries rather than surfaced to the reader as conflicting references. [Lessons Learned](../LESSONS.md) describes what that took in practice, and where it failed.
 
 ---
 
@@ -143,4 +143,4 @@ These gaps do not invalidate the framework. They define its frontier. The princi
 
 ---
 
-*Last updated: v1.3 · November 2026*
+*Last updated: v1.4 · December 2026*

@@ -180,7 +180,7 @@ A stop that has never been exercised is an assumption, so test it, time it, and 
 
 ## How this document relates to the wiki
 
-The README's four design principles are the short form of theses 4, 5, 6 and 2. This manifesto argues them in full and adds four more. The wiki's entries are the evidence. This document is the position they add up to.
+The README's four design principles are the short form of theses 4, 5, 6 and 2. This manifesto argues them in full and adds four more. The wiki's entries are the evidence. This document is the position they add up to. What it took to put that position into practice, including what went wrong, is in [Lessons Learned](LESSONS.md).
 
 It will change. Principles that the evidence stops supporting will be revised, and each version will say what changed and why.
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.12 — December 2026
+
+**One new document. No new entries. Count stays at 168.**
+
+- New: [Lessons Learned](LESSONS.md)
+- [Persistent Synthesis](concepts/persistent-synthesis.md) and the [Manifesto](MANIFESTO.md), linked to it
+
+**What building this wiki taught.** The manifesto says what the wiki argues for. The new guide covers the practice, for anyone starting a knowledge base with AI. It follows the order of the work, from scope to maintenance, and uses real cases from this wiki, including errors that were published and later corrected.
+
 ## v2.11 — December 2026
 
 **One new entry. Count 167 → 168.**
