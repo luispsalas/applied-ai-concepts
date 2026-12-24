@@ -104,7 +104,7 @@ The honest limit is that nobody has a full explanation of any deployed model, an
 - [Explainability (XAI)](explainability-xai.md) — post-hoc accounts of decisions; the contrast that defines this field
 - [Black Box](black-box.md) — the problem both are responses to
 - [Reasoning Models / Test-Time Compute](reasoning-models.md) — where self-reported reasoning is measurably unfaithful
-- [Recurrent Depth](recurrent-depth.md) — reasoning that leaves no trace at all, making mechanism the only available evidence
+- [Recurrent Depth](recurrent-depth.md) — a design where part of the reasoning is never written down, so mechanism becomes more important evidence
 - [Alignment (AI Systems)](alignment-ai-systems.md) — what interpretability is ultimately meant to verify
 - [Scalable Oversight](scalable-oversight.md) — the limits of supervising by behavior alone
 - [Deception (AI Systems)](deception-ai-systems.md) — the failure mode self-report cannot be trusted to reveal

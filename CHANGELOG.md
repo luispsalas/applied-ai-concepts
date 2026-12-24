@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.94 — December 2026
+
+**One entry corrected. Count stays at 164.**
+
+- `recurrent-depth` — v1.0 → **v1.1**
+
+**Looped models can still show their reasoning.** The entry said that this design leaves nothing to read. That was too strong. The looping itself cannot be read, but such models can also write out their reasoning, and the first study of them found that monitoring it got harder on some tasks and stayed stable on others. The definition, plain-language version, literacy notes, and governance notes now say so, and the study is added as a source. One matching line in Mechanistic Interpretability is corrected too.
+
 ## v1.93 — December 2026
 
 **One new entry. Count 163 → 164.**
