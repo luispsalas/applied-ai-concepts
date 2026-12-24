@@ -38,6 +38,16 @@ Their conclusion is the operative one: **different forms of access lead to very 
 
 **And a right to audit is not the same as a right to say what you found.** Publication rights, scope control, and the ability to report adverse findings to a regulator rather than only to the client are the terms that determine whether an audit is assurance or reputation management ([accountability](accountability-ai-systems.md)).
 
+**A published example shows both the value and the limits.** In 2021 the Inter-American Development Bank published an audit of Laura, a system that warns staff in Brazilian hospitals when a patient may be getting worse. The audit was carried out by Eticas, and its scope was agreed with the bank, which neither built the system nor used it in a hospital.
+
+- **What it found.** Among patients who died, the system had failed to flag about 5 to 6 percent. The report says it underestimates risk more often for women aged 18 to 39, and recommends telling hospital staff.
+- **How strong that finding is.** The report prints the counts, so a reader can check. Laura missed 1 of the 12 women in that age group who died, against 9 of 155 men aged 60 or over, the comparison group. That gives the reported ratio of 1.43, and it rests on a single patient. It is a reason to look further and too little to settle the question.
+- **What it could see.** The data came from Laura's own team and covered 2,874 records from one hospital, while the system ran in about 40. The records held the system's scores and the real outcomes. The auditors describe the result as indirect evidence of bias on two factors, sex and age.
+
+This audit can be weighed properly because it states what the auditors were given and shows the numbers behind each ratio. It does not tell us how Laura performs in the other hospitals.
+
+**Many systems in use leave little for an auditor to start from.** Researchers at Universidad de los Andes in Colombia keep a public inventory of AI systems used by governments in Latin America and the Caribbean. The December 2026 version lists 1,400 systems, of which 1,260 are in use or being piloted, and about three in four process personal data. In a 2025 report on automated decision systems in Colombia, the same team found no public information about results for more than 70 percent of the 355 systems then in use or in pilots. The inventory does not record whether a system was ever audited, so it shows the size of the task and cannot show how much of it has been done.
+
 ---
 
 ## Plain-language version
@@ -55,6 +65,8 @@ The variable that actually determines whether an audit means anything is **acces
 These produce completely different kinds of conclusion. And here is the consequence: **"we passed an independent audit" is not a claim you can evaluate until you know which of those the auditor had.** A clean report from someone who could only send it messages is a much smaller statement than a clean report from someone who saw the training data.
 
 **An auditor who cannot see the model, the data, or the logs is auditing the paperwork.** That is genuinely worth doing, because it catches things the organization cannot back up. But it is a review of what a company says about itself, and it should be described that way.
+
+Here is a real case. In 2021 a development bank published an outside audit of a system used in Brazilian hospitals to spot patients who are getting worse. The auditors warned that it might miss young women at risk more often than other patients. That warning came from one missed patient in a group of twelve. The records also came from only one hospital out of about 40, supplied by the team behind the system. So the audit raises a good question and does not answer it. We can tell because the report shows its numbers, which is what a good audit should do.
 
 Two further things worth knowing.
 
@@ -75,6 +87,9 @@ Two further things worth knowing.
 7. **The field lacks standards, accreditation and consequences** for a bad or captured audit.
 8. **A right to audit without a right to publish** is not assurance.
 9. **Findings are only as good as the questions asked.** Black-box results cover what the auditor thought to try.
+10. **An audit of one site is evidence about that site.** Ask how many places use the system and how many the auditor saw.
+11. **Ask for the counts behind a ratio.** "1.4 times more often" can rest on one person.
+12. **You cannot audit what nobody has listed.** A public inventory of systems in use is the first step, and being listed does not mean being checked.
 
 ---
 
@@ -89,6 +104,8 @@ Two further things worth knowing.
 - A CE mark or high-risk classification offered as evidence of external examination ([conformity assessment](conformity-assessment-ai.md))
 - Certification of a *management system* presented as assurance about a *model* ([AI management system](ai-management-system-iso-42001.md))
 - Audits repeated on a fixed calendar while the model changes continuously ([model version and update](model-version-update.md))
+- Audit data chosen and supplied by the developer, or drawn from one site, with the result presented as covering every deployment
+- A difference between groups reported as a ratio, with no count of the people behind it
 - No route for the auditor to report to a regulator rather than only to the client
 - Auditor selection with no disclosed conflicts, including consulting work for the same client
 - Findings closed without evidence of remediation, or remediation asserted by the audited party alone
@@ -100,6 +117,7 @@ Two further things worth knowing.
 - Give auditors the outside-the-box material (methodology, internal evaluation results, data documentation), since it is what lets them design targeted tests rather than guess ([model card / system card](model-card-system-card.md), [data provenance and lineage](data-provenance-lineage.md))
 - **Scope by risk rather than by convenience**, and record what was excluded and why; an unstated exclusion is the most common way a clean report misleads
 - Make the audit trail and evaluation records available in a form an outsider can use. Audits are cheap when the evidence already exists and expensive when it must be reconstructed ([audit trail](audit-trail-ai.md), [observability](observability.md))
+- Keep a list of the AI systems you use, with a field for the last independent check and its scope, so that "never audited" is visible
 - Trigger re-audit on material change, not only on the calendar
 - **Disclose the auditor's other commercial relationships with you**, and treat their absence from a report as a gap
 - Track findings to closure with evidence, and keep the record ([continuous feedback and improvement](continuous-feedback-improvement.md))
@@ -112,7 +130,7 @@ Two further things worth knowing.
 
 ## Confidence level
 
-**High.** The access taxonomy comes from a large multi-author FAccT paper, and the ecosystem critique from a peer-reviewed field scan by researchers who have conducted audits themselves; the EU AI Act point is read from the regulation. **One scope note.** The field-scan findings describe the algorithmic-auditing ecosystem **as surveyed in 2022**, and the regulatory picture has moved since. The AI Act's obligations were not in force then. The structural conditions it identifies (auditor paid by the audited, scope chosen by the target, no accreditation, no consequence for a bad audit) are the durable finding; treat any claim about the *current* state of the profession as needing fresh evidence. This entry describes what makes an audit assessable rather than recommending any framework or provider.
+**High.** The access taxonomy comes from a large multi-author FAccT paper, and the ecosystem critique from a peer-reviewed field scan by researchers who have conducted audits themselves; the EU AI Act point is read from the regulation. **One scope note.** The field-scan findings describe the algorithmic-auditing ecosystem **as surveyed in 2022**, and the regulatory picture has moved since. The AI Act's obligations were not in force then. The structural conditions it identifies (auditor paid by the audited, scope chosen by the target, no accreditation, no consequence for a bad audit) are the durable finding; treat any claim about the *current* state of the profession as needing fresh evidence. **A second scope note.** The Laura audit is one case, reported by its own auditors, on a 2017 version of the system. The regional inventory is built from public information, so its authors link the number of systems per country to how open each government is. A low count can mean little disclosure. Counts of how many audits exist in the region were left out because the only one found is in an unpublished draft by an organization that sells audits. This entry describes what makes an audit assessable rather than recommending any framework or provider.
 
 ---
 
@@ -139,6 +157,9 @@ Two further things worth knowing.
 |---|---|---|
 | SRC-349 | Casper, Stephen; Ezell, Carson; Siegmann, Charlotte; Kolt, Noam; Curtis, Taylor Lynn; Bucknall, Benjamin; Haupt, Andreas; et al. (21 authors) — *Black-Box Access is Insufficient for Rigorous AI Audits* (FAccT, 2024) · [link](https://arxiv.org/abs/2401.14446) | The access taxonomy this entry is built on (black-box, white-box, outside-the-box), and the operative conclusion that different access produces very different levels of evaluation, so **transparency about the access granted is necessary for findings to be interpretable**. |
 | SRC-350 | Costanza-Chock, Sasha; Raji, Inioluwa Deborah; Buolamwini, Joy — *Who Audits the Auditors? Recommendations from a field scan of the algorithmic auditing ecosystem* (ACM FAccT, pp. 1571–1583, 2022) · [link](https://doi.org/10.1145/3531146.3533213) | The ecosystem critique: absence of shared standards, accreditation, methodological transparency and consequences, with the auditor typically paid by the audited and the scope frequently chosen by the target. ⚠️ Surveyed in 2022, before the AI Act's obligations, so the structural conditions are the durable finding, not the state of the profession today. |
+| SRC-613 | Eticas Research and Consulting (research team: López, Emma; Zamorano, Mariano Martín) — *Robot Laura: Auditoría Algorítmica* (Inter-American Development Bank, December 2021; in Spanish) · [link](https://publications.iadb.org/es/robot-laura-auditoria-algoritmica) | A full published audit of a system in use: what the auditors were given, the counts behind each group comparison (Table 13), and the recommendations. ⚠️ The auditor's own report. One hospital, data supplied by the developer, version 1.0 of the system. Its finding on women aged 18 to 39 rests on one missed patient. |
+| SRC-614 | Gutiérrez, J.D.; Castellanos-Sánchez, M.; Muñoz-Cadena, S.; Peralta, D.S. — *Sistemas de inteligencia artificial en el sector público de América Latina y el Caribe, V3.3* (data set, Universidad de los Andes, December 2026; in Spanish) · [link](https://algoritmos.uniandes.edu.co/sistemas-de-ia-en-america-latina/) | The regional inventory: 1,400 public-sector AI systems, their status and whether they use personal data. ⚠️ Built from public information, so it undercounts where governments disclose little. It has no field for audits. |
+| SRC-615 | Gutiérrez, J.D.; Castellanos-Sánchez, M.; Hurtado Guevara, S.; Muñoz-Cadena, S. — *Report of AI Repositories v. 2.0* (Systems of Public Algorithms project, Universidad de los Andes, July 29, 2025) · [link](https://algoritmos.uniandes.edu.co/wp-content/uploads/Repositories-Report-v2.0-EN.pdf) | How little is published about results: no information for 252 of 355 automated decision systems in use or in pilots in Colombia. ⚠️ The report prints this as 73.0%, while the counts give 71%, so this entry says "more than 70 percent". |
 | SRC-312 | European Parliament / Council of the EU — *EU AI Act, Article 43: Conformity assessment* (Reg. (EU) 2024/1689, 2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The regulatory distinction that keeps this entry honest: for most Annex III high-risk systems the provider may use **internal control**, with third-party assessment mandatory only in narrower circumstances, so high-risk status is not evidence of external examination. |
 | SRC-169 | ISO/IEC JTC 1/SC 42 — *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system* (2023) · [link](https://www.iso.org/standard/81230.html) | The certifiable object that is most often confused with an audit of a system: certification here attests to a **management system**, not to any model's behavior. ⚠️ Paywalled; cited for scope and structure only. |
 | SRC-201 | Mitchell, M.; Wu, S.; Zaldivar, A.; Barnes, P.; Vasserman, L.; Hutchinson, B.; Spitzer, E.; Raji, I.D.; Gebru, T. — *Model Cards for Model Reporting* (ACM FAT*, 2019) · [link](https://doi.org/10.1145/3287560.3287596) | The documentation an external auditor starts from, and the reason outside-the-box access matters: a card states what the developer chose to disclose, which is the floor of an audit rather than its conclusion. |
@@ -156,4 +177,4 @@ Two further things worth knowing.
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*

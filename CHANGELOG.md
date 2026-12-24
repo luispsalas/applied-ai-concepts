@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.98 — December 2026
+
+**One entry extended. Count stays at 165.**
+
+- `third-party-audit` — v1.0 → **v1.1**
+
+**A real audit, with its limits.** The entry explained why access decides what an audit can conclude and gave no example. It now follows a published audit of a system used in Brazilian hospitals, including how little of the system's use the auditors could see and how one of its main findings rests on a single patient.
+
+**Evidence from Latin America.** A university inventory lists 1,400 public-sector AI systems in the region. The entry uses it to show how much there is to check, and says plainly that the inventory does not record audits.
+
 ## v1.97 — December 2026
 
 **One entry extended. Count stays at 165.**
