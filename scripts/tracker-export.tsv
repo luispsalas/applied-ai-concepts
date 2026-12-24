@@ -221,3 +221,6 @@ Neuralese	no	covered	COVERED Dec 23 2026 as an alias of Chain-of-Thought Monitor
 Identity Drift	no	covered	COVERED Dec 23 2026 as an alias of Persona Drift. Used by Choi et al. (arXiv 2412.00804, 2024). In image and video papers the same words mean a face changing between frames.	N/A
 Agentic Resource Discovery	no	covered	COVERED Dec 23 2026 as an alias of Agent Interoperability (A2A), v1.1. Version 1.0 released Dec 17 2026, authored across several companies, with no neutral host yet. Reconsider an entry of its own if it moves to a foundation or standards body, or if wide independent use can be shown.	N/A
 Promptware	no	covered	COVERED Dec 23 2026 as an alias of Prompt Injection. Earliest paper found for this sense: Cohen, Bitton and Nassi (arXiv 2408.05061, 2024) and used independently at ETH Zurich (arXiv 2612.11588). In software engineering it also means programs built out of prompts (ACM TOSEM, 2026).	N/A
+Prompt Caching	no	covered	COVERED by Inference v1.2, Dec 24 2026 (WIKI-53), with the privacy side effect of shared caches. Sources SRC-647, 649, 650. Aliases added there.	N/A
+Speculative Decoding	no	covered	COVERED by Inference v1.2, Dec 24 2026 (WIKI-53). Source SRC-648. A serving technique, clearest beside the two phases of inference.	N/A
+Model Routing	no	covered	COVERED by AI Gateway v1.2, Dec 24 2026 (WIKI-53). Sources SRC-652, 653.	N/A

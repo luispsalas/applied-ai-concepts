@@ -515,6 +515,7 @@
         "model gateway",
         "LLM proxy",
         "model router",
+        "model routing",
         "LLM routing",
         "provider abstraction",
         "AI proxy",
@@ -527,7 +528,7 @@
         "Data Governance",
         "Privacy"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "data-leakage-ai-systems",
@@ -547,7 +548,10 @@
         "SRC-105",
         "SRC-126",
         "SRC-273",
-        "SRC-529"
+        "SRC-529",
+        "SRC-651",
+        "SRC-652",
+        "SRC-653"
       ],
       "path": "concepts/ai-gateway.md"
     },
@@ -2106,6 +2110,7 @@
         "audit-trail-ai",
         "data-leakage-model-evaluation",
         "data-minimization",
+        "inference",
         "knowledge-base",
         "memory-ai-systems",
         "permission-model-ai",
@@ -3542,16 +3547,23 @@
         "inference time",
         "test-time",
         "deployment cost",
-        "why is the API bill so high"
+        "why is the API bill so high",
+        "prompt caching",
+        "prefix caching",
+        "KV cache",
+        "speculative decoding",
+        "speculative sampling"
       ],
       "tags": [
         "AI Literacy",
         "Architecture"
       ],
-      "version": "v1.1",
-      "updated": "November 2026",
+      "version": "v1.2",
+      "updated": "December 2026",
       "related": [
+        "ai-gateway",
         "context-window",
+        "data-leakage-ai-systems",
         "determinism-vs-probabilism",
         "fine-tuning",
         "local-llms",
@@ -3568,7 +3580,11 @@
         "SRC-155",
         "SRC-228",
         "SRC-247",
-        "SRC-464"
+        "SRC-464",
+        "SRC-647",
+        "SRC-648",
+        "SRC-649",
+        "SRC-650"
       ],
       "path": "concepts/inference.md"
     },
