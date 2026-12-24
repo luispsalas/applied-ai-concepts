@@ -71,6 +71,7 @@ Before you type anything, the AI has usually already been given a set of instruc
 - [Guardrails (AI Systems)](guardrails-ai-systems.md) — the hard controls that back up a system prompt, since the prompt only steers
 - [Prompt Injection](prompt-injection.md) — the adversarial input that can override system-prompt instructions
 - [Permission Model (AI)](permission-model-ai.md) — the enforced access control that must carry any must-not-happen rule, not the system prompt
+- [Persona Drift](persona-drift.md) — why a persona set here may not last through a conversation
 
 ---
 

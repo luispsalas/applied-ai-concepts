@@ -98,6 +98,7 @@ A model learns from the world as it was when it was trained. The world keeps mov
 - [Operational Readiness (AI)](operational-readiness-ai.md) — the monitoring capability must exist before deployment, not after the first incident
 - [Continuous Feedback & Improvement](continuous-feedback-improvement.md) — the loop that turns drift detection into correction
 - [Confidence vs Accuracy](confidence-vs-accuracy.md) — a drifting model stays confident while becoming less accurate
+- [Persona Drift](persona-drift.md) — a change in the model's character within one conversation, which has a different cause
 
 ---
 

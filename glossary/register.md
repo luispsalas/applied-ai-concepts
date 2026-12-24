@@ -4,15 +4,15 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**215 terms tracked — 164 published, 51 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**217 terms tracked — 165 published, 52 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
 | `established` | Recognized term of art, in independent use. | 149 |
-| `emerging` | Real and in use, but definitions still vary between sources. | 15 |
+| `emerging` | Real and in use, but definitions still vary between sources. | 16 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
-| `covered` | A real term, already covered by another entry — findable there as an alias. | 29 |
+| `covered` | A real term, already covered by another entry — findable there as an alias. | 30 |
 
 ---
 
@@ -124,6 +124,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Human-in-the-Loop (HITL)](../concepts/human-in-the-loop.md) | `established` | yes |  |
 | [Human–AI Collaboration Model](../concepts/human-ai-collaboration-model.md) | `established` | yes |  |
 | [Human–LLM Communication Skills](../concepts/human-llm-communication-skills.md) | `emerging` | yes | Component competencies are well grounded, but there is no established assessment for the competency as a whole. |
+| Identity Drift | `covered` | **covered by [Persona Drift](../concepts/persona-drift.md)** | COVERED Dec 23 2026 as an alias of Persona Drift. Used by Choi et al. (arXiv 2412.00804, 2024). In image and video papers the same words mean a face changing between frames. |
 | [Inference](../concepts/inference.md) | `established` | yes |  |
 | Instantiation (AI Systems) | `covered` | **covered by [Context (AI Systems)](../concepts/context-ai-systems.md)** | COVERED by Context (AI Systems) — decided Sep 7 2026, confirming the caution this row already carried. That entry states it directly: context is assembled fresh for every response, each generation starts from whatever was assembled for it, and apparent memory is context reconstructed and re-sent. That is this term's seed essence. A separate entry would restate it. Folded by alias, so the term stays findable. |
 | [Inter-Rater Reliability](../concepts/inter-rater-reliability.md) | `established` | yes | PUBLISHED v1.32, Sep 9 2026, scored 4. The gap this row predicted was real and the entry delivers it: rater agreement is the CEILING on evaluation precision and is almost never printed beside the accuracy figure it caps. Two things the drafting added beyond the seed note: (1) the famous Landis & Koch bands ("substantial", "almost perfect") are an ARBITRARY convention the authors scoped to one table in one paper, now cited as thresholds by 75,000+ papers; (2) the Feinstein-Cicchetti PARADOX — with one category dominant, raters can agree on nearly everything and still score near zero, which is precisely the rare-class regime most AI safety evaluation lives in. Extends to LLM-as-Judge: a judge model's self-agreement across runs is measurable and unreported. |
@@ -174,6 +175,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Permission Model (AI)](../concepts/permission-model-ai.md) | `established` | yes |  |
 | [Perplexity (LLMs)](../concepts/perplexity-llms.md) | `established` | yes | DRAFTED v1.0 Dec 22 2026 (perplexity-llms), user request. The ML metric, not the AI search company (collision noted on the entry). CHECK 1: Jelinek et al. 1977 (SRC-538); standard metric in Jurafsky and Martin (SRC-246). CHECK 3: definition stable, applications vary. CHECK 4: not covered before. Pertinence score 3 set by Claude, for the owner to confirm. |
 | [Persistent Synthesis](../concepts/persistent-synthesis.md) | `emerging` | yes | Rests on a widely validated practitioner insight; the extended framework carries known specification gaps. |
+| [Persona Drift](../concepts/persona-drift.md) | `emerging` | yes | DRAFTED v1.0 Dec 23 2026 (persona-drift, WIKI-48). EMERGING: used by unrelated groups (Anthropic and Oxford, ICML 2026; Accenture; Zuse Institute Berlin), but for two different problems. OpenAlex, title and abstract, Dec 23 2026: 77 works. |
 | [Power Seeking](../concepts/power-seeking.md) | `established` | yes |  |
 | [Pre-training](../concepts/pre-training.md) | `established` | yes |  |
 | [Privacy (AI Systems)](../concepts/privacy-ai-systems.md) | `established` | yes |  |
