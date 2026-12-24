@@ -90,6 +90,7 @@ That said, prompt engineering is a genuine high-leverage skill at the practition
 - [Harness Paradigm](harness-paradigm.md) — system prompts are a harness-layer component; prompt engineering techniques inform their design
 - [System Prompt](system-prompt.md) — the persistent, baseline prompt layer that precedes user interaction; authored using prompt engineering principles
 - [Guardrails (AI Systems)](guardrails-ai-systems.md) — constraints encoded in the system prompt and harness layer to bound model behavior regardless of user prompt variation
+- [Vibe Coding](vibe-coding.md) — the same skill of stating intent, applied to building software
 
 ---
 

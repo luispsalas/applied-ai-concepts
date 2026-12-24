@@ -111,6 +111,7 @@ Four implications:
 - [Memory (AI Systems)](memory-ai-systems.md) — the memory layer is a harness component, and what the system retains is a harness design decision
 - [Permission Model (AI)](permission-model-ai.md) — the access control component of the harness
 - [System Prompt](system-prompt.md) — the baseline context layer; the most visible harness component for end users
+- [Vibe Coding](vibe-coding.md) — what people build with coding agents, and how much of it gets reviewed
 
 ---
 

@@ -114,6 +114,7 @@ The useful question is not whether to use these tools. It is which skills your o
 - [Scalability (AI Systems)](scalability-ai-systems.md) — review capacity failing to scale, on a different axis
 - [Operational Readiness (AI)](operational-readiness-ai.md) — whether you could still run without the tool
 - [Human–AI Collaboration Model](human-ai-collaboration-model.md) — where the division of work is documented and can be revisited
+- [Vibe Coding](vibe-coding.md) — writing software without practicing how to read it
 
 ---
 

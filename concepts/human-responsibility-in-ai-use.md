@@ -87,6 +87,7 @@ Three things practitioners need to understand:
 - [Ownership (AI Systems)](ownership-ai-systems.md) — ownership assigns non-transferable responsibility to a specific named role; the operational act that makes the principle concrete
 - [Compliance (AI Systems)](compliance-ai-systems.md) — many compliance obligations explicitly require human responsibility for AI decisions (EU AI Act human oversight requirements; GDPR right to explanation and human review of automated decisions)
 - [AI Governance](ai-governance.md) — the framework within which human responsibility is assigned, operationalized, and enforced
+- [Vibe Coding](vibe-coding.md) — software whose author may never have read it, and who still answers for it
 
 ---
 

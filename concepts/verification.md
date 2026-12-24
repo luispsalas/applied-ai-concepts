@@ -112,6 +112,7 @@ Verification is the step where you find out: run the code instead of reading it,
 - [Cognitive Offloading & Deskilling](cognitive-offloading-deskilling.md) — the long-run cost when verification stops being practiced
 - [Formal Verification](formal-verification.md) — the strongest form of verification, machine-checked proof, and the human steps it still needs
 - [LLM as Judge](llm-as-judge.md) — one model checking another, which helps only as far as their errors differ
+- [Vibe Coding](vibe-coding.md) — a way of building software that often stops at "it seems to work"
 
 ---
 

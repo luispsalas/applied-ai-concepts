@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 166,
+  "count": 167,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -1389,7 +1389,8 @@
         "human-responsibility-in-ai-use",
         "operational-readiness-ai",
         "scalability-ai-systems",
-        "verification"
+        "verification",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-068",
@@ -3300,7 +3301,8 @@
         "human-in-the-loop",
         "memory-ai-systems",
         "permission-model-ai",
-        "system-prompt"
+        "system-prompt",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-018",
@@ -3391,7 +3393,8 @@
         "ai-governance",
         "compliance-ai-systems",
         "human-in-the-loop",
-        "ownership-ai-systems"
+        "ownership-ai-systems",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-001",
@@ -5479,7 +5482,8 @@
         "context-engineering",
         "guardrails-ai-systems",
         "harness-paradigm",
-        "system-prompt"
+        "system-prompt",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-011",
@@ -6220,7 +6224,8 @@
         "observability",
         "operational-readiness-ai",
         "ownership-ai-systems",
-        "privacy-ai-systems"
+        "privacy-ai-systems",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-001",
@@ -7120,7 +7125,8 @@
         "hallucination",
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
-        "llm-as-judge"
+        "llm-as-judge",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-001",
@@ -7134,6 +7140,47 @@
         "SRC-492"
       ],
       "path": "concepts/verification.md"
+    },
+    {
+      "slug": "vibe-coding",
+      "term": "Vibe Coding",
+      "category": "Interaction & Design",
+      "essence": "Building software by telling an AI what you want, often without reading the code it writes.",
+      "short": "Building software by telling an AI what you want, often without reading the code it writes",
+      "aliases": [
+        "vibe-coded software",
+        "vibe coded",
+        "natural-language programming with AI",
+        "spec-driven development",
+        "specification-driven development with AI",
+        "SDD",
+        "AI-written code"
+      ],
+      "tags": [
+        "Agents",
+        "Safety"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-agent",
+        "cognitive-offloading-deskilling",
+        "harness-paradigm",
+        "human-responsibility-in-ai-use",
+        "prompt-engineering",
+        "shadow-ai",
+        "verification"
+      ],
+      "sources": [
+        "SRC-640",
+        "SRC-641",
+        "SRC-642",
+        "SRC-643",
+        "SRC-644",
+        "SRC-645",
+        "SRC-646"
+      ],
+      "path": "concepts/vibe-coding.md"
     },
     {
       "slug": "whistleblowing",
