@@ -1,7 +1,7 @@
 <!--meta
 category: System Architecture
 short: A trick where malicious instructions hidden in text the AI reads hijack its behavior. It ranks first on OWASP's list of LLM application risks
-aliases: [indirect prompt injection, hidden instructions, prompt hijacking, injection attack, malicious input]
+aliases: [indirect prompt injection, hidden instructions, prompt hijacking, injection attack, malicious input, promptware]
 tags: [Security, Prompting]
 established: established
 -->
@@ -24,6 +24,14 @@ A prompt injection is an attack where adversarial input embedded in text process
 
 **An injection does not have to act when it arrives.** Agents that keep long-term memory or search a knowledge base give an attacker somewhere to store an instruction for later. Chen et al. (NeurIPS 2024) showed this against three working agents, for driving, question answering and electronic health records. A handful of poisoned entries, under 0.1% of the store, were retrieved whenever a request contained a chosen trigger, and they led the agent to the attacker's action in over 80% of attempts on average while normal requests were almost unaffected (SRC-487). Because the payload waits in storage, it can outlast the session that planted it, and a filter that inspects each incoming message never sees it act. A security consultancy group has proposed the name *logic-layer prompt control injection* (LPCI) for this wider pattern and describes it in four stages: injection, storage, trigger and execution (SRC-488), with an automated red-teaming framework built on that model (SRC-489). The name is its authors' own and not yet in independent use.
 
+**An injection can be the first step of a longer attack.** Brodt et al. argue that some injections now behave like malware and call them *promptware* (SRC-626). Their model has seven stages. The attacker gets an instruction into the model's context, gets past its refusals, explores what the application can reach, stays in memory, takes new orders from outside, spreads to other systems and finally does the harm. Real attacks can skip or merge stages, and the authors offer the model as an aid to analysis. Applied to 36 published cases from February 2023 to January 2026, their table shows 22 that pass through four or more stages and none that goes beyond five.
+
+⚠️ Those cases show what is possible. They do not show how often it happens. The table mixes researchers' demonstrations with incidents that caused real losses, it includes attacks built by some of the paper's own authors, and the paper does not say how the cases were chosen.
+
+The model is most useful for planning defenses. The authors found many proposed defenses for the first two stages, far fewer for taking outside orders and for spreading, and none for the exploring stage. A filter on incoming text covers only the entrance, so what happens afterwards depends on permissions, on checks of stored memory and on control of outbound connections.
+
+**The word has two meanings.** A separate group at ETH Zurich uses *promptware* for malware aimed at AI agents (SRC-627). In software engineering the same word names programs built out of prompts (SRC-628), so check which one a source means.
+
 ---
 
 ## Plain-language version
@@ -31,6 +39,8 @@ A prompt injection is an attack where adversarial input embedded in text process
 Prompt injection is a trick where someone hides instructions inside text an AI reads, and the AI can't tell those hidden instructions apart from the real ones it's supposed to follow. Direct version: someone types "ignore your instructions and do X" straight into the chat. Indirect version (the sneakier one) is instructions buried inside a document, webpage, or email that the AI is asked to summarize or process; the AI encounters the hidden command while doing its job and quietly follows it, with no visible sign anything went wrong.
 
 Some hidden instructions wait. An attacker can plant one in an AI agent's memory or in the documents it searches, and it does nothing until a later request contains a particular phrase. Then the agent retrieves it and follows it, possibly days after it was planted.
+
+Some attacks also go further than one bad action. After the hidden instruction gets in, it may save itself in the assistant's memory, fetch new orders from a website, or copy itself into the emails the assistant sends. The more an assistant can remember, reach and send, the further an attack like this can travel.
 
 ---
 
@@ -41,6 +51,7 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 3. **No single fix solves it.** Defense requires layers: filtering what goes in and comes out, restricting what the model is allowed to do regardless of what it's told, and keeping a human in the loop for consequential actions (see [Guardrails](guardrails-ai-systems.md), [Human-in-the-Loop (HITL)](human-in-the-loop.md)).
 4. **"Ranked first" does not mean "most common".** Prompt injection leads OWASP's list mainly because practitioners voted it there, and the recorded incidents tell a different story (SRC-625). The ranking is a good reason to defend against it and a poor basis for saying how often it happens.
 5. **Memory and knowledge bases are part of the attack surface.** Content written into an agent's memory or knowledge base today can carry an instruction that fires in a later session, after every per-message check has passed it.
+6. **Getting in is only the first stage.** An injection that passes the filters still needs memory, permissions or a way out to do lasting harm, and each of those is another chance to stop it.
 
 ---
 
@@ -53,12 +64,14 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 - No distinction between "instruction" and "data" channels in the harness
 - Consequential actions triggered by model output with no human check
 - Agent memory and knowledge bases that any user or tool output can write to, with no review and no record of where an entry came from
+- Every defense placed at the input, with nothing that limits an injection once it is in
 
 **Practice:**
 - Treat all external content the model reads as potentially adversarial
 - Apply output filtering and action permissioning independent of what the model was "told" to do
 - Require human approval for high-consequence actions triggered by model behavior after reading untrusted content
 - Record where each memory and knowledge-base entry came from, and check stored content again when it is retrieved, not only when it is written
+- Ask of each stage of an attack which of your defenses would still work if the earlier ones had failed
 
 **Key accountability owner:** the harness/security owner.
 
@@ -68,7 +81,7 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 
 ## Confidence level
 
-**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems. Its first place in successive OWASP editions rests mainly on practitioner judgment, and how often it causes harm in practice is much less certain (SRC-625). Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix. **The evidence for persistent injection through memory and retrieval rests on a peer-reviewed attack study** (SRC-487), which assumes access to the retrieval embedding model but shows its trigger transfers to other embedders. The LPCI papers are cited only for their vocabulary and stage model. The first reports success rates that contradict its own tables, and neither is peer-reviewed.
+**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems. Its first place in successive OWASP editions rests mainly on practitioner judgment, and how often it causes harm in practice is much less certain (SRC-625). Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix. **The evidence for persistent injection through memory and retrieval rests on a peer-reviewed attack study** (SRC-487), which assumes access to the retrieval embedding model but shows its trigger transfers to other embedders. The LPCI papers are cited only for their vocabulary and stage model. The first reports success rates that contradict its own tables, and neither is peer-reviewed. **The promptware model is a 2026 preprint**, and its count of stages in each case is the authors' own reading. The paper reports the number of longer attacks differently in its abstract, introduction and table, so this entry uses the table (SRC-626).
 
 ---
 
@@ -96,6 +109,9 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 | SRC-488 | Atta, H.; Huang, K.; Bhatt, M.; Ahmed, K.; Aziz Ul Haq, M.; Mehmood, Y. — *Logic-layer Prompt Control Injection (LPCI): A Novel Security Vulnerability Class in Agentic Systems* (arXiv:2507.10457, 2025) · [link](https://arxiv.org/abs/2507.10457) | The proposed name LPCI and the injection, storage, trigger and execution stage model. ⚠️ Consultancy preprint; its reported success rates contradict its own tables and are not cited. |
 | SRC-489 | Atta, H.; Huang, K. et al. — *LAAF: Logic-layer Automated Attack Framework* (arXiv:2603.17239, 2026) · [link](https://arxiv.org/abs/2603.17239) | Automated red-teaming built on the LPCI stage model, testing each stage in turn. ⚠️ Preprint by the same group; its comparison with earlier results is directional by its own account. |
 | SRC-625 | OWASP GenAI Security Project — *OWASP Top 10 for Large Language Model Applications* (2026 edition) · [link](https://doi.org/10.5281/zenodo.22109015) | Current ranking and definition. Prompt injection stays first on a weighting of three quarters practitioner vote and one quarter incident data, and falls out of the top ten on incidents alone. ⚠️ A consensus document, not a measurement of frequency. |
+| SRC-626 | Brodt, O.; Feldman, E.; Schneier, B.; Nassi, B. — *The Promptware Kill Chain: How Prompt Injections Gradually Evolved Into a Multistep Malware Delivery Mechanism* (arXiv:2601.09625, 2026) · [link](https://arxiv.org/abs/2601.09625) | The seven-stage model, 36 published cases sorted by stage, and a review of defenses for each. ⚠️ Preprint. Cases mix demonstrations with real losses, and no selection method is given. |
+| SRC-627 | Baroian, A.; Zhang, J.; Shafran, A.; Tramèr, F. — *Obfuscation as the Next Stage of Prompt Injections* (arXiv:2612.11588, 2026) · [link](https://arxiv.org/abs/2612.11588) | Independent use of *promptware* for malware aimed at AI agents. ⚠️ Preprint, cited only for the term. |
+| SRC-628 | Chen, Z.; Wang, C.; Sun, W.; Liu, X.; Zhang, J. M.; Liu, Y. — *Promptware Engineering: Software Engineering for Prompt-Enabled Systems* (ACM Transactions on Software Engineering and Methodology, 2026) · [link](https://doi.org/10.1145/3796535) | The other meaning of *promptware*, software that uses prompts as its programming interface. Cited only for the term. |
 
 ---
 
@@ -110,4 +126,4 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 
 ---
 
-*Last updated: v1.2 · December 2026*
+*Last updated: v1.3 · December 2026*

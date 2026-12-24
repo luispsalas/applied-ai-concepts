@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.01 — December 2026
+
+**One entry extended. Count stays at 165.**
+
+- `prompt-injection` — v1.2 → **v1.3**
+
+**What happens after an injection gets in.** The entry now explains *promptware*, a proposed name for injections that behave like malware, and the seven stages its authors describe. It uses the model to plan defenses past the entrance, and says why the published cases cannot tell us how common these attacks are.
+
+**One word, two meanings.** Software engineers use *promptware* for programs built out of prompts. The entry separates the two.
+
 ## v2.00 — December 2026
 
 **Five entries revised. Count stays at 165.**
