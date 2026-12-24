@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.04 — December 2026
+
+**One new entry. Count 166 → 167.**
+
+- `vibe-coding` — **new**, v1.0, status `emerging`
+
+**Software nobody may have read.** The term can mean that no one looked at the code, or simply that an AI helped to write it. The entry separates the two, explains why a program that works can still be unsafe, and says what is known about speed and maintenance, where the evidence is still weak.
+
+**Spec-driven development, inside the same entry.** Writing down what the software should do before an agent builds it is often presented as the remedy. People who use it report benefits, but the evidence that it improves the code is thin, so it is covered as a section for now.
+
+**Links back.** Verification, Human Responsibility in AI Use, Cognitive Offloading and Deskilling, Harness Paradigm, Prompt Engineering and Shadow AI now link to Vibe Coding.
+
 ## v2.03 — December 2026
 
 **One entry extended. Count stays at 166.**

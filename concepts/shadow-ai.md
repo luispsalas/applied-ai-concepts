@@ -122,6 +122,7 @@ The consequence for governance is uncomfortable. Every policy an organization ha
 - [Ownership (AI Systems)](ownership-ai-systems.md) — shadow systems have users but no owner
 - [Operational Readiness (AI)](operational-readiness-ai.md) — a slow sanctioned path is a readiness gap that manufactures shadow use
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — responsibility does not lapse because the tool was unapproved
+- [Vibe Coding](vibe-coding.md) — staff-built tools, which can become unapproved AI use
 
 ---
 
