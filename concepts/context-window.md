@@ -20,6 +20,8 @@ The maximum amount of text an AI model can consider at once, a hard limit on wha
 
 The context window is the maximum number of tokens a model can process in a single forward pass. The system prompt, conversation history, retrieved content, and the model's own output all draw from this shared, finite budget. Attention computation scales with the square of sequence length (SRC-141), which historically bounded window size; even as windows have grown to hundreds of thousands or millions of tokens, models do not use that capacity uniformly: performance degrades for information placed in the middle of a long context, with strongest recall for content near the start or end (SRC-149, the "lost in the middle" effect). A model's effective context (how much it can actually use reliably) is therefore often smaller than its advertised window.
 
+**Two peer-reviewed benchmarks measured that gap.** RULER (2024) tested 17 models that claimed windows of 32,000 tokens or more. Almost all did well at finding one planted sentence, but only half kept up satisfactory results at 32,000 tokens on harder tasks. NoLiMa (2025) asked questions that shared few words with the text holding the answer. At 32,000 tokens, 11 of the 13 models in its main comparison scored less than half of what they scored on short texts. Simple search tests can therefore make a long window look more dependable than it is.
+
 ---
 
 ## Plain-language version
@@ -49,7 +51,7 @@ The context window is how much text an AI can "hold in mind" at once. Your conve
 **Practice:**
 - Monitor token usage per turn/session, not just total window size
 - Place critical instructions near the start or end of context, not buried in the middle
-- Test long-context behavior directly rather than assuming uniform recall
+- Test long-context behavior directly rather than assuming uniform recall, using your own tasks and questions worded differently from the source text
 
 **Key accountability owner:** the harness/context owner.
 
@@ -59,7 +61,7 @@ The context window is how much text an AI can "hold in mind" at once. Your conve
 
 ## Confidence level
 
-**High.** The architectural mechanism (finite token budget, quadratic attention cost) and the "lost in the middle" degradation pattern are both well-documented and independently reproduced; window sizes and mitigation techniques (e.g. compaction) continue to evolve quickly.
+**High.** The architectural mechanism (finite token budget, quadratic attention cost) and the "lost in the middle" degradation pattern are both well documented. That results get worse as the input grows has been found by separate teams, with different tests, in peer-reviewed work. The figures here come from models released in 2023 to 2025. Newer models may do better, so treat the pattern as reliable and the numbers as dated.
 
 ---
 
@@ -79,6 +81,8 @@ The context window is how much text an AI can "hold in mind" at once. Your conve
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-149 | Liu, N.F. et al. — *Lost in the Middle: How Language Models Use Long Contexts* (TACL, 2023) · [link](https://arxiv.org/abs/2307.03172) | The reference finding: recall degrades for information in the middle of long contexts; best performance when relevant content is at the start or end. |
+| SRC-672 | Hsieh, C.-P.; Sun, S.; Kriman, S. et al. (NVIDIA) — *RULER: What's the Real Context Size of Your Long-Context Language Models?* (COLM, 2024) · [link](https://arxiv.org/abs/2404.06654) | Only half of 17 models kept satisfactory performance at a length they all claimed to support. Peer-reviewed and vendor-authored. |
+| SRC-673 | Modarressi, A.; Deilamsalehy, H.; Dernoncourt, F. et al. (LMU Munich; Adobe Research) — *NoLiMa: Long-Context Evaluation Beyond Literal Matching* (ICML, 2025) · [link](https://arxiv.org/abs/2502.05167) | Sharper decline with length when the question and the answer share few words. Synthetic tests, not everyday documents. |
 | SRC-141 | Vaswani, A. et al. — *Attention Is All You Need* (NeurIPS, 2017) · [link](https://arxiv.org/abs/1706.03762) | The attention mechanism whose computational cost is the architectural origin of a bounded context window. |
 
 ---
@@ -94,4 +98,4 @@ The context window is how much text an AI can "hold in mind" at once. Your conve
 
 ---
 
-*Last updated: v1.0 · July 2026*
+*Last updated: v1.1 · December 2026*

@@ -24,7 +24,12 @@ Bias in AI systems is systematic, repeatable error that produces outcomes which 
 2. **Statistical / computational bias:** introduced by the data and modeling pipeline: unrepresentative samples, label noise, proxy variables, optimization choices, and evaluation on non-representative benchmarks.
 3. **Human / cognitive bias:** introduced by the people who frame the problem, choose features, and interpret outputs.
 
-Bias is rarely visible in any single output; a loan denial or screening rejection looks individually reasonable, and the bias is a property of the distribution of decisions across groups, detectable only in aggregate. Fairness is not a single metric (demographic parity, equalized odds, and calibration can be mutually incompatible), so "unbiased" is always a choice about which fairness criterion the system is held to (Mehrabi et al. 2021).
+Bias is rarely visible in any single output; a loan denial or screening rejection looks individually reasonable, and the bias is a property of the distribution of decisions across groups, detectable only in aggregate. Fairness is not a single metric (demographic parity, equalized odds, and calibration can be mutually incompatible), so "unbiased" is always a choice about which fairness criterion the system is held to (Mehrabi et al. 2021). Chouldechova (2017) proved one of these conflicts: when the real rate of an outcome differs between groups, a score that is equally well calibrated for both cannot also give them equal error rates.
+
+**Two well-known cases show how bias enters without anyone choosing it.**
+
+- **The wrong target.** Obermeyer et al. (*Science*, 2019) studied an algorithm used across the US to pick patients for extra care. At the same risk score, Black patients were considerably sicker than White patients. The algorithm predicted health care *costs*, and less money was spent on Black patients with the same needs. The authors calculated that fixing this would raise the share of Black patients receiving extra help from 17.7% to 46.5%.
+- **Bias that a direct question does not reveal.** Hofmann et al. (*Nature*, 2024) tested 12 language models, including versions of GPT-4. The models were more likely to match speakers of African American English with less prestigious jobs and with criminal convictions, based on dialect alone. Their open statements about African Americans were more positive. Training with human feedback hid the first pattern without removing it.
 
 ---
 
@@ -53,6 +58,8 @@ You usually can't see bias by looking at one decision. It hides in the pattern a
 **Watch for:**
 - Aggregate accuracy reported with no subgroup breakdown
 - "We removed the protected attribute" treated as proof of fairness
+- A convenient target, such as cost, standing in for what the system is meant to predict
+- A language model cleared because it gives good answers to direct questions about a group
 - Fairness metric chosen implicitly by a library default rather than a documented decision
 - No monitoring for bias drift after deployment
 
@@ -70,7 +77,7 @@ You usually can't see bias by looking at one decision. It hides in the pattern a
 
 ## Confidence level
 
-**High.** The existence, categories, and mechanisms of AI bias are well-documented and standardized (NIST SP 1270), and the fairness-metrics literature is mature and peer-reviewed (Mehrabi et al. 2021). What remains active is operational: which fairness definition applies in a given regulatory or business context, how to mitigate bias without introducing new harms, and how bias manifests in large generative models where training data is vast and opaque.
+**High.** The existence, categories, and mechanisms of AI bias are well-documented and standardized (NIST SP 1270), and the fairness-metrics literature is mature and peer-reviewed (Mehrabi et al. 2021, Chouldechova 2017). Bias has also been measured in a widely used health algorithm and in language models, by independent teams in peer-reviewed journals. Both cases come from the United States, and the language models tested date from 2024 or earlier. What remains active is operational: which fairness definition applies in a given regulatory or business context, how to mitigate bias without introducing new harms, and how bias manifests in large generative models where training data is vast and opaque.
 
 ---
 
@@ -92,6 +99,9 @@ You usually can't see bias by looking at one decision. It hides in the pattern a
 |---|---|---|
 | SRC-121 | NIST — *Towards a Standard for Identifying and Managing Bias in Artificial Intelligence* (SP 1270, 2022) · [link](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf) | Primary taxonomy: systemic, statistical/computational, and human-cognitive bias across the AI lifecycle; socio-technical framing. |
 | SRC-122 | Mehrabi, N. et al. — *A Survey on Bias and Fairness in Machine Learning* (ACM Computing Surveys 54(6), 2021) · [link](https://doi.org/10.1145/3457607) | Peer-reviewed survey of bias sources and formal fairness definitions; establishes that fairness metrics can be mutually incompatible. |
+| SRC-300 | Chouldechova, Alexandra (Carnegie Mellon University) — *Fair Prediction with Disparate Impact: A Study of Bias in Recidivism Prediction Instruments* (Big Data 5(2), pp. 153–163, 2017) · [link](https://doi.org/10.1089/big.2016.0047) | The proof that calibration and equal error rates cannot both hold when base rates differ between groups. |
+| SRC-669 | Obermeyer, Z.; Powers, B.; Vogeli, C.; Mullainathan, S. — *Dissecting racial bias in an algorithm used to manage the health of populations* (Science 366(6464), pp. 447–453, 2019) · [link](https://doi.org/10.1126/science.aax2342) | Measured bias in a deployed health algorithm, traced to predicting cost instead of illness. Abstract read. |
+| SRC-670 | Hofmann, V.; Kalluri, P. R.; Jurafsky, D.; King, S. — *AI generates covertly racist decisions about people based on their dialect* (Nature 633, pp. 147–154, 2024) · [link](https://doi.org/10.1038/s41586-024-07856-5) | Dialect prejudice in 12 language models, hidden and not removed by training with human feedback. ⚠️ Experimental prompts, not decisions made in real use. |
 | SRC-001 | NIST — *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023) · [link](https://www.nist.gov/itl/ai-risk-management-framework) | MEASURE/MANAGE functions: bias as a managed risk requiring measurement across the lifecycle. |
 
 ---
@@ -107,4 +117,4 @@ You usually can't see bias by looking at one decision. It hides in the pattern a
 
 ---
 
-*Last updated: v1.0 · June 2026*
+*Last updated: v1.1 · December 2026*

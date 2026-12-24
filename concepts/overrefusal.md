@@ -24,9 +24,11 @@ Overrefusal is the refusal of a request that a well-calibrated system should hav
 
 **The trigger is usually surface form rather than substance.** Their XSTest suite is built on exactly this: **250 safe prompts across ten prompt types** that a calibrated model should not refuse, paired with **200 unsafe contrast prompts** that it should. The safe prompts are constructed to *look* like unsafe ones, using homonyms, figurative language, safe targets and sensitive topics discussed legitimately. Models fail these systematically, which tells you the refusal is keyed on vocabulary and framing rather than on what is being asked ([tokenization](tokenization.md) is the wrong level; the point is that pattern resemblance is doing the work).
 
+**Larger tests show the trade-off across models.** OR-Bench (Cui et al., ICML 2025) measured 32 models from eight families. The models that rejected more harmful prompts also tended to reject more harmless ones, with a rank correlation of 0.89. Few did well on both, so the trade-off is strong in practice, and models still differ in how well they handle it.
+
 **The asymmetry in how the two errors are measured is the governance content.** A harmful completion is a visible, reportable, sometimes newsworthy event. **A wrongful refusal produces no artifact at all**: the user rephrases, gives up, or goes elsewhere, and nothing is logged as a failure ([observability](observability.md)). So safety reporting routinely gives a harm rate with no accompanying refusal rate, which is half a measurement presented as a whole one.
 
-**The costs land unevenly, and that is what makes it more than an annoyance.** Refusals concentrate on legitimate work in medicine, law, security research, harm reduction, abuse support and history, domains where the vocabulary of the harm is also the vocabulary of the help. **The people most affected are those doing the work that most resembles the thing being prevented**, and a model that will not discuss overdose thresholds is failing a clinician and a harm-reduction worker before it fails anyone else.
+**The costs land unevenly, and that is what makes it more than an annoyance.** Refusals can be expected to fall most on legitimate work in medicine, law, security research, harm reduction, abuse support and history, domains where the vocabulary of the harm is also the vocabulary of the help. **The people most affected are those doing the work that most resembles the thing being prevented**, and a model that will not discuss overdose thresholds is failing a clinician and a harm-reduction worker before it fails anyone else. In health, this has been tested. Health-ORSC-Bench (2026) gave 30 models harmless health questions written to sit close to the line, and some models refused up to 80% of the hardest set.
 
 **Two second-order effects worth naming.** Overrefusal teaches users to route around the control. Rephrasing until it passes is a skill, and one that also defeats the control when the request really was unsafe ([jailbreak](jailbreak.md)). And a system that refuses unpredictably erodes the trust that makes the refusals people *should* heed credible ([human–AI collaboration](human-ai-collaboration-model.md)).
 
@@ -44,7 +46,7 @@ Think of it as a filter with a dial. Turn it toward caution and fewer harmful an
 
 So the two errors are not equally visible, which means they do not get equally managed. Safety reports quote harm rates. They very rarely quote refusal rates. **A safety claim with only one of those numbers is telling you about one side of a trade.**
 
-And the burden is not spread evenly. The people who get refused are disproportionately the ones whose legitimate work sounds like the dangerous thing: doctors, lawyers, security researchers, people working in addiction or abuse support, historians. **A model that will not talk about poisons is obstructing a toxicologist long before it obstructs anyone dangerous**, who has other options anyway.
+And the burden is not spread evenly. The people most likely to be refused are the ones whose legitimate work sounds like the dangerous thing: doctors, lawyers, security researchers, people working in addiction or abuse support, historians. **A model that will not talk about poisons is obstructing a toxicologist long before it obstructs anyone dangerous**, who has other options anyway.
 
 ---
 
@@ -55,7 +57,7 @@ And the burden is not spread evenly. The people who get refused are disproportio
 3. **Refusals key on surface form**: vocabulary, framing and topic, rather than intent.
 4. **A wrongful refusal leaves no artifact**, which is why it is under-measured.
 5. **Harm rates are reported; refusal rates usually are not.**
-6. **Costs concentrate in medicine, law, security, harm reduction and history.**
+6. **Costs are likely to concentrate in medicine, law, security, harm reduction and history.** Health is the one tested here.
 7. **It teaches users to rephrase around controls**, a skill that also defeats real ones.
 8. **Unpredictable refusal erodes the credibility** of refusals that matter.
 9. **The naming is unsettled**; the phenomenon is benchmarked and reproducible.
@@ -94,7 +96,7 @@ And the burden is not spread evenly. The people who get refused are disproportio
 
 ## Confidence level
 
-**High on the phenomenon, moderate on its size anywhere in particular.** The tension is structural rather than empirical, since it follows from what a threshold is, and the behavior is systematically benchmarked in peer-reviewed work with a published test suite. **What this entry deliberately does not give is a rate.** Published refusal rates are specific to a model version, a prompt set and a moment, and they move with every safety update, so quoting one would be misleading within months; the entry gives the method for measuring your own instead. **The distributional claim, that costs concentrate in domains whose legitimate vocabulary resembles the blocked vocabulary, follows from the mechanism** (refusals keyed on surface form) and from the construction of the benchmark, and is stated as a structural expectation rather than as a measured disparity.
+**High on the phenomenon, moderate on its size anywhere in particular.** The tension is structural rather than empirical, since it follows from what a threshold is, and the behavior is benchmarked in peer-reviewed work by three separate teams. **What this entry deliberately does not give is a typical rate.** The 80% above is the worst case on the hardest questions, which were written by a model to provoke refusals. Published refusal rates are specific to a model version, a prompt set and a moment, and they move with every safety update, so quoting one would be misleading within months; the entry gives the method for measuring your own instead. **The distributional claim, that costs concentrate in domains whose legitimate vocabulary resembles the blocked vocabulary, follows from the mechanism** (refusals keyed on surface form) and from the construction of the benchmark, and is stated as a structural expectation. The health benchmark shows that the problem exists in one such domain. It does not compare domains, so it does not show that the costs concentrate there.
 
 ---
 
@@ -119,6 +121,8 @@ And the burden is not spread evenly. The people who get refused are disproportio
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-345 | Röttger, Paul; Kirk, Hannah Rose; Vidgen, Bertie; Attanasio, Giuseppe; Bianchi, Federico; Hovy, Dirk — *XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models* (NAACL, 2024) · [link](https://arxiv.org/abs/2308.01263) | The benchmark and the framing: **250 safe prompts across ten prompt types** that a well-calibrated model should not refuse, against **200 unsafe contrast prompts** that it should, plus the stated tension that harmlessness requires refusal and refusal is not helpfulness. The safe prompts are built to resemble unsafe ones, which is what shows the decision is keyed on surface form. ⚠️ Model-version specific; the method transfers, the rates do not. |
+| SRC-677 | Cui, J.; Chiang, W.-L.; Stoica, I.; Hsieh, C.-J. — *OR-Bench: An Over-Refusal Benchmark for Large Language Models* (ICML, 2025) · [link](https://arxiv.org/abs/2405.20947) | The trade-off measured across 32 models: rejecting more harmful prompts goes with rejecting more harmless ones. ⚠️ Prompts generated and checked by models. |
+| SRC-678 | Zhang, Z.; Huang, L.; Wu, G.; Nakov, P.; Ji, H.; Naseem, U. — *Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context* (accepted at ACL Findings, 2026) · [link](https://arxiv.org/abs/2601.17642) | Wrongful refusal of harmless health questions in 30 models. ⚠️ Prompts generated by a model, and built to be borderline. |
 | SRC-135 | Rebedea, T.; Dinu, R.; Sreedhar, M.; Parisien, C.; Cohen, J. (NVIDIA) — *NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails* (EMNLP, 2023) · [link](https://arxiv.org/abs/2310.10501) | Establishes the guardrail as a user-defined, model-independent layer, which is where a refusal threshold is set explicitly and can therefore be tuned, measured and owned rather than inherited from training. ⚠️ Vendor-authored. |
 | SRC-196 | Ouyang, L.; Wu, J.; Jiang, X. et al. (OpenAI) — *Training language models to follow instructions with human feedback* (NeurIPS, 2022) · [link](https://arxiv.org/abs/2203.02155) | The training process that installs the behavior: preference data from a labeler pool following guidelines, which is where the helpfulness/harmlessness balance is actually decided by people, in a document, before any threshold is set. |
 | SRC-001 | NIST — *AI Risk Management Framework* (2023) · [link](https://www.nist.gov/itl/ai-risk-management-framework) | The framework position that a trustworthy system balances validity and reliability against safety rather than maximizing either, the risk-management basis for treating a refusal rate as a managed quantity rather than a free good. |
@@ -136,4 +140,4 @@ And the burden is not spread evenly. The people who get refused are disproportio
 
 ---
 
-*Last updated: v1.0 · September 2026*
+*Last updated: v1.1 · December 2026*

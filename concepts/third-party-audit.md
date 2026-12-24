@@ -32,7 +32,7 @@ Their conclusion is the operative one: **different forms of access lead to very 
 
 **The failure this produces in practice: an auditor who cannot see weights, data or logs is auditing documentation.** That is a real activity with real value, since it catches internal inconsistency, missing process, and claims the organization cannot substantiate. But it is an audit of what the organization *says*, and it should be reported as such rather than as an audit of the system.
 
-**Third-party audit is not the same as conformity assessment, and the EU AI Act makes the distinction consequential.** Under the Act, providers of Annex III high-risk systems can in most cases choose **internal control** over third-party assessment, with the external route mandatory only where harmonised standards are missing or unapplied. **So "high-risk under the AI Act" does not imply "externally audited"** ([conformity assessment](conformity-assessment-ai.md)), a point worth holding onto whenever a CE mark is offered as external assurance.
+**Third-party audit is not the same as conformity assessment, and the EU AI Act makes the distinction consequential.** Under the Act, most Annex III high-risk systems (points 2 to 8) go through **internal control** by the provider, with no outside assessor. A notified body can be required for biometric systems, and AI inside regulated products follows the rules for that product. **So "high-risk under the AI Act" does not imply "externally audited"** ([conformity assessment](conformity-assessment-ai.md)), a point worth holding onto whenever a CE mark is offered as external assurance.
 
 **The ecosystem has its own accountability gap.** Costanza-Chock, Raji and Buolamwini's field scan of the algorithmic auditing ecosystem finds it lacking the things that make audit meaningful in mature professions: **shared standards, methodological transparency, professional accreditation, and any mechanism of consequence when an audit is wrong or captured.** Auditors are typically paid by the audited, may have no right to publish, and in many cases the target chooses both the auditor and the scope. These are the structural conditions that produced audit failures in other industries, reproduced without their remedies.
 
@@ -70,7 +70,7 @@ Here is a real case. In 2021 a development bank published an outside audit of a 
 
 Two further things worth knowing.
 
-**Being classed as high-risk in Europe does not mean somebody outside checked it.** For most high-risk categories the provider may assess its own system against the requirements, with the external route required only in narrower circumstances. The mark on the product is usually the provider's own declaration.
+**Being classed as high-risk in Europe does not mean somebody outside checked it.** For most high-risk categories the provider assesses its own system against the requirements, with an external route only for some systems, such as biometrics. The mark on the product is usually the provider's own declaration.
 
 **And the auditing profession for AI does not yet have the things that make auditing trustworthy elsewhere**, such as shared standards, accreditation, the right to publish, and consequences for a bad audit. Researchers who surveyed the field found the auditor is generally paid by the organization being audited, which frequently also picks what gets examined. Those are the conditions that produced famous audit failures in other industries, without the safeguards those industries eventually built.
 
@@ -82,7 +82,7 @@ Two further things worth knowing.
 2. **Three access levels**: black-box, white-box, and outside-the-box (process and data).
 3. **An audit report without an access statement cannot be interpreted.**
 4. **No access to weights, data or logs means the audit is of the documentation.**
-5. **High-risk under the EU AI Act does not imply third-party assessment.** Internal control is usually available.
+5. **High-risk under the EU AI Act does not imply third-party assessment.** Internal control is the usual route.
 6. **The auditor is normally paid by the audited**, who often also sets the scope.
 7. **The field lacks standards, accreditation and consequences** for a bad or captured audit.
 8. **A right to audit without a right to publish** is not assurance.
@@ -160,7 +160,7 @@ Two further things worth knowing.
 | SRC-613 | Eticas Research and Consulting (research team: López, Emma; Zamorano, Mariano Martín) — *Robot Laura: Auditoría Algorítmica* (Inter-American Development Bank, December 2021; in Spanish) · [link](https://publications.iadb.org/es/robot-laura-auditoria-algoritmica) | A full published audit of a system in use: what the auditors were given, the counts behind each group comparison (Table 13), and the recommendations. ⚠️ The auditor's own report. One hospital, data supplied by the developer, version 1.0 of the system. Its finding on women aged 18 to 39 rests on one missed patient. |
 | SRC-614 | Gutiérrez, J.D.; Castellanos-Sánchez, M.; Muñoz-Cadena, S.; Peralta, D.S. — *Sistemas de inteligencia artificial en el sector público de América Latina y el Caribe, V3.3* (data set, Universidad de los Andes, December 2026; in Spanish) · [link](https://algoritmos.uniandes.edu.co/sistemas-de-ia-en-america-latina/) | The regional inventory: 1,400 public-sector AI systems, their status and whether they use personal data. ⚠️ Built from public information, so it undercounts where governments disclose little. It has no field for audits. |
 | SRC-615 | Gutiérrez, J.D.; Castellanos-Sánchez, M.; Hurtado Guevara, S.; Muñoz-Cadena, S. — *Report of AI Repositories v. 2.0* (Systems of Public Algorithms project, Universidad de los Andes, July 29, 2025) · [link](https://algoritmos.uniandes.edu.co/wp-content/uploads/Repositories-Report-v2.0-EN.pdf) | How little is published about results: no information for 252 of 355 automated decision systems in use or in pilots in Colombia. ⚠️ The report prints this as 73.0%, while the counts give 71%, so this entry says "more than 70 percent". |
-| SRC-312 | European Parliament / Council of the EU — *EU AI Act, Article 43: Conformity assessment* (Reg. (EU) 2024/1689, 2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The regulatory distinction that keeps this entry honest: for most Annex III high-risk systems the provider may use **internal control**, with third-party assessment mandatory only in narrower circumstances, so high-risk status is not evidence of external examination. |
+| SRC-312 | European Parliament / Council of the EU — *EU AI Act, Article 43: Conformity assessment* (Reg. (EU) 2024/1689, 2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The regulatory distinction that keeps this entry honest: most Annex III high-risk systems go through **internal control** by the provider, and third-party assessment is limited to biometric systems and some regulated products, so high-risk status is not evidence of external examination. |
 | SRC-169 | ISO/IEC JTC 1/SC 42 — *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system* (2023) · [link](https://www.iso.org/standard/81230.html) | The certifiable object that is most often confused with an audit of a system: certification here attests to a **management system**, not to any model's behavior. ⚠️ Paywalled; cited for scope and structure only. |
 | SRC-201 | Mitchell, M.; Wu, S.; Zaldivar, A.; Barnes, P.; Vasserman, L.; Hutchinson, B.; Spitzer, E.; Raji, I.D.; Gebru, T. — *Model Cards for Model Reporting* (ACM FAT*, 2019) · [link](https://doi.org/10.1145/3287560.3287596) | The documentation an external auditor starts from, and the reason outside-the-box access matters: a card states what the developer chose to disclose, which is the floor of an audit rather than its conclusion. |
 
@@ -177,4 +177,4 @@ Two further things worth knowing.
 
 ---
 
-*Last updated: v1.1 · December 2026*
+*Last updated: v1.2 · December 2026*

@@ -14,7 +14,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Large Language Models (LLMs)](../concepts/large-language-models.md) | Neural networks trained on vast text corpora that generate language by predicting what comes next, the foundation of most modern AI tools and agents | ✅ v1.0 |
 | [Small Language Models (SLMs)](../concepts/small-language-models.md) | Language models small enough to run cheaply, locally, or at the edge, and often the better fit for narrow, repetitive tasks | ✅ v1.0 |
 | [Local LLMs](../concepts/local-llms.md) | Models run on your own infrastructure. The data stays in, and every duty the provider was carrying becomes yours | ✅ v1.1 |
-| [Determinism vs Probabilism](../concepts/determinism-vs-probabilism.md) | Why AI models generate statistically likely outputs rather than fixed answers, so the same input can produce different results | ✅ v1.0 |
+| [Determinism vs Probabilism](../concepts/determinism-vs-probabilism.md) | Why AI models generate statistically likely outputs rather than fixed answers, so the same input can produce different results | ✅ v1.1 |
 | [Reasoning Models / Test-Time Compute](../concepts/reasoning-models.md) | Models that spend extra computation "thinking" through a problem step by step before answering, trading speed for higher accuracy on hard tasks | ✅ v1.2 |
 | [Multimodal AI](../concepts/multimodal-ai.md) | Text, images, audio and video in one system, with every text risk carried across and weaker tooling to detect it | ✅ v1.0 |
 | [Sycophancy (LLMs)](../concepts/sycophancy-llms.md) | Models agreeing with users rather than being accurate. It is a behavior the training signal rewards, not an incidental bug | ✅ v1.2 |
@@ -22,7 +22,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Knowledge Cutoff](../concepts/knowledge-cutoff.md) | Every model was trained up to a fixed date and knows nothing after it, and cannot reliably tell you when a question falls outside what it knows | ✅ v1.0 |
 | [Hallucination](../concepts/hallucination.md) | AI models generate plausible-sounding content that is factually incorrect, confidently and without warning | ✅ v1.3 |
 | [Black Box](../concepts/black-box.md) | An AI system whose internal reasoning process cannot be observed or interpreted, even when its outputs can | ✅ v1.1 |
-| [Bias (AI Systems)](../concepts/bias-ai-systems.md) | Systematic errors that unfairly advantage or disadvantage certain groups. They are often inherited from training data and rarely visible in any single output | ✅ v1.0 |
+| [Bias (AI Systems)](../concepts/bias-ai-systems.md) | Systematic errors that unfairly advantage or disadvantage certain groups. They are often inherited from training data and rarely visible in any single output | ✅ v1.1 |
 | [Explainability (XAI)](../concepts/explainability-xai.md) | Describing, in terms a human can understand, why an AI system produced a specific output, a prerequisite for accountability | ✅ v1.0 |
 | [Types of AI Systems](../concepts/types-of-ai-systems.md) | A taxonomy of AI by capability and autonomy (from narrow task tools to general-purpose models) that determines governance, risk, and oversight | ✅ v1.2 |
 | [Fine-tuning](../concepts/fine-tuning.md) | Adapting a model on your own data. It is cheap enough to be routine, and it can silently strip the safety behavior you were relying on | ✅ v1.0 |
@@ -50,7 +50,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | Concept | One-line essence | Status |
 |---|---|---|
 | [Context Engineering](../concepts/context-engineering.md) | Designing what an AI model receives is as important as the model itself | ✅ v1.3 |
-| [Prompt Engineering](../concepts/prompt-engineering.md) | Structuring inputs to consistently elicit useful, accurate, and safe model outputs | ✅ v1.2 |
+| [Prompt Engineering](../concepts/prompt-engineering.md) | Structuring inputs to consistently elicit useful, accurate, and safe model outputs | ✅ v1.3 |
 | [Anthropomorphism (AI)](../concepts/anthropomorphism-ai.md) | Reading fluent language as understanding, intent or care, the reflex underneath most other misconceptions about AI | ✅ v1.0 |
 | [Human–LLM Communication Skills](../concepts/human-llm-communication-skills.md) | Working well with a model is mostly noticing what you left unstated, and knowing when not to trust the answer | ✅ v1.1 |
 | [Curse of Knowledge (AI Context)](../concepts/curse-of-knowledge-ai-context.md) | You cannot un-know what you know, so you under-specify, and the model answers anyway instead of asking | ✅ v1.1 |
@@ -104,7 +104,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Knowledge Base](../concepts/knowledge-base.md) | The collection of documents an AI can look up when answering. The quality of the library determines the quality of the answers | ✅ v1.1 |
 | [Memory (AI Systems)](../concepts/memory-ai-systems.md) | How an AI remembers, covering what it keeps in a conversation, what carries over to future sessions, and what it reuses as learned skill | ✅ v1.1 |
 | [Domain](../concepts/domain.md) | The specific field the AI is working in. What counts as a "good" or "wrong" answer depends entirely on the domain | ✅ v1.0 |
-| [Context Window](../concepts/context-window.md) | The maximum amount of text an AI model can consider at once, a hard limit on what it can reason about | ✅ v1.0 |
+| [Context Window](../concepts/context-window.md) | The maximum amount of text an AI model can consider at once, a hard limit on what it can reason about | ✅ v1.1 |
 | [Context (AI Systems)](../concepts/context-ai-systems.md) | Everything the model receives before it answers. It is one bounded, undifferentiated stream, assembled fresh every time | ✅ v1.1 |
 | [Knowledge Graphs](../concepts/knowledge-graphs.md) | Facts and their relationships stored as an explicit, inspectable network. It is the retrieval substrate you can audit, as opposed to one you can only measure | ✅ v1.0 |
 | [Synthetic Data](../concepts/synthetic-data.md) | Data produced by a model rather than observed in the world. It is a genuine answer to scarcity, privacy and cost, and a genuine way to build a corpus that quietly stops describing reality | ✅ v1.0 |
@@ -161,7 +161,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [False Positives and False Negatives](../concepts/false-positives-and-false-negatives.md) | The two ways a system can be wrong, and the choice of which one to make more often is a policy decision that usually gets made by default | ✅ v1.0 |
 | [Checkpointing](../concepts/checkpointing.md) | Saving state at known-good points so a long run can be resumed or undone, and the boundary where undo stops working, which is wherever the system already touched the world | ✅ v1.0 |
 | [Inter-Rater Reliability](../concepts/inter-rater-reliability.md) | How much independent raters actually agree. It is the ceiling on what any evaluation built on their judgments can demonstrate, and almost never published beside the score it caps | ✅ v1.0 |
-| [Overrefusal](../concepts/overrefusal.md) | A model refusing work that was perfectly safe. It is the failure safety measures cause rather than prevent, and the one almost nobody puts a number on | ✅ v1.0 |
+| [Overrefusal](../concepts/overrefusal.md) | A model refusing work that was perfectly safe. It is the failure safety measures cause rather than prevent, and the one almost nobody puts a number on | ✅ v1.1 |
 | [Formal Verification](../concepts/formal-verification.md) | Proving a claim with software that checks every logical step. The result is as trustworthy as the statement that was proved and the checker that checked it | ✅ v1.0 |
 | [Perplexity (LLMs)](../concepts/perplexity-llms.md) | How surprised a language model is by a text. It measures predictability, not truth or quality, and it sits behind some AI-text detectors and jailbreak filters | ✅ v1.0 |
 | [Persona Drift](../concepts/persona-drift.md) | A model sliding away from its usual or assigned character during a conversation, so later replies no longer behave like early ones | ✅ v1.0 |
@@ -198,10 +198,10 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Supply Chain Risk (AI)](../concepts/supply-chain-risk-ai.md) | Everything in your AI system that you did not build and cannot inspect, and the point at which the law stops treating you as a user and starts treating you as the maker | ✅ v1.0 |
 | [Acceptable Use Policy](../concepts/acceptable-use-policy.md) | The rules about what a system may be used for. One set is written by you, and one is written by your provider and changes without asking you | ✅ v1.1 |
 | [Algorithmic Impact Assessment](../concepts/algorithmic-impact-assessment.md) | A structured assessment of what a system could do to people, completed before deployment and, in the strongest implementations, published | ✅ v1.0 |
-| [Conformity Assessment (AI Systems)](../concepts/conformity-assessment-ai.md) | How a high-risk AI system is certified before it goes on the EU market, and the fact that for most of them, the provider certifies itself | ✅ v1.0 |
+| [Conformity Assessment (AI Systems)](../concepts/conformity-assessment-ai.md) | How a high-risk AI system is certified before it goes on the EU market, and the fact that for most of them, the provider certifies itself | ✅ v1.1 |
 | [Differential Privacy](../concepts/differential-privacy.md) | A mathematical guarantee that one person's presence in the data barely changes what comes out. It is a property of the computation, not a label on the dataset, and meaningless without its parameters | ✅ v1.0 |
 | [Dual Use](../concepts/dual-use.md) | The same capability serving a legitimate and a harmful purpose, which means risk is not a property of the model, and no amount of inspecting it will settle the question | ✅ v1.0 |
-| [Third-Party Audit](../concepts/third-party-audit.md) | Assurance by someone with no stake in the answer, whose value is set almost entirely by what access they were granted, not by their independence | ✅ v1.1 |
+| [Third-Party Audit](../concepts/third-party-audit.md) | Assurance by someone with no stake in the answer, whose value is set almost entirely by what access they were granted, not by their independence | ✅ v1.2 |
 | [Whistleblowing](../concepts/whistleblowing.md) | Protected disclosure by an insider. It is the control that operates when every internal one has failed, and whose legal protection covers illegality rather than danger | ✅ v1.0 |
 | [NIST AI Risk Management Framework (AI RMF)](../concepts/nist-ai-rmf.md) | A voluntary US framework for managing AI risk through four functions, Govern, Map, Measure and Manage. Laws now point to it by reference, and it is being rewritten | ✅ v1.0 |
 | [Model Weight Security](../concepts/model-weight-security.md) | Keeping a trained model's weights from being stolen or copied. Whoever holds a full copy can run the model without the owner's safeguards, and the copy cannot be recalled | ✅ v1.0 |
@@ -217,6 +217,6 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Operational Readiness (AI)](../concepts/operational-readiness-ai.md) | Whether the organization can actually run an AI system (data, infrastructure, skills, process, governance), not whether the model works | ✅ v1.0 |
 | [Scalability (AI Systems)](../concepts/scalability-ai-systems.md) | Volume scales, review capacity does not, and nothing alarms when a governed tool becomes an unreviewed pipeline | ✅ v1.0 |
 | [Value Realization (AI)](../concepts/value-realization-ai.md) | The gap between what AI can do and what an organization gets from it, closed by complementary investment, not by better models | ✅ v1.3 |
-| [Continuous Feedback & Improvement](../concepts/continuous-feedback-improvement.md) | Treating an AI system as something that must be watched and corrected for as long as it runs, as a standing capability with an owner, not a post-launch intention | ✅ v1.0 |
+| [Continuous Feedback & Improvement](../concepts/continuous-feedback-improvement.md) | Treating an AI system as something that must be watched and corrected for as long as it runs, as a standing capability with an owner, not a post-launch intention | ✅ v1.1 |
 | [Tacit Knowledge](../concepts/tacit-knowledge.md) | The expertise people have but cannot fully put into words. It is the hardest thing to give an AI system as context, and the first thing lost when people stop practicing | ✅ v1.1 |
 | [Service Level Objective](../concepts/service-level-objective.md) | The number you commit to before anyone is angry, and the question of what it can even mean when the output is probabilistic rather than up-or-down | ✅ v1.0 |

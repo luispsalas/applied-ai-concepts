@@ -18,7 +18,7 @@ The difference between systems that always produce the same output from the same
 
 ## Technical definition
 
-A deterministic system always produces the same output for a given input; a probabilistic system produces outputs drawn from a probability distribution. LLMs are probabilistic by construction: at each step the model emits a distribution over possible next tokens and a decoding strategy selects from it (SRC-144). Sampling parameters (temperature, top-p/nucleus, top-k) control how strongly selection favors the most-likely token versus explores less-likely ones; higher temperature widens the effective distribution and increases variability. Even at temperature 0 ("greedy" decoding, nominally deterministic), production inference is frequently not bitwise-reproducible: batching, hardware, and kernel implementation make results vary with operational load (SRC-145). LLM behavior therefore sits on a spectrum, tunable toward repeatability but not guaranteed identical. That is a structural property of the technology, not a bug to be fully engineered away.
+A deterministic system always produces the same output for a given input; a probabilistic system produces outputs drawn from a probability distribution. LLMs are probabilistic by construction: at each step the model emits a distribution over possible next tokens and a decoding strategy selects from it (SRC-144). Sampling parameters (temperature, top-p/nucleus, top-k) control how strongly selection favors the most-likely token versus explores less-likely ones; higher temperature widens the effective distribution and increases variability. Even at temperature 0 ("greedy" decoding, nominally deterministic), production inference is frequently not bitwise-reproducible: batching, hardware, and kernel implementation make results vary with operational load (SRC-145). Atil et al. (2025) measured the effect by running five models through online services ten times each on eight tasks, with settings meant to be deterministic. Accuracy varied by up to 15% between runs, and no model gave the same outputs or the same accuracy every time (SRC-676). LLM behavior therefore sits on a spectrum, tunable toward repeatability but not guaranteed identical. That is a structural property of the technology, not a bug to be fully engineered away.
 
 ---
 
@@ -32,7 +32,7 @@ Give a calculator "2+2" and you get "4" every time. That is deterministic. Ask a
 
 1. **Same input, different output is normal, not a malfunction.** It follows directly from how the model generates. Any process that assumes an AI will repeat itself exactly has to be designed with that in mind.
 2. **Temperature is a controllable trade-off, not a correctness knob.** Lower temperature buys consistency and reduces (not eliminates) surprising outputs; higher buys diversity. Neither makes the output more true.
-3. **"Deterministic" settings are only approximately deterministic.** Temperature-0 reduces variability, but production systems can still differ run to run (SRC-145), so reproducibility for audits, evaluation, and debugging must be engineered and verified, not assumed.
+3. **"Deterministic" settings are only approximately deterministic.** Temperature-0 reduces variability, but production systems can still differ run to run (SRC-145, SRC-676), so reproducibility for audits, evaluation, and debugging must be engineered and verified, not assumed.
 4. **This is why evaluation must be statistical.** Passing a test once is not reliability; a probabilistic system has to be measured across many runs (see [Evaluation](evaluation.md), [Failure Modes](failure-modes-ai-systems.md)).
 
 ---
@@ -59,7 +59,7 @@ Give a calculator "2+2" and you get "4" every time. That is deterministic. Ask a
 
 ## Confidence level
 
-**High.** That LLMs are probabilistic next-token samplers is settled and mechanistically understood. The one nuance still being actively engineered is inference-level reproducibility (SRC-145), and recent work shows it is achievable but not the default.
+**High.** That LLMs are probabilistic next-token samplers is settled and mechanistically understood. That "deterministic" settings still vary has been measured in a peer-reviewed workshop paper by researchers at Penn State and Comcast (SRC-676). Its figures are worst cases for a few models from 2024, so measure your own system. The explanation in SRC-145 comes from a company's research blog, which also shows that reproducible inference is achievable but not the default.
 
 ---
 
@@ -81,6 +81,7 @@ Give a calculator "2+2" and you get "4" every time. That is deterministic. Ask a
 | SRC-144 | Holtzman, A. et al. — *The Curious Case of Neural Text Degeneration* (ICLR, 2020) · [link](https://arxiv.org/abs/1904.09751) | Output is sampled from a token distribution; decoding strategy (nucleus/top-p) determines it, the mechanism behind output variability. |
 | SRC-142 | Zhao, W.X. et al. — *A Survey of Large Language Models* (2023) · [link](https://arxiv.org/abs/2303.18223) | The probabilistic next-token foundation of LLMs. |
 | SRC-145 | He, H. / Thinking Machines Lab — *Defeating Nondeterminism in LLM Inference* (2025) · [link](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) | Even temperature-0 inference is often not bitwise-reproducible (batch/kernel effects); reproducibility is achievable but engineered. |
+| SRC-676 | Atil, B.; Aykent, S.; Chittams, A. et al. (Penn State University; Comcast AI Technologies) — *Non-Determinism of "Deterministic" LLM System Settings in Hosted Environments* (Eval4NLP workshop, 2025) · [link](https://aclanthology.org/2025.eval4nlp-1.12/) | Ten repeated runs of five hosted models at supposedly deterministic settings, with accuracy differing by up to 15%. |
 
 ---
 
@@ -95,4 +96,4 @@ Give a calculator "2+2" and you get "4" every time. That is deterministic. Ask a
 
 ---
 
-*Last updated: v1.0 · July 2026*
+*Last updated: v1.1 · December 2026*
