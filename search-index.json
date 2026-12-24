@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 164,
+  "count": 165,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -852,6 +852,7 @@
         "large-language-models",
         "memory-ai-systems",
         "performativity-llms",
+        "persona-drift",
         "sycophancy-llms"
       ],
       "sources": [
@@ -1755,6 +1756,7 @@
         "evaluation",
         "failure-modes-ai-systems",
         "memory-ai-systems",
+        "persona-drift",
         "prompt-chaining",
         "rag",
         "system-prompt"
@@ -3125,24 +3127,30 @@
         "content filtering",
         "constraints",
         "boundaries",
-        "policy enforcement"
+        "policy enforcement",
+        "action guardrails",
+        "tool-call checks",
+        "runtime enforcement"
       ],
       "tags": [
         "Security",
         "Architecture",
         "Safety"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
+        "agent-hooks",
         "audit-trail-ai",
         "compliance-ai-systems",
         "failure-modes-ai-systems",
         "harness-paradigm",
         "human-in-the-loop",
+        "permission-model-ai",
         "prompt-injection",
         "red-teaming",
-        "sandboxing"
+        "sandboxing",
+        "tool-use"
       ],
       "sources": [
         "SRC-001",
@@ -3153,7 +3161,13 @@
         "SRC-264",
         "SRC-382",
         "SRC-383",
-        "SRC-384"
+        "SRC-384",
+        "SRC-596",
+        "SRC-597",
+        "SRC-598",
+        "SRC-599",
+        "SRC-600",
+        "SRC-601"
       ],
       "path": "concepts/guardrails-ai-systems.md"
     },
@@ -4355,6 +4369,7 @@
         "knowledge-base",
         "observability",
         "operational-readiness-ai",
+        "persona-drift",
         "rag"
       ],
       "sources": [
@@ -5115,6 +5130,46 @@
         "SRC-462"
       ],
       "path": "concepts/persistent-synthesis.md"
+    },
+    {
+      "slug": "persona-drift",
+      "term": "Persona Drift",
+      "category": "Reliability & Quality",
+      "essence": "A model sliding away from its usual or assigned character during a conversation, so later replies no longer behave like early ones.",
+      "short": "A model sliding away from its usual or assigned character during a conversation, so later replies no longer behave like early ones",
+      "aliases": [
+        "identity drift",
+        "persona instability",
+        "character drift",
+        "falling out of character",
+        "chatbot personality change",
+        "the assistant axis"
+      ],
+      "tags": [
+        "Model Behavior",
+        "Safety",
+        "Evaluation"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "alignment-ai-systems",
+        "anthropomorphism-ai",
+        "context-compaction",
+        "context-rot",
+        "jailbreak",
+        "model-data-drift",
+        "sycophancy-llms",
+        "system-prompt"
+      ],
+      "sources": [
+        "SRC-602",
+        "SRC-603",
+        "SRC-604",
+        "SRC-605",
+        "SRC-606"
+      ],
+      "path": "concepts/persona-drift.md"
     },
     {
       "slug": "power-seeking",
@@ -6309,6 +6364,7 @@
         "hallucination",
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
+        "persona-drift",
         "prompt-engineering",
         "reward-hacking"
       ],
@@ -6433,6 +6489,7 @@
         "guardrails-ai-systems",
         "harness-paradigm",
         "permission-model-ai",
+        "persona-drift",
         "prompt-engineering",
         "prompt-injection"
       ],

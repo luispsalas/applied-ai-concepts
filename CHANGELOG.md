@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.95 — December 2026
+
+**One new entry and one extended. Count 164 → 165.**
+
+- `persona-drift` — **new**, v1.0, status `emerging`
+- `guardrails-ai-systems` — v1.2 → **v1.3**
+
+**When a chatbot stops sounding like itself.** Persona drift is a model sliding away from its usual or assigned character during a conversation. The entry explains what sets it off, what reduces it, and why it is a different problem from model or data drift, context rot, and goal drift. *Identity drift*, the older name, leads to the same page.
+
+**Checking an agent's action before it runs.** Guardrails now explains the check at the tool call, with fixed rules and evidence checks as its two main forms. It also covers the limits. Blocked agents often fail to finish safely, some violations only show across several runs, and a badly worded refusal can cause a new mistake.
+
+**Links back.** Model/Data Drift, Context Rot, Sycophancy, System Prompt, and Anthropomorphism now link to Persona Drift.
+
 ## v1.94 — December 2026
 
 **One entry corrected. Count stays at 164.**

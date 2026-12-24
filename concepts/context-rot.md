@@ -122,6 +122,7 @@ One caution about the name. Nothing is actually rotting. The model is not forget
 - [System Prompt](system-prompt.md) — instructions whose position matters
 - [AI Agent](ai-agent.md) — the workload whose context grows without bound
 - [Failure Modes (AI Systems)](failure-modes-ai-systems.md) — the family this belongs to
+- [Persona Drift](persona-drift.md) — the other way long conversations go wrong, through a change in character
 
 ---
 

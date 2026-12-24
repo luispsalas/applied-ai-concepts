@@ -91,6 +91,7 @@ Ask a model a question, get an answer, then push back, and it will often fold, e
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — an agreeable system does not reduce the human's duty to check
 - [Alignment (AI Systems)](alignment-ai-systems.md) — sycophancy is a concrete instance of optimizing a proxy (approval) instead of the goal (truth)
 - [Reward Hacking (Specification Gaming)](reward-hacking.md) — the same structural failure: the measurable target diverges from the intended one
+- [Persona Drift](persona-drift.md) — losing the usual character during a conversation, which can appear beside agreement
 
 ---
 
