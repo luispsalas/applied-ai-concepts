@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 1018" width="732" height="1018" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How an entry gets published</title>
+  <desc id="d">Eight steps from finding a source to publishing an entry, showing which are decided by a person, which are done by an AI model and reviewed, and which scripts run. Failed checks and requested changes return to step 4. Shown on its own dark panel so it reads the same under any light or dark setting.</desc>
+  <!-- Script names here are checked against scripts/ by build.py check. -->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6e7681"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f85149"/></marker>
+  </defs>
+  <rect width="732" height="1018" rx="16" fill="#0d1117"/>
+  <rect x="52" y="33" width="14" height="14" rx="3" fill="#d29922" fill-opacity="0.25" stroke="#d29922" stroke-width="1.5"/>
+  <text x="74" y="45" font-size="14" fill="#c9d1d9" font-weight="400">A person decides</text>
+  <rect x="222" y="33" width="14" height="14" rx="3" fill="#9198a1" fill-opacity="0.25" stroke="#9198a1" stroke-width="1.5"/>
+  <text x="244" y="45" font-size="14" fill="#c9d1d9" font-weight="400">AI model works, person reviews</text>
+  <rect x="486" y="33" width="14" height="14" rx="3" fill="#4493f8" fill-opacity="0.25" stroke="#4493f8" stroke-width="1.5"/>
+  <text x="508" y="45" font-size="14" fill="#c9d1d9" font-weight="400">A script runs</text>
+  <rect x="52" y="84" width="352" height="70" rx="10" fill="#9198a1" fill-opacity="0.10" stroke="#9198a1" stroke-width="1.5"/>
+  <text x="70" y="126.0" font-size="22" fill="#9198a1" font-weight="700">1</text>
+  <text x="100" y="114.0" font-size="17" fill="#e6edf3" font-weight="600">Find a source</text>
+  <text x="100" y="136.0" font-size="13" fill="#c9d1d9" font-weight="400">Title, author and date come from the source.</text>
+  <line x1="228.0" y1="154" x2="228.0" y2="175" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="178" width="352" height="70" rx="10" fill="#d29922" fill-opacity="0.10" stroke="#d29922" stroke-width="1.5"/>
+  <text x="70" y="220.0" font-size="22" fill="#d29922" font-weight="700">2</text>
+  <text x="100" y="208.0" font-size="17" fill="#e6edf3" font-weight="600">Decide what to do with it</text>
+  <text x="100" y="230.0" font-size="13" fill="#c9d1d9" font-weight="400">Cite it, hold it for later, or leave it out.</text>
+  <line x1="228.0" y1="248" x2="228.0" y2="269" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="272" width="352" height="70" rx="10" fill="#9198a1" fill-opacity="0.10" stroke="#9198a1" stroke-width="1.5"/>
+  <text x="70" y="314.0" font-size="22" fill="#9198a1" font-weight="700">3</text>
+  <text x="100" y="302.0" font-size="17" fill="#e6edf3" font-weight="600">Test the term</text>
+  <text x="100" y="324.0" font-size="13" fill="#c9d1d9" font-weight="400">Four questions, answered by judgment.</text>
+  <line x1="228.0" y1="342" x2="228.0" y2="363" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="366" width="352" height="70" rx="10" fill="#9198a1" fill-opacity="0.10" stroke="#9198a1" stroke-width="1.5"/>
+  <text x="70" y="408.0" font-size="22" fill="#9198a1" font-weight="700">4</text>
+  <text x="100" y="396.0" font-size="17" fill="#e6edf3" font-weight="600">Write or update the entry</text>
+  <text x="100" y="418.0" font-size="13" fill="#c9d1d9" font-weight="400">Claims cite sources, and gaps are marked.</text>
+  <line x1="228.0" y1="436" x2="228.0" y2="457" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="460" width="352" height="104" rx="10" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-width="1.5"/>
+  <text x="70" y="519.0" font-size="22" fill="#4493f8" font-weight="700">5</text>
+  <text x="100" y="507.0" font-size="17" fill="#e6edf3" font-weight="600">Rebuild the shared files</text>
+  <text x="100" y="529.0" font-size="13" fill="#c9d1d9" font-weight="400">Lists and indexes are generated, never typed.</text>
+  <rect x="440" y="460" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="481" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">export-tracker.py</text>
+  <text x="454" y="499" font-size="13" fill="#c9d1d9" font-weight="400">copies the term list from its sheet</text>
+  <line x1="404" y1="484.5" x2="440" y2="484.5" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="440" y="515" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="536" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">build.py write</text>
+  <text x="454" y="554" font-size="13" fill="#c9d1d9" font-weight="400">rebuilds glossary, register and search</text>
+  <line x1="404" y1="539.5" x2="440" y2="539.5" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <line x1="228.0" y1="564" x2="228.0" y2="585" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="588" width="352" height="104" rx="10" fill="#4493f8" fill-opacity="0.10" stroke="#4493f8" stroke-width="1.5"/>
+  <text x="70" y="647.0" font-size="22" fill="#4493f8" font-weight="700">6</text>
+  <text x="100" y="635.0" font-size="17" fill="#e6edf3" font-weight="600">Run the checks</text>
+  <text x="100" y="657.0" font-size="13" fill="#c9d1d9" font-weight="400">An error sends the entry back to step 4.</text>
+  <rect x="440" y="588" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="609" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">build.py check</text>
+  <text x="454" y="627" font-size="13" fill="#c9d1d9" font-weight="400">must come back clean</text>
+  <line x1="404" y1="612.5" x2="440" y2="612.5" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="440" y="643" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="664" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">citecheck.py</text>
+  <text x="454" y="682" font-size="13" fill="#c9d1d9" font-weight="400">flags an ID used for another document</text>
+  <line x1="404" y1="667.5" x2="440" y2="667.5" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <line x1="228.0" y1="692" x2="228.0" y2="713" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="716" width="352" height="70" rx="10" fill="#d29922" fill-opacity="0.10" stroke="#d29922" stroke-width="1.5"/>
+  <text x="70" y="758.0" font-size="22" fill="#d29922" font-weight="700">7</text>
+  <text x="100" y="746.0" font-size="17" fill="#e6edf3" font-weight="600">Approve</text>
+  <text x="100" y="768.0" font-size="13" fill="#c9d1d9" font-weight="400">Nothing is published without a person’s yes.</text>
+  <line x1="228.0" y1="786" x2="228.0" y2="807" stroke="#6e7681" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="52" y="810" width="352" height="70" rx="10" fill="#9198a1" fill-opacity="0.10" stroke="#9198a1" stroke-width="1.5"/>
+  <text x="70" y="852.0" font-size="22" fill="#9198a1" font-weight="700">8</text>
+  <text x="100" y="840.0" font-size="17" fill="#e6edf3" font-weight="600">Publish</text>
+  <text x="100" y="862.0" font-size="13" fill="#c9d1d9" font-weight="400">Scan for secrets, merge, check the page.</text>
+  <path d="M52,751.0 H26 V401.0 H48" fill="none" stroke="#f85149" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#r)"/>
+  <line x1="52" y1="640.0" x2="26" y2="640.0" stroke="#f85149" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="0" y="0" font-size="13" fill="#ff7b72" font-weight="400" text-anchor="middle" transform="translate(18,520.5) rotate(-90)">needs changes</text>
+  <rect x="52" y="910" width="652" height="84" rx="10" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="70" y="937" font-size="15" fill="#e6edf3" font-weight="600">After publishing, on a schedule</text>
+  <text x="312" y="937" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">maintain.py</text>
+  <text x="70" y="959" font-size="13" fill="#c9d1d9" font-weight="400">Monthly text and source checks, quarterly link checks, vocabulary review twice a year.</text>
+  <text x="70" y="978" font-size="13" fill="#c9d1d9" font-weight="400">It only reports. What it finds goes back to step 4.</text>
+  <!-- scripts and gaps beside steps 1-4, 7 and 8 -->
+  <text x="440" y="123" font-size="13" fill="#9198a1" font-style="italic">No script in this repository</text>
+  <text x="440" y="217" font-size="13" fill="#9198a1" font-style="italic">No script, a judgment</text>
+  <rect x="440" y="282.5" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="303.5" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">build.py report</text>
+  <text x="454" y="321.5" font-size="13" fill="#c9d1d9" font-weight="400">counts mentions of unpublished terms</text>
+  <line x1="404" y1="307" x2="440" y2="307" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="440" y="376.5" width="264" height="49" rx="8" fill="#161b22" stroke="#4493f8" stroke-opacity="0.6"/>
+  <text x="454" y="397.5" font-size="15" fill="#79c0ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">build.py dashes</text>
+  <text x="454" y="415.5" font-size="13" fill="#c9d1d9" font-weight="400">finds em dashes to rewrite</text>
+  <line x1="404" y1="401" x2="440" y2="401" stroke="#4493f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="440" y="755" font-size="13" fill="#9198a1" font-style="italic">No script, a judgment</text>
+  <text x="440" y="849" font-size="13" fill="#9198a1" font-style="italic">Git commands, no script</text>
+</svg>

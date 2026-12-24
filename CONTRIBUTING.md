@@ -97,6 +97,18 @@ This is not yet implemented. When it is, the mechanics will be documented here.
 
 ---
 
+## How an entry gets published
+
+Every entry, new or updated, goes through the same steps. An AI model does much of the reading and drafting, scripts do the repeatable checking, and a person decides what is cited and what is published.
+
+<p align="center">
+  <img src="assets/publishing-pipeline.svg" width="732" alt="Eight steps: 1 find a source, 2 decide what to do with it, 3 test the term by judgment, helped by build.py report, 4 write or update the entry, helped by build.py dashes, 5 rebuild the shared files with export-tracker.py and build.py write, 6 run the checks with build.py check and citecheck.py, 7 a person approves, 8 publish. Failed checks and requested changes return to step 4. After publishing, maintain.py runs on a schedule and only reports.">
+</p>
+
+Step 3 is the [admission test](#term-status--the-admission-test) above. No script can decide whether a term is real, so its four questions are answered by judgment. `build.py report` helps choose which term to look at next, and `build.py check` later confirms that the outcome is recorded the same way everywhere. What each script looks for is described under [Maintenance](#maintenance).
+
+---
+
 ## Entry schema
 
 All entries follow a consistent schema:
@@ -142,6 +154,8 @@ A corpus this size decays in ways that are invisible from inside a single entry.
 
 ### Every publish — automatic, blocking
 `python3 scripts/build.py check` — fails the publish on schema gaps, README key-terms/categories/glossary/count desync, unresolved links, alias collisions, unknown tags, a term status that disagrees with its visible line, an unparseable confidence rating, any disagreement between the tracker export and the entries, a term register that no longer matches the tracker export (run `export-tracker.py` before `build.py write`, or the register is built from the old export), an entry holding more prose em dashes than its allowance in `scripts/dash-baseline.tsv`, and any prose em dash in a note under `notes/`, which has no allowance (see Writing style). **It also fails on a non-Latin script or invisible character anywhere in published content** — entries, notes, README, CONTRIBUTING and the generated glossary. Accented Latin, Greek and symbols are deliberately not flagged; CJK, Cyrillic (the homoglyph risk — U+0430 renders identically to a Latin `a`), Hebrew, Arabic, Devanagari, Thai, Hangul and zero-width characters are. Including the generated register is what catches a stray character that entered through a **sheet cell** rather than a file. `export-tracker.py` sweeps both sheets on every run for the same thing, because a registry cell reaches the repo only by being retyped and nothing else looks at it. Then the numbered steps in the publishing workflow: cross-reference sweep, tracker re-sort.
+
+It also fails if the [publishing diagram](#how-an-entry-gets-published) names a script or mode that does not exist, or leaves out a script that is not on its short list of exceptions.
 
 **Most historical drift checks are gone rather than automated.** Essence, version and count drift used to need their own checks; those fields are now *derived* from entry front-matter, so there is nothing left to drift. Writing a check for them today would be dead code.
 
