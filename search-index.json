@@ -1122,8 +1122,8 @@
         "Data Governance",
         "Regulatory"
       ],
-      "version": "v1.0",
-      "updated": "June 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-governance",
         "black-box",
@@ -1136,7 +1136,10 @@
       "sources": [
         "SRC-001",
         "SRC-121",
-        "SRC-122"
+        "SRC-122",
+        "SRC-300",
+        "SRC-669",
+        "SRC-670"
       ],
       "path": "concepts/bias-ai-systems.md"
     },
@@ -1552,8 +1555,8 @@
         "Data Governance",
         "Evaluation"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-management-system-iso-42001",
@@ -1570,7 +1573,9 @@
         "SRC-001",
         "SRC-129",
         "SRC-169",
-        "SRC-312"
+        "SRC-312",
+        "SRC-497",
+        "SRC-671"
       ],
       "path": "concepts/conformity-assessment-ai.md"
     },
@@ -1862,8 +1867,8 @@
       "tags": [
         "Architecture"
       ],
-      "version": "v1.0",
-      "updated": "July 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "failure-modes-ai-systems",
@@ -1874,7 +1879,9 @@
       ],
       "sources": [
         "SRC-141",
-        "SRC-149"
+        "SRC-149",
+        "SRC-672",
+        "SRC-673"
       ],
       "path": "concepts/context-window.md"
     },
@@ -1898,8 +1905,8 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-incident-reporting",
         "ai-management-system-iso-42001",
@@ -1918,7 +1925,10 @@
       "sources": [
         "SRC-001",
         "SRC-166",
-        "SRC-169"
+        "SRC-169",
+        "SRC-249",
+        "SRC-674",
+        "SRC-675"
       ],
       "path": "concepts/continuous-feedback-improvement.md"
     },
@@ -2404,8 +2414,8 @@
       "tags": [
         "Model Behavior"
       ],
-      "version": "v1.0",
-      "updated": "July 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "evaluation",
         "failure-modes-ai-systems",
@@ -2417,7 +2427,8 @@
       "sources": [
         "SRC-142",
         "SRC-144",
-        "SRC-145"
+        "SRC-145",
+        "SRC-676"
       ],
       "path": "concepts/determinism-vs-probabilism.md"
     },
@@ -4999,8 +5010,8 @@
         "Safety",
         "Model Behavior"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "alignment-ai-systems",
         "bias-ai-systems",
@@ -5018,7 +5029,9 @@
         "SRC-001",
         "SRC-135",
         "SRC-196",
-        "SRC-345"
+        "SRC-345",
+        "SRC-677",
+        "SRC-678"
       ],
       "path": "concepts/overrefusal.md"
     },
@@ -5507,7 +5520,7 @@
       "tags": [
         "Prompting"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
         "context-engineering",
@@ -5521,7 +5534,9 @@
         "SRC-012",
         "SRC-013",
         "SRC-014",
-        "SRC-530"
+        "SRC-530",
+        "SRC-679",
+        "SRC-680"
       ],
       "path": "concepts/prompt-engineering.md"
     },
@@ -6778,7 +6793,7 @@
         "Evaluation",
         "Data Governance"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",

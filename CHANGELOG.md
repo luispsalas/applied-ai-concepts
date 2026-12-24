@@ -1,5 +1,24 @@
 # Changelog
 
+## v2.09 — December 2026
+
+**One correction and seven entries strengthened. Count stays at 167.**
+
+- [Bias (AI Systems)](concepts/bias-ai-systems.md)
+- [Conformity Assessment (AI Systems)](concepts/conformity-assessment-ai.md)
+- [Context Window](concepts/context-window.md)
+- [Continuous Feedback & Improvement](concepts/continuous-feedback-improvement.md)
+- [Determinism vs Probabilism](concepts/determinism-vs-probabilism.md)
+- [Overrefusal](concepts/overrefusal.md)
+- [Prompt Engineering](concepts/prompt-engineering.md)
+- [Third-Party Audit](concepts/third-party-audit.md), corrected
+
+**Correction: who assesses high-risk AI in the EU.** The conformity assessment entry said that providers of all the high-risk systems listed in Annex III could choose between checking their own system and using an outside body. That choice exists only for biometric systems. For the rest of the list, such as hiring, credit and education, the provider checks its own system and the law gives no outside body a role. The third-party audit entry repeated the error, and both are fixed.
+
+**Two popular prompting techniques do less than expected.** In independent tests, giving a model a role did not improve its accuracy on factual questions, and asking for step-by-step reasoning helped mainly with math and logic.
+
+**Some statements are now more modest.** Several claims about what organizations usually get wrong had no study behind them. They are now worded as possibilities, or labeled as this wiki's own reasoning.
+
 ## v2.08 — December 2026
 
 **Three entries strengthened. Count stays at 167.**
