@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.93 — December 2026
+
+**One new entry. Count 163 → 164.**
+
+- `chain-of-thought-monitorability` — **new**, v1.0, status `established`
+
+**Reading the reasoning as a safety check.** Many AI models write out steps before they answer, and a monitor can read them for signs of trouble. The entry explains how well that works, what weakens it, and why it is a different question from whether the reasoning is faithful. It includes the decrease that OpenAI reported for one of its own models in September 2026.
+
+**What neuralese means.** The word has two senses, signals that AI agents invent to talk to each other and reasoning carried as numbers instead of text. The entry gives the origin of each and separates both from text whose real meaning is hidden.
+
+**Links back.** Reasoning Models, Recurrent Depth, Scalable Oversight, and Reward Hacking now link to the new entry.
+
 ## v1.92 — December 2026
 
 **One new entry. Count 162 → 163.**

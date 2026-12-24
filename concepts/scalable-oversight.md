@@ -113,6 +113,7 @@ So the honest summary: using AI to *help you* review is often genuinely useful. 
 - [RLHF (Reinforcement Learning from Human Feedback)](rlhf.md) — what happens when raters can no longer judge the output they are rating
 - [Agency (AI Systems)](agency-ai-systems.md) — oversight that must be exercisable, not merely available
 - [Accountability (AI Systems)](accountability-ai-systems.md) — answerability that does not transfer to an automated reviewer
+- [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — one of the oversight methods in use today, and how it can weaken
 
 ---
 

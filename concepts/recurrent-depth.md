@@ -108,6 +108,7 @@ That is not an argument against the technique. It is faster and cheaper, and tho
 - [Evaluation](evaluation.md) — output-side evidence, which carries more weight when process evidence is gone
 - [Audit Trail (AI)](audit-trail-ai.md) — what can and cannot be recorded about a decision
 - [Frontier AI](frontier-ai.md) — where the reported deployments sit, and where the attribution is unconfirmed
+- [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — what this design may weaken, with a first study finding mixed results by task
 
 ---
 
