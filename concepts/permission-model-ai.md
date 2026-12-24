@@ -90,6 +90,7 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 - [Audit Trail (AI)](audit-trail-ai.md) — the record that makes a permission decision reviewable afterwards
 - [Multi-Agent Systems](multi-agent-systems.md) — each agent is a separate principal needing its own scope
 - [Agency (AI Systems)](agency-ai-systems.md) — the broader question of how much autonomous action is appropriate at all
+- [Agent Identity](agent-identity.md) — how a system knows which agent is asking, and for whom
 
 ---
 

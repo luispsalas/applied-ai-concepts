@@ -129,6 +129,7 @@ That is the real question here, and it is not a technical one. It is: when an ag
 - [Prompt Injection](prompt-injection.md) — why a trusted agent channel is an attack path
 - [Sandboxing](sandboxing.md) — bounding delegated work regardless of where it runs
 - [Audit Trail (AI)](audit-trail-ai.md) — the only evidence of a cross-boundary action you will control
+- [Agent Identity](agent-identity.md) — how agents from different organizations prove who they are
 
 ---
 

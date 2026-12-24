@@ -94,6 +94,7 @@ Three things practitioners need to understand:
 - [Harness Paradigm](harness-paradigm.md) — audit trails are implemented at the harness layer; logging and checkpoint capture are harness design decisions
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — HITL checkpoints are auditable events; the trail must record who reviewed, when, and what decision was made
 - [Compliance (AI Systems)](compliance-ai-systems.md) — audit trails are frequently both a compliance requirement and the primary compliance evidence
+- [Agent Identity](agent-identity.md) — what lets a log name both the agent and the person behind it
 
 ---
 

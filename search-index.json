@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 165,
+  "count": 166,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -66,6 +66,7 @@
       "version": "v1.0",
       "updated": "June 2026",
       "related": [
+        "agent-identity",
         "ai-governance",
         "audit-trail-ai",
         "compliance-ai-systems",
@@ -175,6 +176,51 @@
       "path": "concepts/agent-hooks.md"
     },
     {
+      "slug": "agent-identity",
+      "term": "Agent Identity",
+      "category": "Human Oversight",
+      "essence": "How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using.",
+      "short": "How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using",
+      "aliases": [
+        "agentic identity",
+        "AI agent identity",
+        "non-human identity for agents",
+        "delegated authority",
+        "on-behalf-of access",
+        "agent authentication",
+        "agent credentials",
+        "agentic consent",
+        "consent fatigue"
+      ],
+      "tags": [
+        "Security",
+        "Agents"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "accountability-ai-systems",
+        "agent-interoperability-a2a",
+        "ai-agent",
+        "audit-trail-ai",
+        "human-in-the-loop",
+        "multi-agent-systems",
+        "permission-model-ai",
+        "persona-drift",
+        "prompt-injection"
+      ],
+      "sources": [
+        "SRC-629",
+        "SRC-630",
+        "SRC-631",
+        "SRC-632",
+        "SRC-633",
+        "SRC-634",
+        "SRC-635"
+      ],
+      "path": "concepts/agent-identity.md"
+    },
+    {
       "slug": "agent-interoperability-a2a",
       "term": "Agent Interoperability (A2A)",
       "category": "System Architecture",
@@ -201,6 +247,7 @@
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
+        "agent-identity",
         "agent-skills",
         "ai-agent",
         "audit-trail-ai",
@@ -343,6 +390,7 @@
       "version": "v1.3",
       "updated": "September 2026",
       "related": [
+        "agent-identity",
         "context-engineering",
         "harness-paradigm",
         "human-in-the-loop",
@@ -899,6 +947,7 @@
       "updated": "June 2026",
       "related": [
         "accountability-ai-systems",
+        "agent-identity",
         "black-box",
         "compliance-ai-systems",
         "harness-paradigm",
@@ -3374,6 +3423,7 @@
       "version": "v1.1",
       "updated": "May 2026",
       "related": [
+        "agent-identity",
         "autoresearch",
         "context-engineering",
         "evaluation",
@@ -4466,6 +4516,7 @@
       "version": "v1.5",
       "updated": "December 2026",
       "related": [
+        "agent-identity",
         "agentic-design-patterns",
         "ai-agent",
         "audit-trail-ai",
@@ -5043,6 +5094,7 @@
       "related": [
         "accountability-ai-systems",
         "agency-ai-systems",
+        "agent-identity",
         "ai-agent",
         "audit-trail-ai",
         "guardrails-ai-systems",
@@ -5170,6 +5222,7 @@
       "version": "v1.0",
       "updated": "December 2026",
       "related": [
+        "agent-identity",
         "alignment-ai-systems",
         "anthropomorphism-ai",
         "context-compaction",
