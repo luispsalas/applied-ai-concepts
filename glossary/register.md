@@ -4,7 +4,7 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**217 terms tracked — 165 published, 52 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**218 terms tracked — 165 published, 53 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
@@ -12,7 +12,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | `emerging` | Real and in use, but definitions still vary between sources. | 16 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
-| `covered` | A real term, already covered by another entry — findable there as an alias. | 30 |
+| `covered` | A real term, already covered by another entry — findable there as an alias. | 31 |
 
 ---
 
@@ -28,6 +28,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Agent Skills](../concepts/agent-skills.md) | `established` | yes | RENAMED from "Skill" and published Sep 7 2026, resolving the vendor status — the bare word collided with Alexa Skills and with ordinary English. Cleared the gate ON USAGE rather than on governance: originated at Anthropic, released as an open standard, now implemented by roughly 45 clients including direct competitors (OpenAI Codex, Gemini CLI, GitHub Copilot, VS Code, Mistral, Cursor, Databricks, Snowflake). A different establishment route from A2A, which cleared on foundation governance with thin usage. |
 | [Agentic Design Patterns](../concepts/agentic-design-patterns.md) | `emerging` | yes | RENAMED from "Agentic Design" and published Sep 7 2026 as `emerging`. This row's caution was HALF right: "agentic design" is not a settled discipline, but "agentic design PATTERNS" is real vocabulary with two independent anchor catalogs — Ng's four (The Batch, Mar 2024) and Anthropic's workflow set. They do not match, and no canonical list exists, which is exactly why it ships emerging rather than established. Check 4: Orchestration holds the workflow-versus-agentic distinction but no pattern catalog, so this is a real gap. ⚠️ The oversight-profile table is the wiki's own framing, not a finding — no source organizes patterns by where refusal can occur. |
 | Agentic Pattern | `covered` | **covered by [Agentic Design Patterns](../concepts/agentic-design-patterns.md)** | COVERED by Agentic Design Patterns — decided Sep 7 2026, confirming this row's own caution that the two were likely redundant. That entry's technical definition literally defines this term, and it already carried "agentic patterns" as an alias; the exact singular form was added so it resolves. No separate entry: the reasons for filing the parent `emerging` — Ng's four-pattern catalog and Anthropic's do not match, and no canonical list exists — apply to this row unchanged. Folded by alias, so the term stays findable. |
+| Agentic Resource Discovery | `covered` | **covered by [Agent Interoperability (A2A)](../concepts/agent-interoperability-a2a.md)** | COVERED Dec 23 2026 as an alias of Agent Interoperability (A2A), v1.1. Version 1.0 released Dec 17 2026, authored across several companies, with no neutral host yet. Reconsider an entry of its own if it moves to a foundation or standards body, or if wide independent use can be shown. |
 | [AI Agent](../concepts/ai-agent.md) | `established` | yes |  |
 | [AI Benchmarking](../concepts/ai-benchmarking.md) | `established` | yes |  |
 | [AI Disclosure (Attribution)](../concepts/ai-disclosure-attribution.md) | `established` | yes |  |

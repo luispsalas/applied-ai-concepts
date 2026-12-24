@@ -117,6 +117,7 @@ Worse, researchers showed that the *description* is what an agent uses to decide
 - [Shadow AI](shadow-ai.md) — the path by which unreviewed skills enter an organization
 - [Sandboxing](sandboxing.md) — bounding what a skill's bundled code can reach
 - [Data Provenance & Lineage](data-provenance-lineage.md) — knowing where an installed skill came from
+- [Agent Interoperability (A2A)](agent-interoperability-a2a.md) — registries where skills are listed and searched beside tools and agents
 
 ---
 
