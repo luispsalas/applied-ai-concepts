@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 167,
+  "count": 168,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -670,7 +670,8 @@
         "hallucination",
         "human-in-the-loop",
         "observability",
-        "persistent-synthesis"
+        "persistent-synthesis",
+        "trust-calibration"
       ],
       "sources": [
         "SRC-056",
@@ -1044,6 +1045,7 @@
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
         "sycophancy-llms",
+        "trust-calibration",
         "verification"
       ],
       "sources": [
@@ -1483,7 +1485,8 @@
         "hallucination",
         "human-in-the-loop",
         "rlhf",
-        "sycophancy-llms"
+        "sycophancy-llms",
+        "trust-calibration"
       ],
       "sources": [
         "SRC-010",
@@ -1523,7 +1526,8 @@
         "hallucination",
         "human-in-the-loop",
         "model-data-drift",
-        "sycophancy-llms"
+        "sycophancy-llms",
+        "trust-calibration"
       ],
       "sources": [
         "SRC-010",
@@ -2811,7 +2815,8 @@
         "hallucination",
         "human-responsibility-in-ai-use",
         "observability",
-        "training-data-attribution"
+        "training-data-attribution",
+        "trust-calibration"
       ],
       "sources": [
         "SRC-024",
@@ -3514,7 +3519,8 @@
         "ownership-ai-systems",
         "permission-model-ai",
         "raci",
-        "sycophancy-llms"
+        "sycophancy-llms",
+        "trust-calibration"
       ],
       "sources": [
         "SRC-015",
@@ -3557,6 +3563,7 @@
         "human-responsibility-in-ai-use",
         "prompt-engineering",
         "sycophancy-llms",
+        "trust-calibration",
         "verification"
       ],
       "sources": [
@@ -7074,6 +7081,54 @@
       "path": "concepts/transformers.md"
     },
     {
+      "slug": "trust-calibration",
+      "term": "Trust Calibration",
+      "category": "Human Oversight",
+      "essence": "Trusting an AI system as much as its real abilities deserve, for the task in front of you.",
+      "short": "Trusting an AI system as much as its real abilities deserve, for the task in front of you",
+      "aliases": [
+        "calibrated trust",
+        "appropriate reliance",
+        "appropriate trust",
+        "overtrust",
+        "undertrust",
+        "under-reliance",
+        "algorithm aversion",
+        "misuse and disuse of automation",
+        "how much should I trust AI"
+      ],
+      "tags": [
+        "AI Literacy",
+        "Evaluation"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-literacy",
+        "automation-bias",
+        "concealing-uncertainty",
+        "confidence-vs-accuracy",
+        "explainability-xai",
+        "human-ai-collaboration-model",
+        "human-in-the-loop",
+        "human-llm-communication-skills",
+        "verification"
+      ],
+      "sources": [
+        "SRC-191",
+        "SRC-691",
+        "SRC-692",
+        "SRC-693",
+        "SRC-694",
+        "SRC-695",
+        "SRC-696",
+        "SRC-697",
+        "SRC-698",
+        "SRC-699"
+      ],
+      "path": "concepts/trust-calibration.md"
+    },
+    {
       "slug": "types-of-ai-systems",
       "term": "Types of AI Systems",
       "category": "Foundations",
@@ -7191,6 +7246,7 @@
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
         "llm-as-judge",
+        "trust-calibration",
         "vibe-coding"
       ],
       "sources": [

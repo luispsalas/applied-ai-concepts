@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.11 — December 2026
+
+**One new entry. Count 167 → 168.**
+
+- New: [Trust Calibration](concepts/trust-calibration.md)
+
+**Trust can miss in two directions.** The wiki already explained why people stop checking a system that is usually right. The new entry covers the other error as well, rejecting help that was correct, and shows how to measure both.
+
+**Common remedies often fix only one side.** In recent experiments, changes that reduced over-reliance on language models generally did not help people rely on them at the right times. Explanations made people follow wrong answers more often, while sources they could open helped.
+
 ## v2.10 — December 2026
 
 **One correction and five entries strengthened. Count stays at 167.**

@@ -103,6 +103,7 @@ The third is judgment about when to rely on it at all, meaning which tasks it do
 - [Human–AI Collaboration Model](human-ai-collaboration-model.md) — the organizational counterpart of an individual competency
 - [Curse of Knowledge (AI Context)](curse-of-knowledge-ai-context.md) — the specific mechanism behind the hardest part of this skill
 - [Cognitive Offloading & Deskilling](cognitive-offloading-deskilling.md) — what happens to the competency under sustained reliance
+- [Trust Calibration](trust-calibration.md) — the research behind calibrating trust per task
 
 ---
 

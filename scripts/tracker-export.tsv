@@ -224,3 +224,4 @@ Promptware	no	covered	COVERED Dec 23 2026 as an alias of Prompt Injection. Earli
 Prompt Caching	no	covered	COVERED by Inference v1.2, Dec 24 2026 (WIKI-53), with the privacy side effect of shared caches. Sources SRC-647, 649, 650. Aliases added there.	N/A
 Speculative Decoding	no	covered	COVERED by Inference v1.2, Dec 24 2026 (WIKI-53). Source SRC-648. A serving technique, clearest beside the two phases of inference.	N/A
 Model Routing	no	covered	COVERED by AI Gateway v1.2, Dec 24 2026 (WIKI-53). Sources SRC-652, 653.	N/A
+Trust Calibration	yes	established	DRAFTED v1.0 Dec 24 2026 (trust-calibration, WIKI-57), sources SRC-691 to SRC-699 plus SRC-191. Covers both directions, overtrust and distrust; automation-bias covers only the first. Appropriate reliance is an alias here, though the literature separates trust (attitude) from reliance (behavior).	X

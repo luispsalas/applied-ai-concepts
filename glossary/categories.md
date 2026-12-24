@@ -134,6 +134,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Automated Decision-Making](../concepts/automated-decision-making.md) | When a decision about a person is made without a human in it. It is the one place law already grants an individual the right to object, and the threshold most systems are quietly designed to sit under | ✅ v1.0 |
 | [Chain-of-Thought Monitorability](../concepts/chain-of-thought-monitorability.md) | How well a reader can spot a problem in an AI's behavior from its written reasoning. It is a useful safety check that can weaken as models change | ✅ v1.0 |
 | [Agent Identity](../concepts/agent-identity.md) | How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using | ✅ v1.1 |
+| [Trust Calibration](../concepts/trust-calibration.md) | Trusting an AI system as much as its real abilities deserve, for the task in front of you | ✅ v1.0 |
 
 ### Reliability & Quality
 *Measuring and maintaining what AI systems actually do*

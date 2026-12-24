@@ -98,6 +98,7 @@ When something answers reliably enough, for long enough, people stop checking it
 - [Explainability (XAI)](explainability-xai.md) — grounds give a reviewer something to engage with rather than accept
 - [AI Literacy](ai-literacy.md) — knowing the effect exists is a prerequisite for designing around it
 - [Evaluation (AI Systems)](evaluation.md) — aggregate accuracy conceals the new error classes this introduces
+- [Trust Calibration](trust-calibration.md) — the wider goal, which also covers trusting too little
 
 ---
 
