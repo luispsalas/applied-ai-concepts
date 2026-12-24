@@ -199,7 +199,7 @@
         "Security",
         "Agents"
       ],
-      "version": "v1.0",
+      "version": "v1.1",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
@@ -219,7 +219,9 @@
         "SRC-632",
         "SRC-633",
         "SRC-634",
-        "SRC-635"
+        "SRC-635",
+        "SRC-689",
+        "SRC-690"
       ],
       "path": "concepts/agent-identity.md"
     },
@@ -2334,8 +2336,8 @@
       "tags": [
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "May 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "hallucination",
@@ -2348,7 +2350,9 @@
       "sources": [
         "SRC-025",
         "SRC-051",
-        "SRC-052"
+        "SRC-052",
+        "SRC-308",
+        "SRC-688"
       ],
       "path": "concepts/data-quality.md"
     },
@@ -3015,8 +3019,8 @@
         "Evaluation",
         "Safety"
       ],
-      "version": "v1.0",
-      "updated": "October 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "audit-trail-ai",
         "automation-bias",
@@ -3031,7 +3035,9 @@
         "SRC-426",
         "SRC-427",
         "SRC-428",
-        "SRC-429"
+        "SRC-429",
+        "SRC-681",
+        "SRC-682"
       ],
       "path": "concepts/formal-verification.md"
     },
@@ -3188,8 +3194,8 @@
         "Data Governance",
         "Evaluation"
       ],
-      "version": "v1.0",
-      "updated": "May 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "context-engineering",
         "hallucination",
@@ -3201,7 +3207,10 @@
       "sources": [
         "SRC-020",
         "SRC-028",
-        "SRC-066"
+        "SRC-066",
+        "SRC-685",
+        "SRC-686",
+        "SRC-687"
       ],
       "path": "concepts/grounding.md"
     },
@@ -3314,7 +3323,7 @@
         "Architecture",
         "Agents"
       ],
-      "version": "v1.7",
+      "version": "v1.8",
       "updated": "December 2026",
       "related": [
         "ai-agent",
@@ -3340,7 +3349,9 @@
         "SRC-494",
         "SRC-495",
         "SRC-496",
-        "SRC-522"
+        "SRC-522",
+        "SRC-683",
+        "SRC-684"
       ],
       "path": "concepts/harness-paradigm.md"
     },

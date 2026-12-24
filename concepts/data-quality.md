@@ -34,6 +34,8 @@ In AI systems, data quality operates as a constraint at multiple layers:
 
 Poor data quality does not merely degrade output quality in proportion. It can introduce systematic errors and biases that are invisible to downstream users, because the model presents outputs with the same fluency regardless of the quality of the underlying data.
 
+**Two peer-reviewed studies support this.** Mohammed et al. (2025) damaged ten datasets in six controlled ways and measured 19 common machine learning algorithms. The harm depended on which kind of quality was damaged, on the algorithm and on the dataset, so no single quality score predicts the effect. Sambasivan et al. (2021) interviewed AI practitioners working in high-stakes fields such as health. Of those, 92% had experienced *data cascades*, in which an early data problem causes harm later, far from its origin and hard to trace.
+
 ---
 
 ## Plain-language version
@@ -79,7 +81,7 @@ Three implications:
 
 ## Confidence level
 
-**High.** Data quality as a discipline has a stable, canonical framework (DAMA-DMBOK defines the authoritative quality dimensions) with extensive literature and practitioner adoption. Its application as an upstream constraint on AI system reliability is well-understood and increasingly documented in responsible AI and MLOps literature.
+**High on the concept, medium on its effect in language-model systems.** DAMA-DMBOK, a reference from a professional association, sets out widely used quality dimensions, and other frameworks divide them differently. That poor data harms AI systems is supported by an experiment and an interview study, both peer-reviewed. The experiment used tables of data and standard algorithms. The 92% describes the practitioners interviewed and is not a rate for the industry. For knowledge bases and prompts, this entry relies on practitioner accounts.
 
 ---
 
@@ -100,6 +102,8 @@ Three implications:
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-025 | DAMA International — *DAMA-DMBOK: Data Management Body of Knowledge* (2nd ed., 2017) · [link](https://www.dama.org/cpages/body-of-knowledge) | Canonical framework for data quality dimensions and data management practice. Authoritative definitions for accuracy, completeness, consistency, timeliness, validity, and uniqueness as the standard quality dimension set. Industry reference for data governance roles and responsibilities. |
+| SRC-688 | Mohammed, S.; Budach, L.; Feuerpfeil, M. et al. — *The effects of data quality on machine learning performance on tabular data* (Information Systems 132, 102549, 2025) · [link](https://doi.org/10.1016/j.is.2025.102549) | Six quality dimensions tested one by one on 19 algorithms, with effects that differ by dimension, algorithm and dataset. Peer-reviewed. ⚠️ Tables of data, not language models. |
+| SRC-308 | Sambasivan, Nithya; Kapania, Shivani; Highfill, Hannah; Akrong, Diana; Paritosh, Praveen; Aroyo, Lora M. (Google Research) — *"Everyone wants to do the model work, not the data work": Data Cascades in High-Stakes AI* (CHI, 2021) · [link](https://doi.org/10.1145/3411764.3445518) | Data problems that surface late and far from their cause, reported by 92% of the practitioners interviewed. |
 | SRC-051 | Perrone, Paolo — *How DoorDash Built Their RAG System* (The AI Engineer, 2026) · [link](https://theaiengineer.substack.com/p/how-doordash-built-their-rag-system) | Data quality as a continuous, upstream constraint on system behavior: production RAG used layered verification and a simulation flywheel to keep retrieved-content quality high over time, treating quality governance as an ongoing responsibility, not a pre-deployment gate. |
 | SRC-052 | Karunakaran Ponon, Nidhin (Towards Data Science) — *How to Build an Efficient Knowledge Base for AI Models* (2026) · [link](https://towardsdatascience.com/how-to-build-an-efficient-knowledge-base-for-ai-models/) | "Garbage in, garbage out" extended to knowledge bases and context inputs: chunking, metadata, and access design determine downstream answer quality, and poor input quality propagates directly into model and RAG behavior. |
 
@@ -116,4 +120,4 @@ Three implications:
 
 ---
 
-*Last updated: v1.0 · May 2026*
+*Last updated: v1.1 · December 2026*

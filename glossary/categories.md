@@ -66,7 +66,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 
 | Concept | One-line essence | Status |
 |---|---|---|
-| [Harness Paradigm](../concepts/harness-paradigm.md) | Intelligence and control are separate layers, and governance lives in the harness | ✅ v1.7 |
+| [Harness Paradigm](../concepts/harness-paradigm.md) | Intelligence and control are separate layers, and governance lives in the harness | ✅ v1.8 |
 | [AI Agent](../concepts/ai-agent.md) | A language model that doesn't just respond. It plans, acts, and iterates across multiple steps | ✅ v1.3 |
 | [Tool Use](../concepts/tool-use.md) | How an AI model acts on the world rather than just describing it, by calling external functions, APIs, and data sources | ✅ v1.3 |
 | [Multi-Agent Systems](../concepts/multi-agent-systems.md) | Multiple AI agents with different roles working together on a task, with coordination and division of labor instead of one model doing everything | ✅ v1.5 |
@@ -96,11 +96,11 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | Concept | One-line essence | Status |
 |---|---|---|
 | [Persistent Synthesis](../concepts/persistent-synthesis.md) | Knowledge compounds when contradictions are resolved, not accumulated | ✅ v1.3 |
-| [Data Quality](../concepts/data-quality.md) | The fitness of data for its intended use, and the upstream constraint on every AI system built on it | ✅ v1.0 |
+| [Data Quality](../concepts/data-quality.md) | The fitness of data for its intended use, and the upstream constraint on every AI system built on it | ✅ v1.1 |
 | [Data Provenance / Lineage](../concepts/data-provenance-lineage.md) | Where the data came from and what has happened to it since. It is the record that answers "can we actually use this?" | ✅ v1.2 |
 | [Training Data](../concepts/training-data.md) | What the model learned from, which is where its knowledge, gaps, blind spots and biases all come from, and which is rarely disclosed | ✅ v1.0 |
 | [Copyright & AI Output](../concepts/copyright-ai-output.md) | Who owns what a model makes, and whether training was lawful. These are two questions, one with a US answer and one genuinely open | ✅ v1.0 |
-| [Grounding](../concepts/grounding.md) | Anchoring model outputs to specific, verifiable sources, reducing hallucination by giving the model something real to reason from | ✅ v1.0 |
+| [Grounding](../concepts/grounding.md) | Anchoring model outputs to specific, verifiable sources, reducing hallucination by giving the model something real to reason from | ✅ v1.1 |
 | [Knowledge Base](../concepts/knowledge-base.md) | The collection of documents an AI can look up when answering. The quality of the library determines the quality of the answers | ✅ v1.1 |
 | [Memory (AI Systems)](../concepts/memory-ai-systems.md) | How an AI remembers, covering what it keeps in a conversation, what carries over to future sessions, and what it reuses as learned skill | ✅ v1.1 |
 | [Domain](../concepts/domain.md) | The specific field the AI is working in. What counts as a "good" or "wrong" answer depends entirely on the domain | ✅ v1.0 |
@@ -133,7 +133,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Moral Crumple Zone](../concepts/moral-crumple-zone.md) | The human operator who absorbs blame when an automated system fails, protecting the system's integrity at the nearest person's expense, exactly as a car's crumple zone absorbs a crash | ✅ v1.0 |
 | [Automated Decision-Making](../concepts/automated-decision-making.md) | When a decision about a person is made without a human in it. It is the one place law already grants an individual the right to object, and the threshold most systems are quietly designed to sit under | ✅ v1.0 |
 | [Chain-of-Thought Monitorability](../concepts/chain-of-thought-monitorability.md) | How well a reader can spot a problem in an AI's behavior from its written reasoning. It is a useful safety check that can weaken as models change | ✅ v1.0 |
-| [Agent Identity](../concepts/agent-identity.md) | How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using | ✅ v1.0 |
+| [Agent Identity](../concepts/agent-identity.md) | How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using | ✅ v1.1 |
 
 ### Reliability & Quality
 *Measuring and maintaining what AI systems actually do*
@@ -162,7 +162,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Checkpointing](../concepts/checkpointing.md) | Saving state at known-good points so a long run can be resumed or undone, and the boundary where undo stops working, which is wherever the system already touched the world | ✅ v1.0 |
 | [Inter-Rater Reliability](../concepts/inter-rater-reliability.md) | How much independent raters actually agree. It is the ceiling on what any evaluation built on their judgments can demonstrate, and almost never published beside the score it caps | ✅ v1.0 |
 | [Overrefusal](../concepts/overrefusal.md) | A model refusing work that was perfectly safe. It is the failure safety measures cause rather than prevent, and the one almost nobody puts a number on | ✅ v1.1 |
-| [Formal Verification](../concepts/formal-verification.md) | Proving a claim with software that checks every logical step. The result is as trustworthy as the statement that was proved and the checker that checked it | ✅ v1.0 |
+| [Formal Verification](../concepts/formal-verification.md) | Proving a claim with software that checks every logical step. The result is as trustworthy as the statement that was proved and the checker that checked it | ✅ v1.1 |
 | [Perplexity (LLMs)](../concepts/perplexity-llms.md) | How surprised a language model is by a text. It measures predictability, not truth or quality, and it sits behind some AI-text detectors and jailbreak filters | ✅ v1.0 |
 | [Persona Drift](../concepts/persona-drift.md) | A model sliding away from its usual or assigned character during a conversation, so later replies no longer behave like early ones | ✅ v1.0 |
 

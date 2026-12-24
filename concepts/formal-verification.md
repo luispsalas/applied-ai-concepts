@@ -22,6 +22,10 @@ A formal proof is a proof checked all the way down to the foundations of mathema
 
 **How it works in practice.** A person, or now an AI system, writes the statement of a theorem in the assistant's language, then writes instructions, called tactics, that build the proof step by step. The finished proof is *"checked for correctness by Lean's trusted kernel"*, a small core program whose only job is to confirm that every step follows. Large shared libraries make this practical; Lean's Mathlib held more than 80,000 definitions and 160,000 theorems in early 2025.
 
+**AI systems now write such proofs.** Google DeepMind's AlphaProof (*Nature*, 2025) learned to find proofs in Lean by trial and error, with the checker confirming each success. At the 2024 International Mathematical Olympiad it solved three of the five problems outside geometry. Combined with a second system for geometry, the score was equivalent to a silver medal, after several days of computing.
+
+**The same method is used on software.** There the statement being proved describes what a program must do. Fonseca et al. (EuroSys, 2017) tested three distributed systems that had been formally verified and found 16 bugs. None was in the protocols at the core of the proofs, which the authors read as evidence that verification works. The bugs came from the surroundings: wrong assumptions about unverified code, gaps in the specification and faults in the verification tools.
+
 **Why it matters for AI.** A kernel check does not care who or what wrote the proof. That makes formal verification one of the few ways to accept an AI system's mathematical output without trusting the AI, and it has become central as models produce more mathematics. Turning an ordinary paper into a formal proof with AI, called autoformalization, became practical in 2026 according to Thomas Hales, a leading figure in the field.
 
 **What a formal proof guarantees is narrower than it looks.** Three gaps remain, and each has a documented 2026 case.
@@ -42,6 +46,8 @@ Formal verification means having a computer check a proof completely, one tiny l
 
 It is very strong, and it has three limits. The computer checks that the proof proves the statement it was given, so a person still has to confirm the statement says what they meant. The checker is itself software, and in 2026 several bugs in a popular one let false "proofs" through. They were found with the help of AI and fixed. And some proofs lean on calculations done outside the checker, which are only as reliable as the code that ran them.
 
+The same is true of software. When researchers tested three verified systems, they found 16 bugs. None was in the core design that had been proved. All were in what surrounded it.
+
 So "formally verified" is a strong claim, but you still need to know what exactly was verified and by what.
 
 ---
@@ -51,7 +57,7 @@ So "formally verified" is a strong claim, but you still need to know what exactl
 1. **The kernel checks the proof, not the meaning.** A correct proof of the wrong statement is still a correct proof.
 2. **Statement fidelity needs a human.** Someone has to confirm the theorem and its definitions say what was intended, and that check is usually far smaller than checking the proof.
 3. **The checker is software and can have bugs.** In 2026, kernel bugs let false proofs through until they were fixed; independent kernels caught them.
-4. **Ask what was inside the kernel.** Computations run outside the checker are not verified by it.
+4. **Ask what was inside the check.** Computations run outside the checker are not verified by it. In verified software, the bugs found were in the assumptions around the proof.
 5. **It suits AI-generated proofs well**, because the check does not depend on trusting the author. The project behind Lean treats AI-generated proofs as potentially malicious for exactly that reason.
 6. **Verified is not the same as new or credited.** Whether a result is correct and whether it was already known are different questions.
 
@@ -66,6 +72,7 @@ So "formally verified" is a strong claim, but you still need to know what exactl
 - No human review of the formal statement and its definitions, so a proof of the wrong claim is accepted
 - A single checker trusted absolutely, with no independent recheck for high-stakes results
 - Computations run outside the proof kernel presented as part of the verified result
+- Verified software deployed with no testing of the unverified code and settings around it
 - AI-generated proofs accepted because they pass the checker, without the extra checks the checker's maintainers recommend for adversarial proofs
 - Correctness taken to settle novelty or credit
 
@@ -84,7 +91,7 @@ So "formally verified" is a strong claim, but you still need to know what exactl
 
 ## Confidence level
 
-**High on the method and its limits.** How proof assistants work is documented by leading practitioners in the Notices of the American Mathematical Society, and the three limits described here are each stated by experts in the field. The 2026 soundness bugs are described from the Lean project's own postmortems, which are first-party accounts. **Less settled: how far autoformalization reaches**, which is moving quickly, and what share of AI-produced mathematics is ever formally checked, which no source cited here measures. The stopping point of the bug hunt, an AI reporting it found nothing more, is not evidence that no bugs remain.
+**High on the method and its limits.** How proof assistants work is documented by leading practitioners in the Notices of the American Mathematical Society, and the three limits described here are each stated by experts in the field. The limit on what lies outside the proof has also been measured, in a peer-reviewed study of verified software. It covered three research prototypes in 2017, so its count says nothing about how common such bugs are. The 2026 soundness bugs are described from the Lean project's own postmortems, which are first-party accounts. **Less settled: how far autoformalization reaches**, which is moving quickly, and what share of AI-produced mathematics is ever formally checked, which no source cited here measures. The stopping point of the bug hunt, an AI reporting it found nothing more, is not evidence that no bugs remain.
 
 ---
 
@@ -104,6 +111,8 @@ So "formally verified" is a strong claim, but you still need to know what exactl
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-427 | Avigad, J.; Commelin, J.; Macbeth, H.; Topaz, A. — *Anatomy of a Formal Proof* (Notices of the American Mathematical Society 72(2), 2025) · [link](https://doi.org/10.1090/noti3114) | How a proof assistant works: tactics, the quoted trusted-kernel check, Mathlib's size in early 2025, and the lineage from Automath and Mizar to Lean. |
+| SRC-681 | Fonseca, P.; Zhang, K.; Wang, X.; Krishnamurthy, A. (University of Washington) — *An Empirical Study on the Correctness of Formally Verified Distributed Systems* (EuroSys, pp. 328–343, 2017) · [link](https://doi.org/10.1145/3064176.3064183) | Sixteen bugs in three verified systems, all from assumptions around the proof and none in the verified protocols. Peer-reviewed. ⚠️ Research prototypes. |
+| SRC-682 | Hubert, T.; Mehta, R.; Sartran, L. et al. (Google DeepMind) — *Olympiad-level formal mathematical reasoning with reinforcement learning* (Nature 651, pp. 607–613, 2025) · [link](https://doi.org/10.1038/s41586-025-09833-y) | AlphaProof, an AI system trained to write proofs that Lean checks. Peer-reviewed and vendor-authored. Abstract read. |
 | SRC-424 | Hales, Thomas — *What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI* (guest post on Terence Tao's blog, October 9, 2026) · [link](https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/) | The quoted kernel-and-human-audit rule, the definition of a soundness bug, the 2026 bugs from an expert's view, autoformalization becoming practical, and the limits of cross-checking. ⚠️ A blog post; cited as the author's stated view. |
 | SRC-426 | de Moura, Leonardo (Lean FRO) — *Postmortem for Kernel Soundness Bug #14576* (August 2026) · [link](https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/) | The quoted Collatz case, the other bugs found with OpenAI's help, that all were caught by an independent kernel, and that they were only reachable through metaprogramming. ⚠️ First-party account. |
 | SRC-425 | de Moura, Leonardo (Lean FRO) — *Postmortem for the Kernel Soundness Bug Hunt* (August 24, 2026) · [link](https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/) | The bug hunt with OpenAI's internal models and its quoted stopping point, the quoted treatment of AI-generated proofs as potentially malicious, and the plan to ship several independent kernels. ⚠️ First-party account. |
@@ -123,4 +132,4 @@ So "formally verified" is a strong claim, but you still need to know what exactl
 
 ---
 
-*Last updated: v1.0 · October 2026*
+*Last updated: v1.1 · December 2026*
