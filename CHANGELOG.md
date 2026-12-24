@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.02 — December 2026
+
+**One new entry. Count 165 → 166.**
+
+- `agent-identity` — **new**, v1.0, status `emerging`
+
+**Which agent did this, and for whom.** An agent that uses a person's login leaves a record naming the wrong actor. The entry explains the difference between impersonating a person and acting with delegated authority, what gets harder when agents hand work to each other, and why frequent approval requests stop protecting anyone. It also says what identity cannot do, since a verified agent can still go past its limits.
+
+**A phrase with two meanings.** Some researchers use *agent identity* for an agent staying in character. The entry sends those readers to Persona Drift.
+
+**Links back.** Permission Model, AI Agent, Audit Trail, Accountability, Multi-Agent Systems, Agent Interoperability, Human-in-the-Loop and Persona Drift now link to Agent Identity.
+
 ## v2.01 — December 2026
 
 **One entry extended. Count stays at 165.**

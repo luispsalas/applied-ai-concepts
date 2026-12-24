@@ -132,6 +132,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Moral Crumple Zone](../concepts/moral-crumple-zone.md) | The human operator who absorbs blame when an automated system fails, protecting the system's integrity at the nearest person's expense, exactly as a car's crumple zone absorbs a crash | ✅ v1.0 |
 | [Automated Decision-Making](../concepts/automated-decision-making.md) | When a decision about a person is made without a human in it. It is the one place law already grants an individual the right to object, and the threshold most systems are quietly designed to sit under | ✅ v1.0 |
 | [Chain-of-Thought Monitorability](../concepts/chain-of-thought-monitorability.md) | How well a reader can spot a problem in an AI's behavior from its written reasoning. It is a useful safety check that can weaken as models change | ✅ v1.0 |
+| [Agent Identity](../concepts/agent-identity.md) | How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using | ✅ v1.0 |
 
 ### Reliability & Quality
 *Measuring and maintaining what AI systems actually do*

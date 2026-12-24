@@ -84,6 +84,7 @@ Agents represent a qualitative shift in what AI systems do, from generating text
 - [Retrieval-Augmented Generation (RAG)](rag.md) — agents frequently incorporate RAG as a tool-use step, retrieving context dynamically during execution
 - [Multi-Agent Systems](multi-agent-systems.md) — architectures in which multiple agents coordinate, delegate, and check each other's outputs; extends the single-agent permission and oversight challenges
 - [Tool Use](tool-use.md) — the mechanism by which agents interact with external systems; requires explicit contract definition and permission scoping
+- [Agent Identity](agent-identity.md) — why an agent should act under its own name and not its user's
 
 ---
 

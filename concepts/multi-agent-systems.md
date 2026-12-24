@@ -97,6 +97,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - [Tool Use](tool-use.md) — agents coordinate by acting, and they act through tools
 - [Orchestration (AI Systems)](orchestration-ai-systems.md) — the general coordination problem of which multi-agent is one instance
 - [Agentic Design Patterns](agentic-design-patterns.md) — named arrangements for the roles and handoffs a team can also learn for itself
+- [Agent Identity](agent-identity.md) — how authority should shrink as work passes between agents
 
 ---
 

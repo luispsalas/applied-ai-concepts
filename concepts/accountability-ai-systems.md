@@ -92,6 +92,7 @@ Accountability is the governance concept that most often fails silently. Three t
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — the principle that accountability cannot transfer to the system itself; someone human remains answerable
 - [AI Governance](ai-governance.md) — the framework within which accountability structures are defined, assigned, and enforced
 - [Observability (AI Systems)](observability.md) — the technical precondition for accountability: the forum must be able to question, which requires evidence
+- [Agent Identity](agent-identity.md) — tracing an agent's action back to the person who delegated it
 
 ---
 

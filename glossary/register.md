@@ -4,12 +4,12 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**219 terms tracked — 165 published, 54 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**220 terms tracked — 166 published, 54 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
 | `established` | Recognized term of art, in independent use. | 149 |
-| `emerging` | Real and in use, but definitions still vary between sources. | 16 |
+| `emerging` | Real and in use, but definitions still vary between sources. | 17 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
 | `covered` | A real term, already covered by another entry — findable there as an alias. | 32 |
@@ -23,6 +23,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | [Accountability (AI Systems)](../concepts/accountability-ai-systems.md) | `established` | yes |  |
 | [Agency (AI Systems)](../concepts/agency-ai-systems.md) | `established` | yes |  |
 | [Agent Hooks](../concepts/agent-hooks.md) | `established` | yes | RENAMED from "Hook" and published Sep 7 2026, resolving the vendor status. Every major agent runtime has independently converged on the pattern — Claude Code, OpenAI Codex CLI, LangChain/LangGraph, Google ADK, AutoGen, Semantic Kernel — so it is convergent, not proprietary. The entry's contribution is the distinction most documentation buries: can the hook BLOCK, or only observe? |
+| [Agent Identity](../concepts/agent-identity.md) | `emerging` | yes | DRAFTED v1.0 Dec 23 2026 (agent-identity, WIKI-50), sources SRC-629 to SRC-635. Second meaning (an agent staying in character) belongs to persona-drift. No final standard yet: re-check when NIST publishes its project description and when draft-ietf-wimse-aims expires (2027-03-19). |
 | [Agent Interoperability (A2A)](../concepts/agent-interoperability-a2a.md) | `established` | yes |  |
 | Agent Memory | `covered` | **covered by [Memory (AI Systems)](../concepts/memory-ai-systems.md)** | COVERED by Memory (AI Systems) — decided Sep 7 2026 under admission check 4. A real established term, but that entry already is this one: it uses the in-trial / cross-trial distinction, covers externalized file-system state and agent memory-loss failure, and cites the agent-memory survey (SRC-137) as its source. A separate entry would be a near-duplicate. Resolved by alias rather than a split, so the term stays findable: agent memory, cross-session memory and what does the agent remember all resolve there. The register derives the pointer from that alias, so retargeting the alias moves the pointer. |
 | [Agent Skills](../concepts/agent-skills.md) | `established` | yes | RENAMED from "Skill" and published Sep 7 2026, resolving the vendor status — the bare word collided with Alexa Skills and with ordinary English. Cleared the gate ON USAGE rather than on governance: originated at Anthropic, released as an open standard, now implemented by roughly 45 clients including direct competitors (OpenAI Codex, Gemini CLI, GitHub Copilot, VS Code, Mistral, Cursor, Databricks, Snowflake). A different establishment route from A2A, which cleared on foundation governance with thin usage. |

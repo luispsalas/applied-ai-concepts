@@ -110,6 +110,7 @@ The simplest remedy is to start a new conversation, because the slide belongs to
 - [Alignment (AI Systems)](alignment-ai-systems.md) — the training that sets the default character in the first place
 - [Anthropomorphism (AI)](anthropomorphism-ai.md) — why a change of tone is easily read as a real personality
 - [Jailbreak](jailbreak.md) — moving a model out of its role on purpose, where drift happens without intent
+- [Agent Identity](agent-identity.md) — the security sense of agent identity, often confused with staying in character
 
 ---
 
