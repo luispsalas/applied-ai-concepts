@@ -92,7 +92,7 @@ The search data is also published as [`search-index.json`](search-index.json) fo
 
 ## Contribute
 
-Missing a concept, spotted an error, or have a source that closes a `⚠️ Source needed` gap? Open an issue labeled `new-term`, `correction`, `source` or `discussion`. Disagreement is welcome. Every change is reviewed by a person, and every new claim needs a source. → [CONTRIBUTING.md](CONTRIBUTING.md)
+Missing a concept, spotted an error, or have a source that closes a `⚠️ Source needed` gap? Open an issue labeled `new-term`, `correction`, `source` or `discussion`. Disagreement is welcome. Every change is approved by a person, and every new claim needs a source. → [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ---
 
@@ -101,10 +101,10 @@ Missing a concept, spotted an error, or have a source that closes a `⚠️ Sour
 Made by a human working with AI models, and declared stage by stage (conception, structure, production, curation, verification) rather than with a single "AI-generated" label.
 
 <a href="https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html">
-  <img src="assets/authorship-meter.png" width="460" alt="Authorship Meter for applied-ai-concepts: Co-created — 45% human, 55% AI, LLM-assisted, assessed September 2 2026. Click for the interactive version with the per-stage breakdown.">
+  <img src="assets/authorship-meter.png" width="460" alt="Authorship Meter for applied-ai-concepts: Co-created, 40% human and 60% AI, LLM-assisted, assessed December 24 2026. Click for the interactive version with the per-stage breakdown.">
 </a>
 
-→ **[View the interactive declaration](https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html)**, assessed with the [Authorship Meter](https://github.com/luispsalas/authorship-meter) format and re-assessed at each minor release.
+→ **[View the interactive declaration](https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html)**, assessed with the [Authorship Meter](https://github.com/luispsalas/authorship-meter) format. It is re-assessed when the way the wiki is made changes materially.
 
 ---
 
