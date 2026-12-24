@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.00 — December 2026
+
+**Five entries revised. Count stays at 165.**
+
+- `prompt-injection` — v1.1 → **v1.2**
+- `sandboxing` — v1.2 → **v1.3**
+- `data-leakage-ai-systems`, `jailbreak`, `red-teaming` — v1.0 → **v1.1**
+
+**A newer edition, and what its ranking means.** These entries cited the 2025 OWASP list of LLM application risks and now use the 2026 edition. Prompt injection is still first, but OWASP reports that it would leave the top ten if only recorded incidents counted. The entry now says that the ranking rests mainly on practitioner judgment and should not be read as a measure of how often attacks happen.
+
+**A definition people disagree on.** `jailbreak` now notes that OWASP treats jailbreaking as one kind of prompt injection, while this wiki keeps the two apart.
+
+*The number follows v1.99 and does not mark a larger change than usual.*
+
 ## v1.99 — December 2026
 
 **Thirteen entries revised. Count stays at 165.**

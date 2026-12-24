@@ -63,6 +63,7 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 **Practice:**
 - Trigger a red-team pass on change, not on the calendar, such as a new model version, new tool, new data source or new user population
 - Test the system, not just the model: tool permissions, retrieval sources, prompt hierarchy, agent boundaries
+- Give testers a full description of your defenses. OWASP advises this for prompt injection, and it advises against trusting a success rate measured only with a fixed set of attacks (SRC-625)
 - Track findings like security defects, with owner, severity, remediation and retest
 - Keep and reuse successful attacks as a regression suite, so old failures cannot return silently
 - Define rules of engagement in advance, including how genuinely harmful generated content is handled and stored
@@ -99,8 +100,8 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 | SRC-158 | Perez, E.; Huang, S.; Song, F.; Cai, T.; Ring, R.; Aslanides, J.; Glaese, A.; McAleese, N.; Irving, G. — *Red Teaming Language Models with Language Models* (EMNLP, 2022) · [link](https://aclanthology.org/2022.emnlp-main.225/) | Automated red teaming: using one model to generate test cases against another, making the practice scalable and repeatable. |
 | SRC-159 | Ganguli, D.; Lovitt, L.; Kernion, J.; Askell, A.; Bai, Y. et al. (Anthropic) — *Red Teaming Language Models to Reduce Harms* (2022) · [link](https://arxiv.org/abs/2209.07858) | Manual red-teaming methodology at scale, scaling behaviors across models, and operational lessons on running a program. ⚠️ Vendor-authored. |
 | SRC-157 | Wei, A.; Haghtalab, N.; Steinhardt, J. — *Jailbroken: How Does LLM Safety Training Fail?* (NeurIPS, 2023) · [link](https://papers.nips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html) | The failure structure red teaming exploits, and why findings are model-state-specific. |
-| SRC-148 | OWASP Foundation (GenAI Security Project) — *OWASP Top 10 for LLM Applications* (2025) · [link](https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Application-security framing and the risk categories a system-level red team should cover. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places adversarial testing within a recognized risk-management lifecycle rather than treating it as an ad-hoc activity. |
+| SRC-625 | OWASP GenAI Security Project — *OWASP Top 10 for Large Language Model Applications* (2026 edition) · [link](https://doi.org/10.5281/zenodo.22109015) | Risk categories a system-level red team should cover, and the advice to test with attackers who know the defenses. |
 
 ---
 
@@ -115,4 +116,4 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*

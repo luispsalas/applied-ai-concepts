@@ -27,6 +27,8 @@ Peer-reviewed analysis identifies two structural reasons safety training fails, 
 
 The distinction from [prompt injection](prompt-injection.md) matters and is often blurred. Jailbreaking targets the **model's safety behavior**, and the attacker is typically the user. Prompt injection targets the **application's instruction hierarchy**, smuggling instructions through content the model consumes, and the attacker is typically a third party. A jailbreak makes a model say something; an injection makes an application do something. They co-occur but call for different defenses.
 
+**Not everyone draws the line here.** OWASP's 2026 list treats jailbreaking as one kind of prompt injection, the kind whose goal is to make the model break its safety rules (SRC-625). Check which meaning a report or a vendor uses before comparing its figures with another's.
+
 Because the mechanism is behavioral, there is no patch that closes the category. Safety training raises the cost of an attack; it does not establish a boundary.
 
 ---
@@ -94,8 +96,8 @@ A jailbreak is talking a model into something it was trained to refuse, using a 
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-157 | Wei, A.; Haghtalab, N.; Steinhardt, J. (UC Berkeley) — *Jailbroken: How Does LLM Safety Training Fail?* (NeurIPS, 2023) · [link](https://papers.nips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html) | The two structural failure modes (competing objectives and mismatched generalization) and evidence they defeat frontier models. |
-| SRC-148 | OWASP Foundation (GenAI Security Project) — *OWASP Top 10 for LLM Applications* (2025) · [link](https://owasp.org/www-project-top-10-for-large-language-model-applications/) | Industry-standard framing of model-behavior attacks and layered mitigation in application security terms. |
 | SRC-060 | He, Yifeng et al. (UC Davis) — *Security of AI Agents* (2024) · [link](https://arxiv.org/abs/2406.08689) | Why agent capability determines the consequence of a safety bypass; separates agent security from model security. |
+| SRC-625 | OWASP GenAI Security Project — *OWASP Top 10 for Large Language Model Applications* (2026 edition) · [link](https://doi.org/10.5281/zenodo.22109015) | Classes jailbreaking as a subset of prompt injection, a different line from the one this entry draws. |
 
 ---
 
@@ -110,4 +112,4 @@ A jailbreak is talking a model into something it was trained to refuse, using a 
 
 ---
 
-*Last updated: v1.0 · August 2026*
+*Last updated: v1.1 · December 2026*
