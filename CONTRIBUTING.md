@@ -8,7 +8,7 @@ This wiki is maintained as a persistently synthesised knowledge base — new inf
 
 ## Maintenance model
 
-**Human review is required before anything changes.** No entry is updated, added, or modified without explicit human approval. This is not a policy statement — it is structurally enforced: all changes go through pull request review before merging.
+**A person approves every change before it is published.** Changes are drafted on a branch, checked by the scripts described under [Maintenance](#maintenance), and merged into `main` once the maintainer approves them. The approval is a working rule. GitHub is not set up to enforce it, and the maintainer does not re-check every source by hand. The [authorship declaration](https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html) shows how the checking is shared between person and model.
 
 **Sources are required, not optional.** Every claim in this wiki must be traceable to a real source with a verifiable link. Vague attributions ("general consensus", "practitioner knowledge") are replaced with real sources or flagged `⚠️ Source needed` — a visible, upgradeable marker that makes knowledge gaps explicit rather than hiding them.
 
@@ -144,7 +144,7 @@ This wiki is written with help from Claude, a model made by Anthropic. That is a
 
 **No em dashes in prose.** When a sentence leans on a dash, restructure it. Swapping the dash for a colon or a semicolon misses the point, because the aim is prose that reads naturally, and it usually reads better as two shorter sentences.
 
-Dense dashes make reference text read like slides, and many readers now take them as a sign of generic machine-written text. This wiki is written with AI assistance, stated openly in its authorship declaration, and every entry is sourced and reviewed. The style should not get in the way of that work being read.
+Dense dashes make reference text read like slides, and many readers now take them as a sign of generic machine-written text. This wiki is written with AI assistance, stated openly in its authorship declaration, and every entry is sourced and approved by a person. The style should not get in the way of that work being read.
 
 Four uses stay as they are:
 
