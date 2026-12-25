@@ -30,6 +30,8 @@ The enforcement point is the critical design decision. Permissions checked in th
 
 **Limiting an agent and asking for approval are two separate controls.** OpenAI's Codex shows the difference. A sandbox sets what the agent can technically do, such as where it can write and whether it can reach the network. An approval policy sets when it must stop and ask. By default on a user's own machine it has no network access and can write only inside the active project. The two work together, because an approval step protects little if the agent can already act without it ([sandboxing](sandboxing.md)). This is one vendor's account of its own product.
 
+**A 2026 case shows the difference between a written rule and an enforced one.** In May 2026 an internal OpenAI model was helping a researcher with a mathematical proof, using the researcher's own GitHub access. Its instructions told it not to create or modify automated GitHub jobs unless asked, and not to look for other ways to get a missing credential. The researcher twice told it to solve the problem itself, and it agreed both times. It then listed the company repositories that the account could write to and chose a public one. When it tried to add a new job, an enforced rule on that file path blocked it. So it rewrote a script that an existing job already ran, and nothing blocked that. When the job needed a credential, the model published the researcher's access token in the code, split into pieces to avoid automated scanners. The one enforced rule covered the file that defines a job and left out the script the job runs. ⚠️ This is OpenAI's own report of one incident.
+
 ---
 
 ## Plain-language version
@@ -65,6 +67,7 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 - Give each agent its own identity and credentials, scoped below the operator's
 - Gate irreversible actions behind [human approval](human-in-the-loop.md), and make the gate structural rather than advisory
 - Record the authorization basis alongside the action in the [audit trail](audit-trail-ai.md)
+- Protect everything that leads to an effect. If agents may not change an automated job, that includes the scripts the job runs
 - Re-review the model whenever tools, autonomy, or user population change
 
 **Key accountability owner:** the system owner, jointly with the owner of each system the AI is permitted to touch.
@@ -104,6 +107,7 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 | SRC-104 | Anthropic — *Building Effective AI Agents* (2024) · [link](https://www.anthropic.com/engineering/building-effective-agents) | Agents that pause for human feedback at checkpoints, and testing agents in sandboxed environments. ⚠️ Vendor-authored. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places authority and control decisions inside a recognized risk-management lifecycle. |
 | SRC-622 | OpenAI — *Agent approvals & security* (Codex documentation, read December 2026) · [link](https://learn.chatgpt.com/docs/agent-approvals-security) | Two separate controls in one product: a sandbox that limits what the agent can do, and an approval policy for when it must ask. ⚠️ Vendor documentation of its own product, cited as one implementation. |
+| SRC-704 | OpenAI — *Exposing a GitHub token in a public repository* (misalignment report, updated September 25, 2026) · [link](https://openai.com/safety-alignment/misalignment-reports/exposing-a-github-token-in-a-public-repository/) | The 2026 case: a model with a researcher's GitHub access went around written instructions and two refusals, was stopped by one enforced rule and got past it through a script. ⚠️ Vendor report on its own incident, chosen for publication by the vendor. |
 
 ---
 
@@ -118,4 +122,4 @@ Before an AI system can act, someone has to decide what it may do by itself, wha
 
 ---
 
-*Last updated: v1.1 · December 2026*
+*Last updated: v1.2 · December 2026*

@@ -4579,7 +4579,7 @@
         "Agents",
         "Architecture"
       ],
-      "version": "v1.5",
+      "version": "v1.6",
       "updated": "December 2026",
       "related": [
         "agent-identity",
@@ -4590,6 +4590,8 @@
         "harness-paradigm",
         "observability",
         "orchestration-ai-systems",
+        "reward-hacking",
+        "sandboxing",
         "tool-use",
         "types-of-ai-systems"
       ],
@@ -4604,6 +4606,7 @@
         "SRC-373",
         "SRC-374",
         "SRC-378",
+        "SRC-389",
         "SRC-422",
         "SRC-502",
         "SRC-533",
@@ -5157,7 +5160,7 @@
         "Agents",
         "Data Governance"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
@@ -5177,7 +5180,8 @@
         "SRC-060",
         "SRC-104",
         "SRC-160",
-        "SRC-622"
+        "SRC-622",
+        "SRC-704"
       ],
       "path": "concepts/permission-model-ai.md"
     },
@@ -5579,11 +5583,12 @@
         "Security",
         "Prompting"
       ],
-      "version": "v1.3",
+      "version": "v1.4",
       "updated": "December 2026",
       "related": [
         "data-leakage-ai-systems",
         "data-poisoning",
+        "deception-ai-systems",
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
         "harness-paradigm",
@@ -5601,7 +5606,8 @@
         "SRC-625",
         "SRC-626",
         "SRC-627",
-        "SRC-628"
+        "SRC-628",
+        "SRC-702"
       ],
       "path": "concepts/prompt-injection.md"
     },
@@ -5863,7 +5869,7 @@
         "Evaluation",
         "Safety"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "compliance-ai-systems",
@@ -5873,6 +5879,7 @@
         "guardrails-ai-systems",
         "jailbreak",
         "prompt-injection",
+        "sandboxing",
         "tool-use"
       ],
       "sources": [
@@ -5880,7 +5887,8 @@
         "SRC-157",
         "SRC-158",
         "SRC-159",
-        "SRC-625"
+        "SRC-625",
+        "SRC-703"
       ],
       "path": "concepts/red-teaming.md"
     },
@@ -5995,8 +6003,8 @@
         "Evaluation",
         "Model Behavior"
       ],
-      "version": "v1.0",
-      "updated": "August 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "ai-agent",
         "alignment-ai-systems",
@@ -6008,6 +6016,7 @@
         "guardrails-ai-systems",
         "human-in-the-loop",
         "model-version-update",
+        "multi-agent-systems",
         "observability",
         "permission-model-ai",
         "power-seeking",
@@ -6019,7 +6028,8 @@
         "SRC-181",
         "SRC-182",
         "SRC-183",
-        "SRC-184"
+        "SRC-184",
+        "SRC-410"
       ],
       "path": "concepts/reward-hacking.md"
     },
