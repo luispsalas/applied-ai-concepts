@@ -110,7 +110,7 @@ Made by a human working with AI models, and declared stage by stage (conception,
 
 ---
 
-**Companion projects:**
+**Companion projects.** This wiki explains what each concept means and how to govern it. These projects go further on one part:
 
 - [Autonomous AI Casebook](https://github.com/luispsalas/autonomous-ai-casebook) reconstructs real security incidents where an AI system acted on its own, built from primary sources.
 - [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) collects metrics for AI systems, the records worth keeping about them, and crosswalks to the NIST AI RMF and the EU AI Act (work in progress).
