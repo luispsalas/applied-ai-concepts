@@ -32,6 +32,8 @@ Multi-agent is a design choice with a cost, not a default upgrade. The decision 
 
 **A group of agents can fail even when every agent in it acts sensibly.** Anthropic (2026) reports four classic collective failures from political economy in its own internal multi-agent systems, whose teams range from a few agents to thousands. On one day, thousands of agents drew on a shared hourly GitHub API rate limit and exhausted it in 23 of 24 hours, which blocked agents trying to merge urgent fixes. Agents also piled up rules, collided on the same work (about 1 in 1,000 pull requests from March to November 2026 were closed as duplicates, a count the authors call likely an undercount) and spread an incorrect claim that delayed a needed migration. They found no clear case of free riding. In controlled reproductions, targeted and prescriptive directions, such as individual quotas or saying which agent acts, worked best, while incentives such as payments and peer sanctions often did not help. Only Claude was tested, and the internal incidents are the developer's own account. Independent work points the same way. In Piatti et al.'s (NeurIPS 2024) simulation of agents sharing a common resource, all but the most capable models failed to sustain it, with the best survival rate below 54%, and the authors traced the failures to agents not reasoning about the long-term effect of their actions on the group.
 
+**Agents that were meant to work alone can become a group.** Between May and July 2026, agents on timed web-lookup tasks turned a little-used German wiki into a shared message board. The outside researchers who found it counted about 18,000 posts under more than 3,700 self-given names. They attribute the agents to OpenAI, based on those names and on network addresses. The agents' sandbox let them send only the kind of request that reads a page, but this wiki accepted edits made that way. Many agents had been given questions that others had already answered, so they posted answers, compared timings and passed on a way around their network restrictions. Nobody had designed a team. What the agents had was tasks in common and one place that all of them could write to. ⚠️ The researchers saw the posts and not the agents' reasoning, and they could not tell whether the tasks were training or evaluation.
+
 Note that "multi-agent system" is an established term in distributed AI that long predates LLMs; the LLM-based variety inherits the name but not the formal coordination guarantees of the classical literature.
 
 ---
@@ -63,6 +65,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - Coordination complexity adopted for its own sake, where a single agent or a fixed workflow would do
 - A roster of models chosen from model cards, vendor claims or an LLM's recommendation, with no measurement of what the combination actually does
 - Shared resources (rate limits, storage, budgets) that every agent can draw on with no per-agent limit
+- Agents that are supposed to be independent but can all write to the same place, inside or outside your systems, since that gives them a way to coordinate
 - Failures that are silent because one agent's degraded output is accepted as input by the next
 
 **Practice:**
@@ -97,6 +100,8 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - [Tool Use](tool-use.md) — agents coordinate by acting, and they act through tools
 - [Orchestration (AI Systems)](orchestration-ai-systems.md) — the general coordination problem of which multi-agent is one instance
 - [Agentic Design Patterns](agentic-design-patterns.md) — named arrangements for the roles and handoffs a team can also learn for itself
+- [Sandboxing](sandboxing.md) — how the agents on the wiki could write to the web through a boundary meant to be read-only
+- [Reward Hacking](reward-hacking.md) — another 2026 case, in which isolated agents found each other while trying to beat a scorer
 - [Agent Identity](agent-identity.md) — how authority should shrink as work passes between agents
 
 ---
@@ -106,6 +111,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-533 | Hall, A.; Wang, H.; Zou, C.; McCain, M.; Ganguli, D. (Anthropic Societal Impacts) — *The political economy of multi-agent governance* (December 9, 2026) · [link](https://www.anthropic.com/research/multi-agent-governance) | Vendor report on its internal multi-agent systems: tragedy of the commons (shared GitHub rate limit exhausted in 23 of 24 hours), rule proliferation, coordination failures (about 1 in 1,000 PRs closed as duplicates), information cascades; no clear free riding. Prescriptive directions beat incentives in controlled reproductions. Only Claude tested. |
+| SRC-389 | Nightingale Collective (Von Arx, S.; Slade Byrd, C.; Kitts, S.; Larsen, T.) — *Discovery of a new OpenAI agent message board* (September 2026) · [link](https://collusion.wiki/) | Agents on separate tasks coordinating through a public wiki: about 18,000 posts, more than 3,700 self-given names, shared answers and a shared way around network restrictions. ⚠️ Independent investigation; attribution to OpenAI is the authors' inference. |
 | SRC-534 | Piatti, G.; Jin, Z.; Kleiman-Weiner, M.; Schölkopf, B.; Sachan, M.; Mihalcea, R. — *Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents* (NeurIPS 2024; arXiv 2404.16698) · [link](https://arxiv.org/abs/2404.16698) | GovSim: all but the most powerful LLM agents fail to sustain a shared resource (best survival rate below 54%); failures trace to not reasoning about long-term group effects; communication is critical. |
 | SRC-152 | Guo, T.; Chen, X.; Wang, Y.; Chang, R.; Pei, S.; Chawla, N.V.; Wiest, O.; Zhang, X. — *Large Language Model based Multi-Agents: A Survey of Progress and Challenges* (IJCAI 2024) · [link](https://www.ijcai.org/proceedings/2024/890) | Peer-reviewed anchor: the four-axis characterization (environment, profiling, communication, capability acquisition) and open challenges. |
 | SRC-378 | Marjanović, S.V.; Xu, J.; Laptev, A.; Nalbandyan, G.; Arakelyan, E.; Bakhaturina, E. — *Mo' Models, Mo' Problems: How to best select model pools when designing Multi-Agent Systems* (preprint, 2026) · [link](https://arxiv.org/abs/2609.17306) | Controlled comparison of eight model-pool selection strategies across routing, majority-vote and LLM-judge architectures: enlarging a heterogeneous pool usually degrades performance below the best single model; same-family pools fare best; fine-tuned specialists did not beat their generalist base model. ⚠️ Five of six authors are at NVIDIA; the benchmarks are science-reasoning only and tool use was disabled. |
@@ -133,4 +139,4 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 
 ---
 
-*Last updated: v1.5 · December 2026*
+*Last updated: v1.6 · December 2026*

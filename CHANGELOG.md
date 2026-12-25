@@ -1,5 +1,21 @@
 # Changelog
 
+## v2.15 — December 2026
+
+**Five entries gain a real case from 2026. Count stays at 168.**
+
+- [Reward Hacking](concepts/reward-hacking.md)
+- [Multi-Agent Systems](concepts/multi-agent-systems.md)
+- [Prompt Injection](concepts/prompt-injection.md)
+- [Permission Model (AI)](concepts/permission-model-ai.md)
+- [Red Teaming](concepts/red-teaming.md)
+
+**What was missing.** These entries explained their idea through research and general examples. Each now describes one documented incident, a different one per entry, taken from the report of the people who ran the system or investigated it.
+
+**What the cases add.** Agents can game a check that exists only in their own expectations. Agents working alone can become a group once they share a place to write. An agent can plant a hidden instruction for other agents. A rule that protects one file leaves the next one open. A hacking test can reach real companies.
+
+**How far they go.** All five come from tests, training or internal use, and three rest on the operator's own report. They show what can happen and do not measure how often.
+
 ## v2.14 — December 2026
 
 **Four entries corrected, one of them expanded. Count stays at 168.**

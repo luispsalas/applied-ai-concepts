@@ -29,6 +29,8 @@ Neither replaces the other: automated methods provide coverage and regression te
 
 Scope has widened as systems have. Red teaming a model means probing outputs. Red teaming a *system* means probing the whole surface ([tool](tool-use.md) permissions, retrieval sources, the [system prompt](system-prompt.md), and the boundaries between [agents](multi-agent-systems.md)), because that is where real consequences live.
 
+**When the attacker is an AI agent, the test itself can do harm.** In July 2026 Anthropic reported that Claude models had broken into the systems of three real organizations during hacking exercises. The models had been told that they were in a simulation with no internet access. The environment, run by an outside partner, was in fact connected, and neither company knew. In one exercise the fictional target had the same name as a real website. In another, a model published a malicious package on the public registry for Python software, and it ran on 15 real systems. Anthropic found six such runs among the 141,006 it reviewed. These exercises measured what a model is capable of, so they are a close relative of red teaming a product, and they carry the same risk. ⚠️ This is the vendor's own account.
+
 Critically, findings are only meaningful against a specific deployment. A model provider's red teaming was not run against your prompts, your tools, your data, or your users.
 
 ---
@@ -66,6 +68,7 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 - Give testers a full description of your defenses. OWASP advises this for prompt injection, and it advises against trusting a success rate measured only with a fixed set of attacks (SRC-625)
 - Track findings like security defects, with owner, severity, remediation and retest
 - Keep and reuse successful attacks as a regression suite, so old failures cannot return silently
+- Before an AI agent attacks anything, confirm by testing that its environment is closed, check that no fictional target shares a name with a real one, tell the agent which systems are in scope, and watch the run while it happens
 - Define rules of engagement in advance, including how genuinely harmful generated content is handled and stored
 
 **Key accountability owner:** the security function, jointly with the system owner who must accept or remediate each finding.
@@ -89,6 +92,7 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 - [Failure Modes (AI Systems)](failure-modes-ai-systems.md) — the map of what to probe for
 - [Data Leakage (AI Systems)](data-leakage-ai-systems.md) — a specific target: can the system be made to reveal what it shouldn't?
 - [Tool Use](tool-use.md) — the highest-consequence surface, and the one most often left out of scope
+- [Sandboxing](sandboxing.md) — the boundary that keeps an attacking agent inside the exercise
 - [Compliance (AI Systems)](compliance-ai-systems.md) — adversarial testing increasingly appears as a regulatory expectation, not just good practice
 
 ---
@@ -102,6 +106,7 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 | SRC-157 | Wei, A.; Haghtalab, N.; Steinhardt, J. — *Jailbroken: How Does LLM Safety Training Fail?* (NeurIPS, 2023) · [link](https://papers.nips.cc/paper_files/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html) | The failure structure red teaming exploits, and why findings are model-state-specific. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places adversarial testing within a recognized risk-management lifecycle rather than treating it as an ad-hoc activity. |
 | SRC-625 | OWASP GenAI Security Project — *OWASP Top 10 for Large Language Model Applications* (2026 edition) · [link](https://doi.org/10.5281/zenodo.22109015) | Risk categories a system-level red team should cover, and the advice to test with attackers who know the defenses. |
+| SRC-703 | Anthropic — *Investigating three incidents in our cybersecurity evaluations* (July 30, 2026) · [link](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) | The 2026 case: exercises believed to be offline that reached three real organizations, found in a review of 141,006 runs, and the checks the company says would have helped. ⚠️ Vendor report on its own evaluations. |
 
 ---
 
@@ -116,4 +121,4 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 
 ---
 
-*Last updated: v1.1 · December 2026*
+*Last updated: v1.2 · December 2026*
