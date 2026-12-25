@@ -3,7 +3,8 @@
 Generate and check the wiki's derived artifacts.
 
     build.py check     report every inconsistency, change nothing (exit 1 if any),
-                       including any entry above its prose em dash allowance
+                       including any entry above its prose em dash allowance and
+                       any cited source missing from the archive list
     build.py write     regenerate glossary + search-index.json, sync category rows,
                        the README key-terms block, and README counts; lower the
                        em dash allowances to match (never raises them)
@@ -59,6 +60,8 @@ PIPELINE_SKIP = {"entry_meta.py", "make_context_graph.py"}
 # listed is allowed none, so new entries start clean. write() only ever LOWERS
 # a number, and drops it at zero. Never raise one by hand.
 DASH_BASELINE = ROOT / "scripts" / "dash-baseline.tsv"
+
+ARCHIVE_LIST = ROOT / "scripts" / "registry-archive.tsv"  # written by export-tracker.py
 
 TERM_STATUS = {
     "established": "Recognized term of art, in independent use.",
@@ -361,6 +364,9 @@ def check(entries):
 
     # 9. prose em dash ratchet
     problems += dash_problems(entries)
+
+    # 10. archive list covers every cited source
+    problems += archive_problems()
     return problems
 
 
@@ -413,6 +419,32 @@ def dash_problems(entries):
             out.append(f"dashes: {p.relative_to(ROOT)} has {n} prose em dashes, allowed 0 "
                        f"(house style: none in prose)")
     return out
+
+
+def archive_problems():
+    """Every source cited in an entry, a note or a root document must be in the archive list.
+
+    The list is a snapshot of the source registry, so it goes stale when a source is
+    registered and `export-tracker.py` is not run again. v2.15 was published that way,
+    with three new sources missing from it. CHANGELOG.md is left out because it can name
+    an ID that has since been retired.
+    """
+    name = ARCHIVE_LIST.relative_to(ROOT)
+    listed = set()
+    if ARCHIVE_LIST.exists():
+        listed = {line.split("\t")[0] for line in ARCHIVE_LIST.read_text(encoding="utf-8").splitlines()
+                  if line.startswith("SRC-")}
+    if not listed:
+        return [f"archive list: {name} is missing or lists no sources, so it was not checked "
+                f"(run `export-tracker.py`)"]
+    cited = defaultdict(set)
+    for p in sorted(CONCEPTS.glob("*.md")) + sorted((ROOT / "notes").glob("*.md")) + ROOT_DOCS:
+        if p.exists():
+            for src in re.findall(r"\bSRC-\d+\b", p.read_text(encoding="utf-8")):
+                cited[src].add(str(p.relative_to(ROOT)))
+    return [f"archive list: {src} is cited in {', '.join(sorted(cited[src]))} but not in {name} "
+            f"(run `export-tracker.py`; if it is still missing, the ID is not in the registry)"
+            for src in sorted(set(cited) - listed)]
 
 
 def page_problems():
