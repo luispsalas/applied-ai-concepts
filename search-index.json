@@ -619,7 +619,7 @@
         "Regulatory",
         "Safety"
       ],
-      "version": "v1.4",
+      "version": "v1.5",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
@@ -639,10 +639,12 @@
         "SRC-163",
         "SRC-164",
         "SRC-264",
-        "SRC-265",
         "SRC-379",
+        "SRC-388",
+        "SRC-416",
         "SRC-497",
-        "SRC-612"
+        "SRC-612",
+        "SRC-700"
       ],
       "path": "concepts/ai-incident-reporting.md"
     },
@@ -2378,7 +2380,7 @@
         "Model Behavior",
         "Ethics"
       ],
-      "version": "v1.3",
+      "version": "v1.4",
       "updated": "December 2026",
       "related": [
         "alignment-ai-systems",
@@ -2402,7 +2404,8 @@
         "SRC-264",
         "SRC-265",
         "SRC-379",
-        "SRC-528"
+        "SRC-528",
+        "SRC-701"
       ],
       "path": "concepts/deception-ai-systems.md"
     },
@@ -6090,7 +6093,7 @@
         "Security",
         "Architecture"
       ],
-      "version": "v1.3",
+      "version": "v1.4",
       "updated": "December 2026",
       "related": [
         "ai-agent",
@@ -7324,8 +7327,8 @@
         "Ethics",
         "Safety"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "ai-governance",
