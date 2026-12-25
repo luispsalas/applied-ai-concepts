@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.14 — December 2026
+
+**Four entries corrected, one of them expanded. Count stays at 168.**
+
+- [AI Incident (Reporting)](concepts/ai-incident-reporting.md), corrected and expanded
+- [Sandboxing](concepts/sandboxing.md), corrected
+- [Deception (AI Systems)](concepts/deception-ai-systems.md), corrected
+- [Whistleblowing](concepts/whistleblowing.md), corrected
+
+**Correction: who investigated the UK test incident.** Three entries called the UK AI Security Institute an independent regulator. It is a government body, and it was reporting on an evaluation it had run itself.
+
+**Correction: two cases had been merged.** The entries mixed the institute's incident with three others that Anthropic disclosed a few days earlier. In the first, internet access was given on purpose. In the others, a partner had left it open by mistake.
+
+**Incident reporting now has a real breach.** The entry's examples were all close calls. It now covers the July 2026 intrusion at Hugging Face, which the affected company found before the operator did, and US guidance on whom to tell. It also explains why "incident" and "hazard" mean different things to policy and security teams.
+
 ## v2.13 — December 2026
 
 **No new entries. Count stays at 168.**
