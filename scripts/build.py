@@ -162,16 +162,17 @@ def check(entries):
         elif int(m.group(2)) != want:
             problems.append(f"readme: prose {what} says {m.group(2)}, corpus has {want} (run `build.py write`)")
 
-    # 0b. the badge alt text states the assessment date; the PNG is a snapshot of a
-    #     live reading, so a re-issued declaration leaves both silently stale.
-    decl = ROOT.parent / "authorship-meter" / "declarations" / "applied-ai-concepts.json"
-    if decl.exists():
-        import json, datetime
-        d = json.loads(decl.read_text())
-        want = datetime.date.fromisoformat(d["assessed_at"]).strftime("%B %-d %Y")
-        if f"assessed {want}" not in rtext:
-            problems.append(f"readme: badge alt text does not state the declaration's "
-                            f"assessed date ({want})")
+    # 0b. the README shows the hosted badge, which follows the declaration. A copy saved
+    #     here, or a reading typed into the alt text, would go stale without notice.
+    badge = re.search(r'<img src="([^"]*authorship-meter[^"]*)"[^>]*alt="([^"]*)"', rtext)
+    if not badge:
+        problems.append("readme: authorship badge not found")
+    else:
+        if badge.group(1) != ("https://luispsalas.github.io/authorship-meter/declarations/"
+                              "applied-ai-concepts.svg"):
+            problems.append("readme: authorship badge is not the hosted image")
+        if re.search(r"\d+%|assessed", badge.group(2)):
+            problems.append("readme: badge alt text states a reading or date, which will go stale")
 
     # 0c. tracker export vs repo. The register is published from the export, so a stale
     #     export becomes a false public claim -- the old hand-maintained list had drifted
