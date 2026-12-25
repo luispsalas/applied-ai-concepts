@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.16 — December 2026
+
+**One entry expanded. Count stays at 168.**
+
+- [AI Incident (Reporting)](concepts/ai-incident-reporting.md)
+
+**Two more legal duties to report.** The entry covered only the EU rule for high-risk systems. It now also covers the EU rule for the largest AI models and California's law, and shows that a serious incident can fall outside a reporting law.
+
 ## v2.15 — December 2026
 
 **Five entries gain a real case from 2026. Count stays at 168.**
