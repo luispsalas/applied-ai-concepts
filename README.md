@@ -103,7 +103,7 @@ Missing a concept, spotted an error, or have a source that closes a `⚠️ Sour
 Made by a human working with AI models, and declared stage by stage (conception, structure, production, curation, verification) rather than with a single "AI-generated" label.
 
 <a href="https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html">
-  <img src="assets/authorship-meter.png" width="460" alt="Authorship Meter for applied-ai-concepts: Co-created, 40% human and 60% AI, LLM-assisted, assessed December 24 2026. Click for the interactive version with the per-stage breakdown.">
+  <img src="https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.svg" width="460" alt="Current Authorship Meter reading for applied-ai-concepts. Click for the interactive version with the per-stage breakdown.">
 </a>
 
 → **[View the interactive declaration](https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html)**, assessed with the [Authorship Meter](https://github.com/luispsalas/authorship-meter) format. It is re-assessed when the way the wiki is made changes materially.
