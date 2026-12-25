@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.13 — December 2026
+
+**No new entries. Count stays at 168.**
+
+- [Governance & Observability Notes](notes/governance-and-observability.md)
+
+**Eleven signals now point to a full specification.** The signal table has a new column with the ID of the matching metric or record in the AI Observability Toolkit. The other 34 rows have no counterpart there yet, and the table shows that.
+
+**Metrics and records are told apart.** Some signals yield a number, while others are a log or a register that has to exist and be kept. The note now explains the difference, since the two are specified in different ways.
+
 ## v2.12 — December 2026
 
 **One new document. No new entries. Count stays at 168.**

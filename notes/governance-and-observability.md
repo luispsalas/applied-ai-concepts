@@ -13,7 +13,7 @@ This note is for the other direction: **the patterns that only appear when you l
 
 Three things justify a separate document: the **cross-cutting patterns** below, the **[observability signal table](#observability-signals)** (no single entry carries one), and the **[accountability checklist](#accountability-checklist)**, which is meant to be worked through rather than read.
 
-**Two companion toolkits go further than this note can.** The signal table here is a starting set; the [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) holds a metric catalog and a crosswalk to the [NIST AI RMF](../concepts/nist-ai-rmf.md) that shows where the framework asks for evidence no metric provides. The [AI Enablement Toolkit](https://github.com/luispsalas/ai-enablement-toolkit) holds templates for acting on the checklist (see below). Both are works in progress and list what is available today.
+**Two companion toolkits go further than this note can.** The signal table here is a starting set; the [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) holds a metric catalog, descriptions of the records worth keeping, and [crosswalks](https://github.com/luispsalas/ai-observability-toolkit/tree/main/crosswalk) that map both to the [NIST AI RMF](../concepts/nist-ai-rmf.md) and the EU AI Act and show where those texts ask for evidence no metric provides. A third crosswalk covers NIST's Generative AI Profile. The [AI Enablement Toolkit](https://github.com/luispsalas/ai-enablement-toolkit) holds templates for acting on the checklist (see below). Both are works in progress and list what is available today.
 
 **It is deliberately not a digest of the entries.** At the corpus's current size, restating each one's governance notes here would produce a worse copy of something already written and immediately stale. Where a point belongs to one concept, it stays in that concept.
 
@@ -280,55 +280,60 @@ Cross-cutting questions to ask before deploying or operating any AI system cover
 
 **What to measure so the patterns above do not stay invisible.** Each signal below is something a team can record or count, and each one tells you whether a control from one of the six themes is actually working. Few organizations need all of them. Pick the rows that match the risks of the system in front of you, give each one an owner, and decide in advance what reading would trigger a review. The Category column names the theme each signal comes from, so the table can be read whole or one theme at a time.
 
-**Related signals share a row here, with their parts named in brackets.** Each part is worth recording separately in practice. Specifying a signal properly takes more than a line: how to calculate it, a healthy range, the common pitfalls. The companion [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) specifies metrics that way, mapped to the [NIST AI RMF](../concepts/nist-ai-rmf.md), and is the place for the detailed versions.
+**Related signals share a row here, with their parts named in brackets.** Each part is worth recording separately in practice. Specifying a signal properly takes more than a line, and the companion [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) is the place for the detailed versions. It separates two kinds:
 
-| Category | Signal | What it tells you |
-|---|---|---|
-| Verification | Ground truth comparison rate | How often AI outputs are checked against verified sources |
-| Verification | Human review coverage | % of outputs that passed through a HITL step |
-| Verification | Review reversal rate | % of reviewed outputs changed or rejected by human reviewers |
-| Verification | Time-in-review | How long reviewers are spending, a proxy for whether review is genuine or rubber-stamp |
-| Verification | Hallucination incident log | Tracked instances of factual errors that reached downstream use |
-| Verification | Output distribution drift | Change in output characteristics over time, which signals when re-evaluation is needed |
-| Verification | Evaluation criteria ownership | Whether each AI system has a named evaluation owner with documented criteria |
-| Verification | Reference provenance | Whether each quality figure records who produced its reference and how far they agreed |
-| Verification | Error rates by type | False positives and false negatives reported separately, with the threshold that produced them |
-| Context & Knowledge | Version logs (context, knowledge base) | Which context, and which version of the knowledge base, was active for a given session, output or retrieval |
-| Context & Knowledge | Knowledge freshness (entry age, stale entries, corpus age) | How much of the knowledge base and retrieval corpus is past its review date or simply old, a proxy for stale grounding risk |
-| Context & Knowledge | Retrieval coverage | Whether retrieved context is actually relevant to the query |
-| Context & Knowledge | Context access log | Who or what injected content into the model's context window |
-| Context & Knowledge | Citation verification rate | % of cited outputs spot-checked against their stated sources |
-| Context & Knowledge | Quality by input length | Whether answers degrade as context grows |
-| Context & Knowledge | Compaction log | What was dropped or rewritten, by which rule, and when |
-| Context & Knowledge | Corpus write-access inventory | Who can add content to each training or retrieval source |
-| System Control | Configuration version history (permission model, system prompt) | Which configuration was active at any time, and who changed what and when |
-| System Control | Tool invocation log | Which external tools or APIs the model accessed, and when |
-| System Control | Permission denial rate | How often the harness blocked an action the model attempted |
-| System Control | Anomalous output rate | Outputs outside expected parameters, a proxy for adversarial input or configuration drift |
-| System Control | Trifecta inventory | Agents whose sessions combine private data, untrusted input and an outbound channel, and who approved each |
-| System Control | Control failure-mode tests | Whether each control blocks the action when it errors |
-| System Control | Traffic through the gateway | Share of AI requests that pass the enforcement point |
-| Organizational | AI system inventory coverage | % of AI systems in use with a named owner and documented risk classification |
-| Organizational | Review cadence compliance (evaluation, governance) | Whether scheduled production evaluations and governance reviews are happening on time for each system |
-| Organizational | Literacy assessment coverage | % of staff in AI-adjacent roles who have been assessed against defined literacy requirements |
-| Organizational | Agentic action authorization log | Record of which actions agentic systems were authorized to take and by whom |
-| Organizational | Assurance provenance | Access, scope, funding and timing recorded for each audit or assessment relied on |
-| Organizational | Baseline coverage | Share of deployed systems with a baseline recorded before deployment |
-| Model Behavior | Refusal rates (by category over time, wrongful refusals) | Whether safety behavior shifted after a model or fine-tuning change, and how often legitimate requests on your own work are refused |
-| Model Behavior | Adversarial test recency per system | How long since red teaming ran against the *current* configuration |
-| Model Behavior | Agreement-with-user rate on contested inputs | Proxy for sycophancy pressure in production |
-| Model Behavior | Regression suite of past successful attacks | Whether previously-fixed failures can return silently |
-| Model Behavior | Proxy-metric vs outcome divergence | Gap between what the system optimizes and what it is for |
-| Model Behavior | Evaluation coverage vs capability claims | Whether anything is deployed that the evaluation cannot assess |
-| Model Behavior | Self-edit history | Every version of a prompt, memory or context the system rewrote, with regression results after each |
-| Data & Regulation | Deletion propagation test results | Whether erasure actually reaches derived stores, or only the source |
-| Data & Regulation | Rights-basis coverage | % of training and retrieval corpora with a recorded legal basis |
-| Data & Regulation | Time-to-awareness vs reporting deadline | Whether the incident path can meet its clock |
-| Data & Regulation | Shared-base-model map | Where a single upstream defect would surface simultaneously |
-| Data & Regulation | Derived-artifact inventory | Vector stores, caches and fine-tuning sets under retention governance |
-| Data & Regulation | Obligation register (coverage, freshness) | Which regulatory obligations apply to each system, and whether they have been reviewed since the last regulatory change |
-| Data & Regulation | Privacy parameter record | Each privacy claim with its parameters and who assessed it |
-| Data & Regulation | External-document review dates | When each provider policy and framework relied on was last checked |
+- **Metrics** (IDs starting with M) yield a number. Each has a calculation, a healthy range and common pitfalls, in the [metric catalog](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv).
+- **Evidence records** (IDs starting with E) have to exist and be kept, such as a log or a register. Each says what it holds, who keeps it and for how long, in the [evidence records](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/evidence-records.csv) file.
+
+The Toolkit column gives an ID where the toolkit specifies the same signal, or describes the record it is read from. An empty cell means it has no counterpart yet. Some near matches are left out on purpose: the toolkit's training coverage metric (M57) counts people who completed their training, while the literacy row below asks who was assessed.
+
+| Category | Signal | What it tells you | Toolkit |
+|---|---|---|---|
+| Verification | Ground truth comparison rate | How often AI outputs are checked against verified sources | |
+| Verification | Human review coverage | % of outputs that passed through a HITL step | |
+| Verification | Review reversal rate | % of reviewed outputs changed or rejected by human reviewers | M37 |
+| Verification | Time-in-review | How long reviewers are spending, a proxy for whether review is genuine or rubber-stamp | |
+| Verification | Hallucination incident log | Tracked instances of factual errors that reached downstream use | |
+| Verification | Output distribution drift | Change in output characteristics over time, which signals when re-evaluation is needed | M33 |
+| Verification | Evaluation criteria ownership | Whether each AI system has a named evaluation owner with documented criteria | |
+| Verification | Reference provenance | Whether each quality figure records who produced its reference and how far they agreed | |
+| Verification | Error rates by type | False positives and false negatives reported separately, with the threshold that produced them | |
+| Context & Knowledge | Version logs (context, knowledge base) | Which context, and which version of the knowledge base, was active for a given session, output or retrieval | E01, E02 |
+| Context & Knowledge | Knowledge freshness (entry age, stale entries, corpus age) | How much of the knowledge base and retrieval corpus is past its review date or simply old, a proxy for stale grounding risk | M51, M52 |
+| Context & Knowledge | Retrieval coverage | Whether retrieved context is actually relevant to the query | M03 |
+| Context & Knowledge | Context access log | Who or what injected content into the model's context window | |
+| Context & Knowledge | Citation verification rate | % of cited outputs spot-checked against their stated sources | |
+| Context & Knowledge | Quality by input length | Whether answers degrade as context grows | |
+| Context & Knowledge | Compaction log | What was dropped or rewritten, by which rule, and when | |
+| Context & Knowledge | Corpus write-access inventory | Who can add content to each training or retrieval source | |
+| System Control | Configuration version history (permission model, system prompt) | Which configuration was active at any time, and who changed what and when | E03, E04 |
+| System Control | Tool invocation log | Which external tools or APIs the model accessed, and when | |
+| System Control | Permission denial rate | How often the harness blocked an action the model attempted | |
+| System Control | Anomalous output rate | Outputs outside expected parameters, a proxy for adversarial input or configuration drift | |
+| System Control | Trifecta inventory | Agents whose sessions combine private data, untrusted input and an outbound channel, and who approved each | |
+| System Control | Control failure-mode tests | Whether each control blocks the action when it errors | |
+| System Control | Traffic through the gateway | Share of AI requests that pass the enforcement point | |
+| Organizational | AI system inventory coverage | % of AI systems in use with a named owner and documented risk classification | E08 |
+| Organizational | Review cadence compliance (evaluation, governance) | Whether scheduled production evaluations and governance reviews are happening on time for each system | M54 |
+| Organizational | Literacy assessment coverage | % of staff in AI-adjacent roles who have been assessed against defined literacy requirements | |
+| Organizational | Agentic action authorization log | Record of which actions agentic systems were authorized to take and by whom | |
+| Organizational | Assurance provenance | Access, scope, funding and timing recorded for each audit or assessment relied on | |
+| Organizational | Baseline coverage | Share of deployed systems with a baseline recorded before deployment | |
+| Model Behavior | Refusal rates (by category over time, wrongful refusals) | Whether safety behavior shifted after a model or fine-tuning change, and how often legitimate requests on your own work are refused | M53, M46 |
+| Model Behavior | Adversarial test recency per system | How long since red teaming ran against the *current* configuration | |
+| Model Behavior | Agreement-with-user rate on contested inputs | Proxy for sycophancy pressure in production | |
+| Model Behavior | Regression suite of past successful attacks | Whether previously-fixed failures can return silently | |
+| Model Behavior | Proxy-metric vs outcome divergence | Gap between what the system optimizes and what it is for | |
+| Model Behavior | Evaluation coverage vs capability claims | Whether anything is deployed that the evaluation cannot assess | |
+| Model Behavior | Self-edit history | Every version of a prompt, memory or context the system rewrote, with regression results after each | |
+| Data & Regulation | Deletion propagation test results | Whether erasure actually reaches derived stores, or only the source | |
+| Data & Regulation | Rights-basis coverage | % of training and retrieval corpora with a recorded legal basis | |
+| Data & Regulation | Time-to-awareness vs reporting deadline | Whether the incident path can meet its clock | M58, E10 |
+| Data & Regulation | Shared-base-model map | Where a single upstream defect would surface simultaneously | |
+| Data & Regulation | Derived-artifact inventory | Vector stores, caches and fine-tuning sets under retention governance | |
+| Data & Regulation | Obligation register (coverage, freshness) | Which regulatory obligations apply to each system, and whether they have been reviewed since the last regulatory change | E05, M55 |
+| Data & Regulation | Privacy parameter record | Each privacy claim with its parameters and who assessed it | |
+| Data & Regulation | External-document review dates | When each provider policy and framework relied on was last checked | |
 
 ---
 
@@ -363,4 +368,4 @@ Cross-cutting questions to ask before deploying or operating any AI system cover
 
 ---
 
-*Last updated: v1.5 · December 2026*
+*Last updated: v1.6 · December 2026*
