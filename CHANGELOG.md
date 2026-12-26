@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.17 — December 2026
+
+**More signals point to a full specification. Count stays at 168.**
+
+- [Governance & Observability Notes](notes/governance-and-observability.md)
+
+**Where to go to put a signal to work.** The signal table now gives a matching metric or record in the companion AI Observability Toolkit for 28 of its 45 signals, up from 11. The new matches include how much output people review, whether answers get worse as input grows, whether the system gives in when a user objects, and whether deleted data is really gone. The other 17 stay empty, because nothing in the toolkit specifies them directly.
+
 ## v2.16 — December 2026
 
 **One entry expanded. Count stays at 168.**

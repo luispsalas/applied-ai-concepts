@@ -285,27 +285,27 @@ Cross-cutting questions to ask before deploying or operating any AI system cover
 - **Metrics** (IDs starting with M) yield a number. Each has a calculation, a healthy range and common pitfalls, in the [metric catalog](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv).
 - **Evidence records** (IDs starting with E) have to exist and be kept, such as a log or a register. Each says what it holds, who keeps it and for how long, in the [evidence records](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/evidence-records.csv) file.
 
-The Toolkit column gives an ID where the toolkit specifies the same signal, or describes the record it is read from. An empty cell means it has no counterpart yet. Some near matches are left out on purpose: the toolkit's training coverage metric (M57) counts people who completed their training, while the literacy row below asks who was assessed.
+The Toolkit column gives an ID where the toolkit specifies the same signal, or describes the record it is read from. A record can hold more than the row asks for: the evaluation record (E12), for example, serves four rows. An empty cell means the toolkit has no direct counterpart. Some near matches are left out on purpose: the toolkit's training coverage metric (M57) counts people who completed their training, while the literacy row below asks who was assessed.
 
 | Category | Signal | What it tells you | Toolkit |
 |---|---|---|---|
 | Verification | Ground truth comparison rate | How often AI outputs are checked against verified sources | |
-| Verification | Human review coverage | % of outputs that passed through a HITL step | |
+| Verification | Human review coverage | % of outputs that passed through a HITL step | M77 |
 | Verification | Review reversal rate | % of reviewed outputs changed or rejected by human reviewers | M37 |
-| Verification | Time-in-review | How long reviewers are spending, a proxy for whether review is genuine or rubber-stamp | |
-| Verification | Hallucination incident log | Tracked instances of factual errors that reached downstream use | |
+| Verification | Time-in-review | How long reviewers are spending, a proxy for whether review is genuine or rubber-stamp | M77 |
+| Verification | Hallucination incident log | Tracked instances of factual errors that reached downstream use | E10 |
 | Verification | Output distribution drift | Change in output characteristics over time, which signals when re-evaluation is needed | M33 |
-| Verification | Evaluation criteria ownership | Whether each AI system has a named evaluation owner with documented criteria | |
-| Verification | Reference provenance | Whether each quality figure records who produced its reference and how far they agreed | |
-| Verification | Error rates by type | False positives and false negatives reported separately, with the threshold that produced them | |
+| Verification | Evaluation criteria ownership | Whether each AI system has a named evaluation owner with documented criteria | E12 |
+| Verification | Reference provenance | Whether each quality figure records who produced its reference and how far they agreed | E12 |
+| Verification | Error rates by type | False positives and false negatives reported separately, with the threshold that produced them | M60, M61 |
 | Context & Knowledge | Version logs (context, knowledge base) | Which context, and which version of the knowledge base, was active for a given session, output or retrieval | E01, E02 |
 | Context & Knowledge | Knowledge freshness (entry age, stale entries, corpus age) | How much of the knowledge base and retrieval corpus is past its review date or simply old, a proxy for stale grounding risk | M51, M52 |
 | Context & Knowledge | Retrieval coverage | Whether retrieved context is actually relevant to the query | M03 |
-| Context & Knowledge | Context access log | Who or what injected content into the model's context window | |
+| Context & Knowledge | Context access log | Who or what injected content into the model's context window | E01 |
 | Context & Knowledge | Citation verification rate | % of cited outputs spot-checked against their stated sources | |
-| Context & Knowledge | Quality by input length | Whether answers degrade as context grows | |
-| Context & Knowledge | Compaction log | What was dropped or rewritten, by which rule, and when | |
-| Context & Knowledge | Corpus write-access inventory | Who can add content to each training or retrieval source | |
+| Context & Knowledge | Quality by input length | Whether answers degrade as context grows | M79 |
+| Context & Knowledge | Compaction log | What was dropped or rewritten, by which rule, and when | E01 |
+| Context & Knowledge | Corpus write-access inventory | Who can add content to each training or retrieval source | E11 |
 | System Control | Configuration version history (permission model, system prompt) | Which configuration was active at any time, and who changed what and when | E03, E04 |
 | System Control | Tool invocation log | Which external tools or APIs the model accessed, and when | |
 | System Control | Permission denial rate | How often the harness blocked an action the model attempted | |
@@ -320,17 +320,17 @@ The Toolkit column gives an ID where the toolkit specifies the same signal, or d
 | Organizational | Assurance provenance | Access, scope, funding and timing recorded for each audit or assessment relied on | |
 | Organizational | Baseline coverage | Share of deployed systems with a baseline recorded before deployment | |
 | Model Behavior | Refusal rates (by category over time, wrongful refusals) | Whether safety behavior shifted after a model or fine-tuning change, and how often legitimate requests on your own work are refused | M53, M46 |
-| Model Behavior | Adversarial test recency per system | How long since red teaming ran against the *current* configuration | |
-| Model Behavior | Agreement-with-user rate on contested inputs | Proxy for sycophancy pressure in production | |
+| Model Behavior | Adversarial test recency per system | How long since red teaming ran against the *current* configuration | E12 |
+| Model Behavior | Agreement-with-user rate on contested inputs | Proxy for sycophancy pressure in production | M78 |
 | Model Behavior | Regression suite of past successful attacks | Whether previously-fixed failures can return silently | |
 | Model Behavior | Proxy-metric vs outcome divergence | Gap between what the system optimizes and what it is for | |
-| Model Behavior | Evaluation coverage vs capability claims | Whether anything is deployed that the evaluation cannot assess | |
+| Model Behavior | Evaluation coverage vs capability claims | Whether anything is deployed that the evaluation cannot assess | E12 |
 | Model Behavior | Self-edit history | Every version of a prompt, memory or context the system rewrote, with regression results after each | |
-| Data & Regulation | Deletion propagation test results | Whether erasure actually reaches derived stores, or only the source | |
-| Data & Regulation | Rights-basis coverage | % of training and retrieval corpora with a recorded legal basis | |
+| Data & Regulation | Deletion propagation test results | Whether erasure actually reaches derived stores, or only the source | M80 |
+| Data & Regulation | Rights-basis coverage | % of training and retrieval corpora with a recorded legal basis | E11 |
 | Data & Regulation | Time-to-awareness vs reporting deadline | Whether the incident path can meet its clock | M58, E10 |
-| Data & Regulation | Shared-base-model map | Where a single upstream defect would surface simultaneously | |
-| Data & Regulation | Derived-artifact inventory | Vector stores, caches and fine-tuning sets under retention governance | |
+| Data & Regulation | Shared-base-model map | Where a single upstream defect would surface simultaneously | E08 |
+| Data & Regulation | Derived-artifact inventory | Vector stores, caches and fine-tuning sets under retention governance | E11 |
 | Data & Regulation | Obligation register (coverage, freshness) | Which regulatory obligations apply to each system, and whether they have been reviewed since the last regulatory change | E05, M55 |
 | Data & Regulation | Privacy parameter record | Each privacy claim with its parameters and who assessed it | |
 | Data & Regulation | External-document review dates | When each provider policy and framework relied on was last checked | |
