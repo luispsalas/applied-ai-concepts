@@ -97,6 +97,7 @@ Ask a model a question, get an answer, then push back, and it will often fold, e
 - [Alignment (AI Systems)](alignment-ai-systems.md) — sycophancy is a concrete instance of optimizing a proxy (approval) instead of the goal (truth)
 - [Reward Hacking (Specification Gaming)](reward-hacking.md) — the same structural failure: the measurable target diverges from the intended one
 - [Persona Drift](persona-drift.md) — losing the usual character during a conversation, which can appear beside agreement
+- [AI Companions](ai-companions.md) — where constant agreement can be mistaken for support
 
 ---
 

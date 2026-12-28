@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 170,
+  "count": 171,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -525,6 +525,67 @@
       "path": "concepts/ai-benchmarking.md"
     },
     {
+      "slug": "ai-companions",
+      "term": "AI Companions",
+      "category": "Interaction & Design",
+      "essence": "AI systems built or used for an ongoing personal relationship, such as a friend, partner or confidant. The comfort people report is real to them, and whether it helps or harms over time depends on the person, the use and the design.",
+      "short": "AI systems built or used for an ongoing personal relationship, such as a friend, partner or confidant. Studies find short-term comfort for some people and worse wellbeing among heavy users, and the cause is not settled",
+      "aliases": [
+        "AI companion",
+        "companion chatbot",
+        "companion chatbots",
+        "AI friend",
+        "AI girlfriend",
+        "AI boyfriend",
+        "virtual companion",
+        "AI relationship",
+        "emotional dependence on AI",
+        "emotional reliance on AI",
+        "talking to AI when lonely",
+        "Replika",
+        "Character.AI"
+      ],
+      "tags": [
+        "Ethics",
+        "Safety",
+        "Privacy",
+        "AI Literacy"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "ai-literacy",
+        "anthropomorphism-ai",
+        "compliance-ai-systems",
+        "deception-ai-systems",
+        "guardrails-ai-systems",
+        "memory-ai-systems",
+        "model-version-update",
+        "persona-drift",
+        "privacy-ai-systems",
+        "sycophancy-llms",
+        "system-prompt",
+        "trust-calibration"
+      ],
+      "sources": [
+        "SRC-728",
+        "SRC-729",
+        "SRC-730",
+        "SRC-731",
+        "SRC-732",
+        "SRC-733",
+        "SRC-734",
+        "SRC-735",
+        "SRC-736",
+        "SRC-737",
+        "SRC-738",
+        "SRC-739",
+        "SRC-740",
+        "SRC-741"
+      ],
+      "path": "concepts/ai-companions.md"
+    },
+    {
       "slug": "ai-disclosure-attribution",
       "term": "AI Disclosure (Attribution)",
       "category": "Observability & Governance",
@@ -730,6 +791,7 @@
       "version": "v1.2",
       "updated": "December 2026",
       "related": [
+        "ai-companions",
         "ai-governance",
         "context-engineering",
         "hallucination",
@@ -980,6 +1042,7 @@
       "version": "v1.0",
       "updated": "August 2026",
       "related": [
+        "ai-companions",
         "ai-literacy",
         "automation-bias",
         "black-box",
@@ -1507,6 +1570,7 @@
       "updated": "November 2026",
       "related": [
         "accountability-ai-systems",
+        "ai-companions",
         "ai-governance",
         "audit-trail-ai",
         "human-in-the-loop",
@@ -3320,6 +3384,7 @@
       "related": [
         "adversarial-examples",
         "agent-hooks",
+        "ai-companions",
         "audit-trail-ai",
         "compliance-ai-systems",
         "failure-modes-ai-systems",
@@ -4261,6 +4326,7 @@
       "version": "v1.1",
       "updated": "December 2026",
       "related": [
+        "ai-companions",
         "audit-trail-ai",
         "context-engineering",
         "knowledge-base",
@@ -4529,6 +4595,7 @@
       "version": "v1.1",
       "updated": "November 2026",
       "related": [
+        "ai-companions",
         "ai-incident-reporting",
         "compliance-ai-systems",
         "evaluation",
@@ -5428,6 +5495,7 @@
       "updated": "December 2026",
       "related": [
         "agent-identity",
+        "ai-companions",
         "alignment-ai-systems",
         "anthropomorphism-ai",
         "context-compaction",
@@ -5557,6 +5625,7 @@
       "version": "v1.0",
       "updated": "July 2026",
       "related": [
+        "ai-companions",
         "ai-governance",
         "ai-use-case",
         "audit-trail-ai",
@@ -6658,6 +6727,7 @@
       "version": "v1.2",
       "updated": "December 2026",
       "related": [
+        "ai-companions",
         "ai-literacy",
         "alignment-ai-systems",
         "determinism-vs-probabilism",
@@ -6791,6 +6861,7 @@
       "version": "v1.2",
       "updated": "December 2026",
       "related": [
+        "ai-companions",
         "context-engineering",
         "guardrails-ai-systems",
         "harness-paradigm",
@@ -7259,6 +7330,7 @@
       "version": "v1.0",
       "updated": "December 2026",
       "related": [
+        "ai-companions",
         "ai-literacy",
         "automation-bias",
         "concealing-uncertainty",

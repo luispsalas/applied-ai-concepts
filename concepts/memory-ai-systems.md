@@ -77,6 +77,7 @@ Memory is what the AI keeps: what it holds during one conversation, what carries
 - [Persistent Synthesis](persistent-synthesis.md) — the discipline of making cross-session memory compound instead of accumulate
 - [Audit Trail (AI)](audit-trail-ai.md) — memory stores belong inside the auditable record, not outside it
 - [Retrieval-Augmented Generation (RAG)](rag.md) — retrieval quality degrades as unmanaged memory grows
+- [AI Companions](ai-companions.md) — systems that use memory to sustain a personal relationship
 
 ---
 

@@ -120,6 +120,7 @@ The practical point is not that updates are bad. It is that **your testing has a
 - [Local LLMs](local-llms.md) — self-hosting removes the surprise and hands you the update decision, including never
 - [AI Incident (Reporting)](ai-incident-reporting.md) — where a behavior change that caused harm gets recorded
 - [Third-Party Audit](third-party-audit.md) — outside verification, which provider terms of service can restrict
+- [AI Companions](ai-companions.md) — why an update can feel like a loss to some users
 
 ---
 

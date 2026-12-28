@@ -112,6 +112,7 @@ Complete coverage is out of reach. In 2026 two mathematical proofs showed it for
 - [Tool Use](tool-use.md) — the proposal and execution steps that the check stands between
 - [Sandboxing](sandboxing.md) — when guardrails are reduced for testing, containment is what bounds the damage
 - [Adversarial Examples](adversarial-examples.md) — why a filter that is itself a model can be fooled
+- [AI Companions](ai-companions.md) — where a crisis protocol is a legal duty in some places
 
 ---
 

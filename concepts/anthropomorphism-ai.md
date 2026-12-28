@@ -99,6 +99,7 @@ Something that talks like a person feels like a person, and that reaction happen
 - [Human–AI Collaboration Model](human-ai-collaboration-model.md) — a colleague framing quietly changes how much checking a person does
 - [Performativity (LLMs)](performativity-llms.md) — how these systems shape the language and expectations of the people using them
 - [Persona Drift](persona-drift.md) — a change of tone that is easily mistaken for a real personality
+- [AI Companions](ai-companions.md) — systems people form relationships with, where this tendency matters most
 
 ---
 

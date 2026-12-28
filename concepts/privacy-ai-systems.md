@@ -72,6 +72,7 @@ Privacy asks: what personal information does this AI system touch, and what happ
 - [Memory (AI Systems)](memory-ai-systems.md) — persistent memory is where privacy risk concentrates over time
 - [AI Use Case](ai-use-case.md) — privacy risk should be assessed per use case, since the personal data involved varies by application
 - [Machine Unlearning](machine-unlearning.md) — what an erasure request can achieve once a model is trained
+- [AI Companions](ai-companions.md) — systems people tell intimate things to
 
 ---
 

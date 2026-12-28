@@ -60,6 +60,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Prompt Chaining](../concepts/prompt-chaining.md) | Breaking one task into a sequence of prompts, which buys you inspectable intermediate steps, and costs you a path for errors to travel down | ✅ v1.1 |
 | [Homogenization (AI)](../concepts/homogenization-ai.md) | When many people and organizations draw on the same few models, their ideas, outputs and decisions converge, so each piece of work can be rated higher on its own while the collective range narrows | ✅ v1.0 |
 | [Vibe Coding](../concepts/vibe-coding.md) | Building software by telling an AI what you want, often without reading the code it writes | ✅ v1.0 |
+| [AI Companions](../concepts/ai-companions.md) | AI systems built or used for an ongoing personal relationship, such as a friend, partner or confidant. Studies find short-term comfort for some people and worse wellbeing among heavy users, and the cause is not settled | ✅ v1.0 |
 
 ### System Architecture
 *The control layer that makes models governable*
