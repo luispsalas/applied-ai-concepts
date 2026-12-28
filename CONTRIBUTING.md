@@ -2,7 +2,7 @@
 ---
 # Contributing
 
-This wiki is maintained as a persistently synthesised knowledge base — new information is integrated into existing entries rather than appended. This document explains how the maintenance model works and how you can suggest additions or improvements.
+This wiki is maintained as a persistently synthesized knowledge base, which means new information is integrated into existing entries rather than appended. This document explains how the maintenance model works and how you can suggest additions or improvements.
 
 ---
 
@@ -10,11 +10,11 @@ This wiki is maintained as a persistently synthesised knowledge base — new inf
 
 **A person approves every change before it is published.** Changes are drafted on a branch, checked by the scripts described under [Maintenance](#maintenance), and merged into `main` once the maintainer approves them. The approval is a working rule. GitHub is not set up to enforce it, and the maintainer does not re-check every source by hand. The [authorship declaration](https://luispsalas.github.io/authorship-meter/declarations/applied-ai-concepts.html) shows how the checking is shared between person and model.
 
-**Sources are required, not optional.** Every claim in this wiki must be traceable to a real source with a verifiable link. Vague attributions ("general consensus", "practitioner knowledge") are replaced with real sources or flagged `⚠️ Source needed` — a visible, upgradeable marker that makes knowledge gaps explicit rather than hiding them.
+**Sources are required, not optional.** Every claim in this wiki must be traceable to a real source with a verifiable link. Vague attributions ("general consensus", "practitioner knowledge") are replaced with real sources or flagged `⚠️ Source needed`, a visible, upgradeable marker that makes knowledge gaps explicit rather than hiding them.
 
-**Source IDs map to one source each.** Every `SRC-###` identifier corresponds to exactly one source in the master source registry. Before adding or reusing a citation, check the ID against the registry — never invent, guess, or reassign an ID inside an entry. This keeps the same ID from drifting to different sources across entries.
+**Source IDs map to one source each.** Every `SRC-###` identifier corresponds to exactly one source in the master source registry. Before adding or reusing a citation, check the ID against the registry. Never invent, guess, or reassign an ID inside an entry. This keeps the same ID from drifting to different sources across entries.
 
-**Synthesis over accumulation.** When new information contradicts an existing entry, the contradiction is resolved and documented — not left to coexist. Both versions are not kept without annotation. This is the core principle behind the wiki's design, described in detail in the [Persistent Synthesis](concepts/persistent-synthesis.md) entry.
+**Synthesis over accumulation.** When new information contradicts an existing entry, the contradiction is resolved and documented. Two conflicting versions are never kept without annotation. This is the core principle behind the wiki's design, described in detail in the [Persistent Synthesis](concepts/persistent-synthesis.md) entry.
 
 ---
 
@@ -56,15 +56,15 @@ This is a **separate question** from the entry's `## Confidence level`, and the 
 
 | | Asks | Example |
 |---|---|---|
-| **Term status** | Is this a real, recognized term? | *Cognitive Offloading* — yes, entirely standard |
-| **Confidence level** | How good is the evidence for these claims? | *Cognitive Offloading* — weak; no longitudinal study exists |
+| **Term status** | Is this a real, recognized term? | Yes for *Cognitive Offloading*, which is entirely standard |
+| **Confidence level** | How good is the evidence for these claims? | Weak for *Cognitive Offloading*, since no longitudinal study exists |
 
 They vary independently. A settled term can rest on thin evidence, and a term invented here can be assembled entirely from peer-reviewed work. One score cannot express both, and trying made earlier entries put "Established" in a field meant for evidence strength.
 
-**Four checks, applied before drafting** — the cost of skipping them is a finished entry nobody can agree about:
+**Apply four checks before drafting.** The cost of skipping them is a finished entry nobody can agree about:
 
-1. Does the term appear in peer-reviewed work, a standard, or regulation — **by someone other than whoever coined it?**
-2. **Filter the originator's own domains out of a search.** What is left? **Two different failures hide here, and they call for different actions:** *nothing found* means a clean coinage — a `house` label is honest and workable. *Something found, in unrelated fields* means *the phrase is already taken*, and a reader who searches it lands somewhere else entirely. **A collision is a much stronger argument for renaming than mere novelty is**, because the confusion is active rather than absent.
+1. Does the term appear in peer-reviewed work, a standard, or regulation, **written by someone other than whoever coined it?**
+2. **Filter the originator's own domains out of a search.** What is left? **Two different failures hide here, and they call for different actions:** *nothing found* means a clean coinage, and a `house` label is honest and workable. *Something found, in unrelated fields* means *the phrase is already taken*, and a reader who searches it lands somewhere else entirely. **A collision is a much stronger argument for renaming than mere novelty is**, because the confusion is active rather than absent.
 3. Is the meaning **stable** across independent uses, or does each source redefine it?
 4. Does this wiki already cover the concept under an established name?
 
@@ -76,12 +76,12 @@ They vary independently. A settled term can rest on thin evidence, and a term in
 | `emerging` | Real and useful, definitions still vary | Publish with the status shown, and say what is unsettled |
 | `house` | This wiki's own label for something sources call other things | Publish only if the entry says so plainly and names what to cite instead |
 | `vendor` | Originated with one vendor | **Do not publish under the vendor's term.** Publish the concept under a neutral name, citing the vendor as one implementation |
-| `declined` | Not a term at all — a product name, a feature name, or a phrase with no stable meaning | **Do not publish, under any name.** The row stays in the register with the reason, so the decision is visible rather than silent |
-| `covered` | A real term the corpus already covers under another name | **Do not publish separately.** Add it as an alias of the entry that covers it — the register then links there, so the term stays findable without duplicating the entry |
+| `declined` | Not a term at all, such as a product name, a feature name, or a phrase with no stable meaning | **Do not publish, under any name.** The row stays in the register with the reason, so the decision is visible rather than silent |
+| `covered` | A real term the corpus already covers under another name | **Do not publish separately.** Add it as an alias of the entry that covers it. The register then links there, so the term stays findable without duplicating the entry |
 
-A fifth outcome — *not a term* — is a decline, recorded with its reason rather than silently dropped.
+A fifth outcome, *not a term*, is a decline, recorded with its reason rather than silently dropped.
 
-**All of it is public.** Status lives in the term tracker and is published, for every tracked term, in the [term register](glossary/register.md) — what was admitted, what is queued, what is still unassessed, and what was coined by a vendor and so will not appear under that name. The register is generated from the tracker export, never hand-written, and `build.py check` fails the publish if the export and the entries disagree about whether a term is published or what its status is.
+**All of it is public.** Status lives in the term tracker and is published, for every tracked term, in the [term register](glossary/register.md). It shows what was admitted, what is queued, what is still unassessed, and what was coined by a vendor and so will not appear under that name. The register is generated from the tracker export, never hand-written, and `build.py check` fails the publish if the export and the entries disagree about whether a term is published or what its status is.
 
 **The status judges the concept, not the wording of the title.** Entry titles are editorial; many are descriptive compounds. The question a reader needs answered is whether the *thing* is real, not whether the exact phrase is a standard string.
 
@@ -91,7 +91,7 @@ A fifth outcome — *not a term* — is a decline, recorded with its reason rath
 
 ## Planned: automated proposal pipeline
 
-A future version of this workflow will include a scheduled agent that monitors primary sources (academic publications, practitioner blogs, key authors) and proposes new terms or updates to existing entries as pull requests. Every proposal will still require human review before merging — the automation handles discovery and drafting; human judgment handles approval.
+A future version of this workflow will include a scheduled agent that monitors primary sources (academic publications, practitioner blogs, key authors) and proposes new terms or updates to existing entries as pull requests. Every proposal will still require human review before merging. The automation handles discovery and drafting, and human judgment handles approval.
 
 This is not yet implemented. When it is, the mechanics will be documented here.
 
@@ -115,14 +115,14 @@ All entries follow a consistent schema:
 
 | Section | Purpose |
 |---|---|
-| One-line essence | Single sentence — what the concept is |
+| One-line essence | What the concept is, in a single sentence |
 | Technical definition | Precise, sourced definition |
 | Plain-language version | Accessible explanation for non-technical readers |
 | AI literacy notes | What practitioners need to understand and why it matters |
 | Governance notes | Core accountability question, failure modes, practices, named owner |
 | Confidence level | How well-established this concept and its framing are |
 | Related concepts | Cross-links with typed relationship notes |
-| Sources | SRC-ID table — all claims traceable to real sources |
+| Sources | SRC-ID table that makes all claims traceable to real sources |
 | Audience relevance | How this concept applies across different reader types |
 
 New entries must follow this schema in full.
@@ -166,7 +166,7 @@ Older entries still carry em dashes and are being revised in batches. `python3 s
 A corpus this size decays in ways that are invisible from inside a single entry. Three tiers, by what each check needs and how fast the thing it watches actually moves.
 
 ### Every publish — automatic, blocking
-`python3 scripts/build.py check` — fails the publish on schema gaps, README key-terms/categories/glossary/count desync, unresolved links, alias collisions, unknown tags, a term status that disagrees with its visible line, an unparseable confidence rating, any disagreement between the tracker export and the entries, a term register that no longer matches the tracker export (run `export-tracker.py` before `build.py write`, or the register is built from the old export), an entry holding more prose em dashes than its allowance in `scripts/dash-baseline.tsv`, and any prose em dash in a note under `notes/`, in `LESSONS.md` or in `MANIFESTO.md`, which have no allowance (see Writing style). It also fails when an entry, a note or one of those two documents cites a source that is missing from `scripts/registry-archive.tsv`, which means `export-tracker.py` was not run after the source was registered. **It also fails on a non-Latin script or invisible character anywhere in published content** — entries, notes, README, CONTRIBUTING, `LESSONS.md`, `MANIFESTO.md` and the generated glossary. Accented Latin, Greek and symbols are deliberately not flagged; CJK, Cyrillic (the homoglyph risk — U+0430 renders identically to a Latin `a`), Hebrew, Arabic, Devanagari, Thai, Hangul and zero-width characters are. Including the generated register is what catches a stray character that entered through a **sheet cell** rather than a file. `export-tracker.py` sweeps both sheets on every run for the same thing, because a registry cell reaches the repo only by being retyped and nothing else looks at it. Then the numbered steps in the publishing workflow: cross-reference sweep, tracker re-sort.
+`python3 scripts/build.py check` fails the publish on schema gaps, README key-terms/categories/glossary/count desync, unresolved links, alias collisions, unknown tags, a term status that disagrees with its visible line, an unparseable confidence rating, any disagreement between the tracker export and the entries, a term register that no longer matches the tracker export (run `export-tracker.py` before `build.py write`, or the register is built from the old export), an entry holding more prose em dashes than its allowance in `scripts/dash-baseline.tsv`, and any prose em dash in a note under `notes/`, in `LESSONS.md` or in `MANIFESTO.md`, which have no allowance (see Writing style). It also fails when an entry, a note or one of those two documents cites a source that is missing from `scripts/registry-archive.tsv`, which means `export-tracker.py` was not run after the source was registered. **It also fails on a non-Latin script or invisible character anywhere in published content**, which includes entries, notes, README, CONTRIBUTING, `LESSONS.md`, `MANIFESTO.md` and the generated glossary. Accented Latin, Greek and symbols are deliberately not flagged; CJK, Cyrillic (the homoglyph risk, since U+0430 renders identically to a Latin `a`), Hebrew, Arabic, Devanagari, Thai, Hangul and zero-width characters are. Including the generated register is what catches a stray character that entered through a **sheet cell** rather than a file. `export-tracker.py` sweeps both sheets on every run for the same thing, because a registry cell reaches the repo only by being retyped and nothing else looks at it. Then the numbered steps in the publishing workflow: cross-reference sweep, tracker re-sort.
 
 It also fails if the [publishing diagram](#how-an-entry-gets-published) names a script or mode that does not exist, or leaves out a script that is not on its short list of exceptions.
 
@@ -175,17 +175,17 @@ It also fails if the [publishing diagram](#how-an-entry-gets-published) names a 
 ### Every publish that cites a reused source — `python3 scripts/citecheck.py <new files>`
 **The only check that can catch a wrong *referent*.** It extracts every `| SRC-NNN | …` row from the files you name and compares each against how the same ID is rendered elsewhere in the corpus, reporting `DIFFERS` (exit 1) when it points at a **different document**: a different URL, or a different title when no form carries a link.
 
-Nothing else can catch this. A wrong-but-well-formed URL resolves, so the link checker passes it; a real-but-wrong ID exists in the registry, so the ID gate passes it; the schema is intact, so `build.py check` passes it. The failures it has caught were not typos but **misattributions** — an InfoQ article cited for a generalization paper, an ISO technical report cited for InstructGPT, a vendor blog cited for an evaluation paper. Each was plausible and pointed at a real but different source.
+Nothing else can catch this. A wrong-but-well-formed URL resolves, so the link checker passes it; a real-but-wrong ID exists in the registry, so the ID gate passes it; the schema is intact, so `build.py check` passes it. The failures it has caught were **misattributions** rather than typos. An InfoQ article was cited for a generalization paper, an ISO technical report for InstructGPT, and a vendor blog for an evaluation paper. Each was plausible and pointed at a real but different source.
 
 **A `DIFFERS` line lists every URL the corpus uses for that ID and recommends none of them.** Confirm the right one against the registry. Earlier versions suggested aligning to the most common form, and on the two occasions that was checked, the most common form was the wrong one and the minority matched the registry. **A count shows agreement, not correctness.**
 
 **Wording-only differences are counted, not listed.** A citation that names the same URL differently (a longer author list, a dropped subtitle) is summarized as `wording-only` and does not fail the run; pass `--verbose` to see them. Listing them on every publish made this a check nobody read: before the change it failed on 86 of 154 entries, all for wording, and it now fails on none.
 
-A `NEW` line is not a defect; it means the ID is cited nowhere else, so the corpus cannot vouch for it — **verify that one against the registry by hand.**
+A `NEW` line is not a defect; it means the ID is cited nowhere else, so the corpus cannot vouch for it. **Verify that one against the registry by hand.**
 
-**`citecheck.py --all --substantive` is the periodic version**, and it answers a question that comes up whenever the raw drift number looks alarming: *which of these actually matter?* It reports only IDs whose variants point at a **different URL**, because that is the only difference that can mean a different document — a preprint cited over the published paper, or a superseded draft over the final edition. Both defects found this way in Sep 2026 were of exactly that kind.
+**`citecheck.py --all --substantive` is the periodic version**, and it answers a question that comes up whenever the raw drift number looks alarming: *which of these actually matter?* It reports only IDs whose variants point at a **different URL**, because that is the only difference that can mean a different document, such as a preprint cited over the published paper, or a superseded draft over the final edition. Both defects found this way in Sep 2026 were of exactly that kind.
 
-**Everything else is left alone deliberately.** Two citations sharing a URL cite the same document however differently they name it, and many IDs carry more than one rendered form for purely presentational reasons — a dropped subtitle, an expanded abbreviation, `&` for `;` (`citecheck.py --all` gives the current count). **Normalizing those is not worth a 130-file diff**, and aligning them to whichever form is most common would ratify whichever error happens to be most common. The filter's calibration is the evidence — treating any title difference as substantive flagged 26 IDs, prefix-tolerance brought it to 13, keying on URL gives the handful that are real.
+**Everything else is left alone deliberately.** Two citations sharing a URL cite the same document however differently they name it, and many IDs carry more than one rendered form for purely presentational reasons, such as a dropped subtitle, an expanded abbreviation, or `&` for `;` (`citecheck.py --all` gives the current count). **Normalizing those is not worth a 130-file diff**, and aligning them to whichever form is most common would ratify whichever error happens to be most common. The filter's calibration is the evidence. Treating any title difference as substantive flagged 26 IDs, prefix-tolerance brought it to 13, and keying on URL gives the handful that are real.
 
 ### Monthly — `python3 scripts/maintain.py offline`
 Report-only, no network. US-English sweep (quotations and Sources rows excluded), Sources-table completeness, SRC-IDs cited in prose but missing from a Sources table, and **archive state** (below).
@@ -196,27 +196,27 @@ The above plus HTTP liveness on every cited source URL, via curl. Slow. Publishe
 ### Semi-annual — `python3 scripts/maintain.py vocab`
 **Term review against an outside list.** Reports every term in `scripts/vocabulary.txt` that is not an entry, not an alias, not in the tracker, and never mentioned in any entry.
 
-**Why this exists, and why the other signals cannot replace it.** The gap report counts unlinked prose mentions; the promise sweep reads Related-concepts bullets. **Both measure demand generated by text the corpus already wrote — so absence produces no signal at all.** In Sep 2026 *overfitting*, *underfitting* and *catastrophic forgetting* were found missing from 120 entries, not even appearing in *Fine-tuning*, and both signals scored them near zero. A corpus that never learned a word cannot generate demand for it.
+**Why this exists, and why the other signals cannot replace it.** The gap report counts unlinked prose mentions; the promise sweep reads Related-concepts bullets. **Both measure demand generated by text the corpus already wrote, so absence produces no signal at all.** In Sep 2026 *overfitting*, *underfitting* and *catastrophic forgetting* were found missing from 120 entries, not even appearing in *Fine-tuning*, and both signals scored them near zero. A corpus that never learned a word cannot generate demand for it.
 
 Three rules govern the list, and the first is the one that matters:
-- **It must come from outside** — a syllabus, a textbook index, a standards glossary. Regenerating it from the entries would make it agree with the corpus by construction and read clean forever.
+- **It must come from outside**, for example from a syllabus, a textbook index or a standards glossary. Regenerating it from the entries would make it agree with the corpus by construction and read clean forever.
 - **It must be scoped, or it becomes noise.** The first draft was a general ML syllabus and returned 67 hits from 136 terms, most correctly out of scope. A term earns a place only if it could plausibly clear the exclusion above. *Overfitting* earns it; *learning rate* does not.
 - **A hit is a prompt to judge, not an instruction to publish.** `covered` and `declined` are good outcomes, and each triaged term gets a tracker row.
 
 **Expect the first run to be a backlog and later runs to be a delta.** Anything given a tracker row stops reporting, so the count decays toward zero and subsequent runs surface only vocabulary genuinely new to the field.
 
 ### Archive state — part of the monthly offline run
-Reads `scripts/registry-archive.tsv`, regenerated by `export-tracker.py`. It reports one thing only: **sources whose archive lookup never concluded** — a rate-limited or errored check, as distinct from a source that genuinely has no snapshot.
+Reads `scripts/registry-archive.tsv`, regenerated by `export-tracker.py`. It reports one thing only: **sources whose archive lookup never concluded** because the check was rate-limited or errored. A source that genuinely has no snapshot is a different case.
 
 **The distinction is the whole point.** Both leave an empty archive cell and look identical. One is a finished answer; the other is a question nobody came back to. A Wayback rate-limit once nearly recorded eleven archived sources as unarchived, and SRC-354 shipped with a deliberately empty cell that nothing else would have surfaced.
 
 - **Only `unresolved` is reported as work.** Roughly half the registry has no record of an archive check at all; that is a coverage number printed to stderr, not a worklist. A check that lists 176 rows is one nobody reads.
-- **A missing input is reported as `COULD NOT RUN`, never as clean** — the same rule the check itself enforces.
+- **A missing input is reported as `COULD NOT RUN`, never as clean**, which is the same rule the check itself enforces.
 - Classification reads **both** the `Risk Flags` and `Version / Commit` columns, because the "checked N forms, none archived" note is written to one or the other and nothing says which.
 
 ### Manual, quarterly — the registry
 Not scriptable from here: the Sources sheet is reached through an MCP, not a library.
-- Reverse index (`col L`) in **both** directions — regenerate with `build.py report` and compare; do not hand-edit. **`export-tracker.py` now checks this on every export** (read-only): it lists any source whose column L disagrees with the pages that actually cite it, any cited source not marked `Active`, and any `Active` source cited nowhere with no use outside the wiki noted. Uncited `Pending`/`Backlog` sources are the intended queue and appear only as a count. Findings are printed, never written to the repo. Fix flagged rows only, and read each back by ID.
+- Reverse index (`col L`) in **both** directions. Regenerate it with `build.py report` and compare; do not hand-edit. **`export-tracker.py` now checks this on every export** (read-only): it lists any source whose column L disagrees with the pages that actually cite it, any cited source not marked `Active`, and any `Active` source cited nowhere with no use outside the wiki noted. Uncited `Pending`/`Backlog` sources are the intended queue and appear only as a count. Findings are printed, never written to the repo. Fix flagged rows only, and read each back by ID.
 - `Outstanding` ↔ `Sources` promotion drift.
 - **Year convention: record the year of the PUBLISHED version.** When a paper has both an arXiv preprint and a peer-reviewed version (conference proceedings or journal), the year column and every rendering carry the **venue's** year, and the venue is named in the registry note. A preprint that was never published carries its **first-submission** year, never the date of a later revision. *(Decided Sep 2026, after a registry-wide sweep found 14 rows already following it and one error: a 2022 NeurIPS paper recorded under the year of its last arXiv revision.)*
 - **arXiv year sweep.** Query the arXiv API for every arXiv-linked row and list the rows whose year differs from the first-submission year. Each one must be either a venue year named in its note or a defect. **No other check catches this:** a year that is wrong the same way everywhere passes the link, ID, schema and citation-form checks alike.
@@ -224,5 +224,5 @@ Not scriptable from here: the Sources sheet is reached through an MCP, not a lib
 
 ### Two standing rules
 - **Nothing in `maintain.py` blocks a publish.** Every check it runs needs a human call: a British spelling inside a quoted EU or ISO passage is *correct*, and a 403 is usually a bot policy rather than a dead link.
-- **A check must never let its failure path and its negative result be the same value.** No answer is not the same as no. Return found / absent / could-not-determine and make the third one loud — this is why the archive check exists at all.
-- **Suspect the checker before the corpus.** The first version of the liveness check reported 146 live sources as dead — Python's urllib had no CA bundle. If a check suddenly fails everywhere, that is the shape of an environment problem.
+- **A check must never let its failure path and its negative result be the same value.** No answer is not the same as no. Return found / absent / could-not-determine and make the third one loud. This is why the archive check exists at all.
+- **Suspect the checker before the corpus.** The first version of the liveness check reported 146 live sources as dead because Python's urllib had no CA bundle. If a check suddenly fails everywhere, that is the shape of an environment problem.
