@@ -146,14 +146,15 @@ This wiki is written with help from Claude, a model made by Anthropic. That is a
 
 Dense dashes make reference text read like slides, and many readers now take them as a sign of generic machine-written text. This wiki is written with AI assistance, stated openly in its authorship declaration, and every entry is sourced and approved by a person. The style should not get in the way of that work being read.
 
-Four uses stay as they are:
+Five uses stay as they are:
 
 - the separator between a term and its note in Related concepts (`Term — how it relates`)
 - the author and title cell of a Sources row, which is citation data
 - the generated Term status label
+- on this page, the separator in a heading or after an issue label
 - anything inside a quotation, which is reproduced as written
 
-Older entries still carry em dashes and are being revised in batches. `python3 scripts/build.py dashes` lists what remains, worst first. `build.py check` fails if an entry gains one, and a new entry starts at zero.
+No entry has em dashes in its prose, and `build.py check` fails if one gains any. `python3 scripts/build.py dashes` lists any it finds, worst first.
 
 ---
 
@@ -166,7 +167,7 @@ Older entries still carry em dashes and are being revised in batches. `python3 s
 A corpus this size decays in ways that are invisible from inside a single entry. Three tiers, by what each check needs and how fast the thing it watches actually moves.
 
 ### Every publish — automatic, blocking
-`python3 scripts/build.py check` fails the publish on schema gaps, README key-terms/categories/glossary/count desync, unresolved links, alias collisions, unknown tags, a term status that disagrees with its visible line, an unparseable confidence rating, any disagreement between the tracker export and the entries, a term register that no longer matches the tracker export (run `export-tracker.py` before `build.py write`, or the register is built from the old export), an entry holding more prose em dashes than its allowance in `scripts/dash-baseline.tsv`, and any prose em dash in a note under `notes/`, in `LESSONS.md` or in `MANIFESTO.md`, which have no allowance (see Writing style). It also fails when an entry, a note or one of those two documents cites a source that is missing from `scripts/registry-archive.tsv`, which means `export-tracker.py` was not run after the source was registered. **It also fails on a non-Latin script or invisible character anywhere in published content**, which includes entries, notes, README, CONTRIBUTING, `LESSONS.md`, `MANIFESTO.md` and the generated glossary. Accented Latin, Greek and symbols are deliberately not flagged; CJK, Cyrillic (the homoglyph risk, since U+0430 renders identically to a Latin `a`), Hebrew, Arabic, Devanagari, Thai, Hangul and zero-width characters are. Including the generated register is what catches a stray character that entered through a **sheet cell** rather than a file. `export-tracker.py` sweeps both sheets on every run for the same thing, because a registry cell reaches the repo only by being retyped and nothing else looks at it. Then the numbered steps in the publishing workflow: cross-reference sweep, tracker re-sort.
+`python3 scripts/build.py check` fails the publish on schema gaps, README key-terms/categories/glossary/count desync, unresolved links, alias collisions, unknown tags, a term status that disagrees with its visible line, an unparseable confidence rating, any disagreement between the tracker export and the entries, a term register that no longer matches the tracker export (run `export-tracker.py` before `build.py write`, or the register is built from the old export), an entry holding more prose em dashes than its allowance in `scripts/dash-baseline.tsv`, and any prose em dash in a note under `notes/`, in `LESSONS.md`, in `MANIFESTO.md` or on this page, which have no allowance (see Writing style). It also fails when an entry, a note, `LESSONS.md` or `MANIFESTO.md` cites a source that is missing from `scripts/registry-archive.tsv`, which means `export-tracker.py` was not run after the source was registered. **It also fails on a non-Latin script or invisible character anywhere in published content**, which includes entries, notes, README, CONTRIBUTING, `LESSONS.md`, `MANIFESTO.md` and the generated glossary. Accented Latin, Greek and symbols are deliberately not flagged; CJK, Cyrillic (the homoglyph risk, since U+0430 renders identically to a Latin `a`), Hebrew, Arabic, Devanagari, Thai, Hangul and zero-width characters are. Including the generated register is what catches a stray character that entered through a **sheet cell** rather than a file. `export-tracker.py` sweeps both sheets on every run for the same thing, because a registry cell reaches the repo only by being retyped and nothing else looks at it. Then the numbered steps in the publishing workflow: cross-reference sweep, tracker re-sort.
 
 It also fails if the [publishing diagram](#how-an-entry-gets-published) names a script or mode that does not exist, or leaves out a script that is not on its short list of exceptions.
 
