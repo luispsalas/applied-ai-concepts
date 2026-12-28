@@ -1,7 +1,7 @@
 <!--meta
 category: Observability & Governance
 short: How a high-risk AI system is certified before it goes on the EU market, and the fact that for most of them, the provider certifies itself
-aliases: [conformity assessment, notified body, CE marking, internal control, declaration of conformity, Annex VI, Annex VII, who certifies AI, third-party assessment]
+aliases: [conformity assessment, notified body, CE marking, internal control, declaration of conformity, Annex VI, Annex VII, who certifies AI, third-party assessment, post-market monitoring, post-market monitoring plan, regulatory sandbox, AI regulatory sandbox, supervised testing with a regulator]
 tags: [Regulatory, Data Governance, Evaluation]
 established: established
 -->
@@ -38,6 +38,21 @@ Conformity assessment is EU product-law machinery applied to AI: before a high-r
 
 **Two boundaries worth holding.** Conformity assessment is about the **provider** placing a system on the market; it is not the deployer-side obligation ([FRIA](fundamental-rights-impact-assessment.md), [algorithmic impact assessment](algorithmic-impact-assessment.md)). And it certifies conformity **at a point in time**, so a substantially modified system must be assessed again, and modification can also make the modifier the provider ([supply chain risk](supply-chain-risk-ai.md)).
 
+**Before the assessment: regulatory sandboxes.** An AI regulatory sandbox is a program run by a public authority. A provider develops and tests an innovative system there for a limited time, under supervision and following an agreed plan, normally before it goes on the market. A system already on sale can join if it is about to be substantially modified. The name is shared with the security technique that isolates running code ([sandboxing](sandboxing.md)), and the two are unrelated.
+
+- **What a participant gets.** The authority gives guidance, and on request a written proof of the activities completed. It also writes an exit report. A provider can use both as evidence in its conformity assessment, and market surveillance authorities and notified bodies must take them positively into account.
+- **What it does not give.** Neither document has the legal effect of a declaration of conformity. The provider stays liable for damage caused to others during the tests. Authorities will not fine it for infringing the Act if it follows the plan and terms and acts in good faith on the guidance.
+- **Who can join, and when.** Each member state must have at least one sandbox operating by 2 August 2027, a year later than first planned. Common rules adopted in November 2026 make the core services free for small and medium-sized companies, including start-ups, and give them priority.
+
+**After the assessment: post-market monitoring.** The provider of a high-risk system must keep collecting and analyzing data on how it performs for as long as it is in use, to check that it still meets the requirements and to correct it when it does not. The effort has to be proportionate to the technology and its risks.
+
+- **It is planned before release.** The monitoring plan is part of the technical documentation, so it has to exist when the system is assessed.
+- **It depends on the organizations using the system.** Deployers must monitor it according to its instructions and, where relevant, inform the provider. The provider may never see a problem that nobody reports.
+- **The template will be guidance.** The Act first promised a binding template for the plan. The 2026 amendment replaced it with guidance and a voluntary template, due by 2 September 2027.
+- **The start date needs care.** The amendment gives this duty no date of its own. It covers high-risk systems, so this entry reads it as starting when their requirements do.
+
+Monitoring looks for problems. Telling the authorities about a serious one is a separate duty with its own deadlines ([AI incident reporting](ai-incident-reporting.md)).
+
 ---
 
 ## Plain-language version
@@ -56,6 +71,8 @@ The law presents this as a starting point. The Commission can later require outs
 
 Two limits to remember. This is about the **provider** putting a system on the market, separate from the duties that fall on the organization *using* it. And it certifies the system as it was at that moment: change it substantially and it has to be assessed again.
 
+The law adds something on each side of that moment. **Before it**, a company can test a new system with a public authority watching and advising. That is a regulatory sandbox. It works like practicing with the examiner in the room, and it helps, but it is not the exam. **After it**, the company has to keep checking how the system behaves in real use and fix what goes wrong. That is post-market monitoring, and it lasts as long as the system does.
+
 ---
 
 ## AI literacy notes
@@ -68,6 +85,8 @@ Two limits to remember. This is about the **provider** putting a system on the m
 6. **This is a provider obligation**, distinct from deployer-side assessments.
 7. **Conformity is certified at a point in time**; substantial modification reopens it.
 8. **Modifying a system can make you its provider**, and therefore responsible for its assessment ([supply chain risk](supply-chain-risk-ai.md)).
+9. **Taking part in a regulatory sandbox is not approval.** "Tested in a sandbox" means that an authority supervised a project, and it does not mean that the system passed.
+10. **The provider's duty continues after the sale.** If you use a high-risk system, what you report back is part of how it stays safe.
 
 ---
 
@@ -84,6 +103,8 @@ Two limits to remember. This is about the **provider** putting a system on the m
 - Technical documentation assembled for assessment and then not maintained as the system changes
 - Fine-tuning or rebranding a third-party system with no thought to provider status ([fine-tuning](fine-tuning.md))
 - Conformity treated as the end of a process rather than a state to be maintained
+- A sandbox exit report presented to customers as a certificate
+- A monitoring plan written for the file, with no data coming back from the organizations that use the system
 
 **Practice:**
 - **Ask suppliers which point of Annex III or which product law applies, which route was used, and which standards were applied**, and record the answer. This one question separates a real assurance claim from an assumed one
@@ -92,6 +113,9 @@ Two limits to remember. This is about the **provider** putting a system on the m
 - Track which harmonised standards have been published for your system type. They give a presumption of conformity, and for biometrics they decide which route is open to you
 - Separate provider-side conformity from deployer-side assessment in your compliance mapping ([compliance](compliance-ai-systems.md))
 - Treat reassessment as triggered by substantial modification, and define in advance what your organization counts as substantial
+- **Ask a supplier for its post-market monitoring plan, and agree in the contract what you will report, to whom and how fast**
+- If you are a provider, decide which signals would trigger a correction before release ([model and data drift](model-data-drift.md), [observability](observability.md))
+- Consider a regulatory sandbox when it is unclear how the rules apply to a new system, and ask for the written proof at the end
 - **Do not present a CE mark to customers as third-party certification** unless a notified body was in fact involved
 
 **Key accountability owner:** the provider placing the system on the market and, where an organization rebrands or substantially modifies someone else's system, that organization, which may not realize the obligation has moved to it.
@@ -102,7 +126,7 @@ Two limits to remember. This is about the **provider** putting a system on the m
 
 ## Confidence level
 
-**High on the mechanism, which comes from the text of the law, and lower on how it will operate in practice.** Article 43's routes and conditions were checked against the published regulation and its 2026 amendment. Legal text is enough support for those claims, so no academic source is added. **Version 1.0 of this entry was wrong on one point:** it said that providers of all Annex III systems could choose between the two routes. That choice exists only for biometric systems. **What is genuinely uncertain is everything downstream of that**: when the remaining harmonised standards will be published, how much notified-body capacity will be available, and how "substantial modification" will be interpreted. The statement about published standards was checked in December 2026 and will go out of date. **Verify current guidance before relying on any route determination for a specific system.**
+**High on the mechanism, which comes from the text of the law, and lower on how it will operate in practice.** Article 43's routes and conditions were checked against the published regulation and its 2026 amendment. Legal text is enough support for those claims, so no academic source is added. **Version 1.0 of this entry was wrong on one point:** it said that providers of all Annex III systems could choose between the two routes. That choice exists only for biometric systems. **What is genuinely uncertain is everything downstream of that**: when the remaining harmonised standards will be published, how much notified-body capacity will be available, and how "substantial modification" will be interpreted. The statement about published standards was checked in December 2026 and will go out of date. **Post-market monitoring and regulatory sandboxes** come from the text of the Act, its 2026 amendment and the November 2026 sandbox rules. The start date for monitoring is this entry's reading, and official guidance may settle it. How many countries have a working sandbox was not checked. **Verify current guidance before relying on any route determination for a specific system.**
 
 ---
 
@@ -119,6 +143,9 @@ Two limits to remember. This is about the **provider** putting a system on the m
 - [Evaluation (AI Systems)](evaluation.md) — the evidence a conformity claim rests on
 - [Accountability (AI Systems)](accountability-ai-systems.md) — who signs the declaration
 - [Adversarial Examples](adversarial-examples.md) — a threat the EU AI Act names for high-risk systems
+- [AI Incident (Reporting)](ai-incident-reporting.md) — what happens when monitoring finds something serious
+- [Model & Data Drift](model-data-drift.md) — a common reason a system stops performing as it did when assessed
+- [Sandboxing](sandboxing.md) — the security technique that shares a name with regulatory sandboxes
 
 ---
 
@@ -127,8 +154,9 @@ Two limits to remember. This is about the **provider** putting a system on the m
 | ID | Source | Contribution to this entry |
 |---|---|---|
 | SRC-312 | European Parliament / Council of the EU — *EU AI Act, Article 43: Conformity assessment* (Reg. (EU) 2024/1689, 2024) · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The routes in this entry's table: paragraph 1 for biometrics, paragraph 2 for points 2 to 8 of Annex III (internal control only), paragraph 3 for regulated products, paragraph 4 on substantial modification and paragraph 6 on extending the third-party route. |
-| SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The surrounding regime (risk tiers, provider obligations, CE marking and the declaration of conformity) that gives the assessment its consequences, and Recital 125 on why third-party assessment is limited. |
-| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | The new dates for high-risk requirements, and the rewritten Art. 43(3) on AI inside regulated products. |
+| SRC-129 | European Parliament / Council of the EU — *EU Artificial Intelligence Act (Regulation (EU) 2024/1689)* · [link](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) | The surrounding regime (risk tiers, provider obligations, CE marking and the declaration of conformity) that gives the assessment its consequences, Recital 125 on why third-party assessment is limited, Article 57 on regulatory sandboxes, Article 72 on post-market monitoring and Article 26(5) on what deployers must monitor. |
+| SRC-497 | European Parliament / Council of the EU — *Regulation (EU) 2026/1744 (Digital Omnibus on AI)*, amending the AI Act (2026) · [link](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | The new dates for high-risk requirements, the rewritten Art. 43(3) on AI inside regulated products, the later deadline for sandboxes, and the guidance that replaces a binding template for the monitoring plan. |
+| SRC-751 | European Commission — *Implementing Regulation (EU) 2026/2487 on AI regulatory sandboxes* (November 10, 2026) · [link](https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj) | Common rules for sandboxes: free core services for smaller companies, the plan, and the limited legal effect of the written proof and exit report. |
 | SRC-671 | European Commission — *Implementing Decision (EU) 2026/2274 on the harmonised standards for high-risk AI systems* (2026) · [link](https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj) | The first harmonised standard published for the AI Act, EN 18286:2026 on quality management systems. |
 | SRC-169 | ISO/IEC JTC 1/SC 42 — *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system* (2023) · [link](https://www.iso.org/standard/81230.html) | The management-system standard relevant to the Annex VII route, which assesses the quality management system alongside the technical documentation. ⚠️ Paywalled standard. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | The non-EU comparison point: a voluntary framework with no conformity mechanism at all, which is what makes the EU's mandatory, marked, declared route distinctive rather than typical. |
@@ -146,4 +174,4 @@ Two limits to remember. This is about the **provider** putting a system on the m
 
 ---
 
-*Last updated: v1.1 · December 2026*
+*Last updated: v1.2 · December 2026*
