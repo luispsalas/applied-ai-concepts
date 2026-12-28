@@ -3470,6 +3470,7 @@
         "human-in-the-loop",
         "persistent-synthesis",
         "rag",
+        "supply-chain-risk-ai",
         "verification"
       ],
       "sources": [
@@ -5437,14 +5438,17 @@
         "what is the AI allowed to do",
         "access control for AI",
         "authorization",
-        "guardrails on actions"
+        "guardrails on actions",
+        "excessive agency",
+        "too many permissions",
+        "over-permissioned agent"
       ],
       "tags": [
         "Security",
         "Agents",
         "Data Governance"
       ],
-      "version": "v1.2",
+      "version": "v1.3",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
@@ -5457,6 +5461,8 @@
         "jailbreak",
         "loss-of-control",
         "multi-agent-systems",
+        "prompt-injection",
+        "sandboxing",
         "tool-use"
       ],
       "sources": [
@@ -5466,6 +5472,7 @@
         "SRC-104",
         "SRC-160",
         "SRC-622",
+        "SRC-625",
         "SRC-704"
       ],
       "path": "concepts/permission-model-ai.md"
@@ -5870,13 +5877,17 @@
         "prompt hijacking",
         "injection attack",
         "malicious input",
-        "promptware"
+        "promptware",
+        "tool poisoning",
+        "tool poisoning attack",
+        "poisoned tool description",
+        "MCP tool poisoning"
       ],
       "tags": [
         "Security",
         "Prompting"
       ],
-      "version": "v1.4",
+      "version": "v1.5",
       "updated": "December 2026",
       "related": [
         "adversarial-examples",
@@ -5889,7 +5900,9 @@
         "human-in-the-loop",
         "lethal-trifecta",
         "memory-ai-systems",
-        "permission-model-ai"
+        "permission-model-ai",
+        "supply-chain-risk-ai",
+        "tool-use"
       ],
       "sources": [
         "SRC-146",
@@ -5897,11 +5910,14 @@
         "SRC-487",
         "SRC-488",
         "SRC-489",
+        "SRC-611",
         "SRC-625",
         "SRC-626",
         "SRC-627",
         "SRC-628",
-        "SRC-702"
+        "SRC-702",
+        "SRC-757",
+        "SRC-758"
       ],
       "path": "concepts/prompt-injection.md"
     },
@@ -6767,6 +6783,12 @@
         "third-party model risk",
         "upstream risk",
         "AI BOM",
+        "AIBOM",
+        "AI bill of materials",
+        "SBOM for AI",
+        "package hallucination",
+        "slopsquatting",
+        "hallucinated packages",
         "where did this model come from"
       ],
       "tags": [
@@ -6774,13 +6796,14 @@
         "Regulatory",
         "Data Governance"
       ],
-      "version": "v1.0",
-      "updated": "September 2026",
+      "version": "v1.1",
+      "updated": "December 2026",
       "related": [
         "compliance-ai-systems",
         "data-provenance-lineage",
         "fine-tuning",
         "frontier-ai",
+        "hallucination",
         "model-card-system-card",
         "model-version-update",
         "model-weight-security",
@@ -6788,13 +6811,19 @@
         "shadow-ai",
         "sovereign-ai",
         "systemic-risk-ai",
-        "training-data"
+        "training-data",
+        "vibe-coding"
       ],
       "sources": [
         "SRC-001",
         "SRC-269",
         "SRC-301",
-        "SRC-302"
+        "SRC-302",
+        "SRC-752",
+        "SRC-753",
+        "SRC-754",
+        "SRC-755",
+        "SRC-756"
       ],
       "path": "concepts/supply-chain-risk-ai.md"
     },
@@ -7609,6 +7638,7 @@
         "human-responsibility-in-ai-use",
         "prompt-engineering",
         "shadow-ai",
+        "supply-chain-risk-ai",
         "verification"
       ],
       "sources": [

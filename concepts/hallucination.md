@@ -86,6 +86,7 @@ Grounding strategies (RAG, retrieval from verified sources, tool use) reduce hal
 - [Verification](verification.md) — the instance-level check hallucination is most often expected to fail past
 - [Grounding](grounding.md) — the practice of anchoring model outputs to verified external sources
 - [Retrieval-Augmented Generation (RAG)](rag.md) — a technical pattern that reduces hallucination by providing the model with retrieved reference material
+- [Supply Chain Risk (AI)](supply-chain-risk-ai.md) — covers invented package names that an attacker could register
 
 ---
 

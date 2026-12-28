@@ -122,6 +122,7 @@ Writing down what you want before the AI starts is a good habit, as it is with a
 - [Prompt Engineering](prompt-engineering.md) — stating intent clearly, which a specification does at greater length
 - [AI Agent](ai-agent.md) — the kind of system that now does much of the building
 - [Shadow AI](shadow-ai.md) — homemade tools that reach real data without approval
+- [Supply Chain Risk (AI)](supply-chain-risk-ai.md) — covers invented package names that an attacker could register
 
 ---
 
