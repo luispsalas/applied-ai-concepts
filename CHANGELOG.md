@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.24 — December 2026
+
+**Three entries expanded. Count stays at 172.**
+
+- [Supply Chain Risk (AI)](concepts/supply-chain-risk-ai.md)
+- [Prompt Injection](concepts/prompt-injection.md)
+- [Permission Model (AI)](concepts/permission-model-ai.md)
+
+**Four security terms that readers meet in agent projects.** The supply chain entry now explains package hallucination, where a coding model recommends software that does not exist, and the AI bill of materials, a list of what is inside a system. Prompt injection covers tool poisoning, where the description of a tool carries hidden orders. The permission model covers excessive agency and separates its three causes. Each addition says what has been measured and what has not.
+
 ## v2.23 — December 2026
 
 **One entry expanded. Count stays at 172.**

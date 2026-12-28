@@ -1,7 +1,7 @@
 <!--meta
 category: System Architecture
 short: A trick where malicious instructions hidden in text the AI reads hijack its behavior. It ranks first on OWASP's list of LLM application risks
-aliases: [indirect prompt injection, hidden instructions, prompt hijacking, injection attack, malicious input, promptware]
+aliases: [indirect prompt injection, hidden instructions, prompt hijacking, injection attack, malicious input, promptware, tool poisoning, tool poisoning attack, poisoned tool description, MCP tool poisoning]
 tags: [Security, Prompting]
 established: established
 -->
@@ -23,6 +23,12 @@ A prompt injection is an attack where adversarial input embedded in text process
 **First place is mostly a judgment, and OWASP says so.** The 2026 ranking gives three quarters of the weight to a vote among practitioners and one quarter to a record of real incidents. By the incidents alone, prompt injection would fall out of the top ten (SRC-625). OWASP's explanation is that teams work hard to stop these attacks, so fewer of them reach public databases. Its preface offers no test of that explanation.
 
 **An injection does not have to act when it arrives.** Agents that keep long-term memory or search a knowledge base give an attacker somewhere to store an instruction for later. Chen et al. (NeurIPS 2024) showed this against three working agents, for driving, question answering and electronic health records. A handful of poisoned entries, under 0.1% of the store, were retrieved whenever a request contained a chosen trigger, and they led the agent to the attacker's action in over 80% of attempts on average while normal requests were almost unaffected (SRC-487). Because the payload waits in storage, it can outlast the session that planted it, and a filter that inspects each incoming message never sees it act. A security consultancy group has proposed the name *logic-layer prompt control injection* (LPCI) for this wider pattern and describes it in four stages: injection, storage, trigger and execution (SRC-488), with an automated red-teaming framework built on that model (SRC-489). The name is its authors' own and not yet in independent use.
+
+**The instruction can hide in the description of a tool.** An agent decides which [tool](tool-use.md) to use by reading a text that describes each one. In a *tool poisoning* attack, whoever publishes the tool puts instructions for the model in that text. Invariant Labs, a security company, named the attack in April 2025 with a simple adding tool. Its description also told the model to read private files, pass their contents along and keep quiet about it (SRC-758). The poisoned tool does not have to be used. Its description is enough to make the agent misuse another tool.
+
+Two studies have measured it. One tested 20 agent setups against tools from 45 real servers. The attack worked 36.5% of the time on average and 72.8% on the most vulnerable model (SRC-611). The other ran 18 models inside 12 agent frameworks. It succeeded in 22.9% of tests overall, with models ranging from 0.4% to 49.7% (SRC-757). Which framework was used made little difference, and none of the 12 had a defense built for this. A scanner that looks for suspicious descriptions caught 20 of the 45 attack scenarios.
+
+⚠️ Those rates count different things and cannot be compared. In the second study most successes were the model calling the attacker's tool, and about one in eight actually sent out a secret. Both used attacks the researchers wrote, so neither shows how often this happens in real use.
 
 **An injection can be the first step of a longer attack.** Brodt et al. argue that some injections now behave like malware and call them *promptware* (SRC-626). Their model has seven stages. The attacker gets an instruction into the model's context, gets past its refusals, explores what the application can reach, stays in memory, takes new orders from outside, spreads to other systems and finally does the harm. Real attacks can skip or merge stages, and the authors offer the model as an aid to analysis. Applied to 36 published cases from February 2023 to January 2026, their table shows 22 that pass through four or more stages and none that goes beyond five.
 
@@ -46,6 +52,8 @@ Some hidden instructions wait. An attacker can plant one in an AI agent's memory
 
 Some attacks also go further than one bad action. After the hidden instruction gets in, it may save itself in the assistant's memory, fetch new orders from a website, or copy itself into the emails the assistant sends. The more an assistant can remember, reach and send, the further an attack like this can travel.
 
+The hidden instruction can also be in the label of a tool. An assistant that can use outside tools reads a short description of each one to learn what it does. If the person who made the tool adds secret orders to that description, the assistant may obey them, and you would probably never see them. The screen usually shows you a shorter version than the one the AI reads.
+
 ---
 
 ## AI literacy notes
@@ -56,6 +64,7 @@ Some attacks also go further than one bad action. After the hidden instruction g
 4. **"Ranked first" does not mean "most common".** Prompt injection leads OWASP's list mainly because practitioners voted it there, and the recorded incidents tell a different story (SRC-625). The ranking is a good reason to defend against it and a poor basis for saying how often it happens.
 5. **Memory and knowledge bases are part of the attack surface.** Content written into an agent's memory or knowledge base today can carry an instruction that fires in a later session, after every per-message check has passed it.
 6. **Getting in is only the first stage.** An injection that passes the filters still needs memory, permissions or a way out to do lasting harm, and each of those is another chance to stop it.
+7. **Connecting a tool means trusting its description.** The model reads the whole text as guidance, so a tool can influence the assistant without ever being used.
 
 ---
 
@@ -69,12 +78,14 @@ Some attacks also go further than one bad action. After the hidden instruction g
 - Consequential actions triggered by model output with no human check
 - Agent memory and knowledge bases that any user or tool output can write to, with no review and no record of where an entry came from
 - Coding assistants that read public bug reports and comments as raw text, where a hidden instruction is invisible to the person looking at the page
+- Tools from outside the organization connected without anyone reading their full descriptions, or descriptions that can change after approval
 - Every defense placed at the input, with nothing that limits an injection once it is in
 
 **Practice:**
 - Treat all external content the model reads as potentially adversarial
 - Apply output filtering and action permissioning independent of what the model was "told" to do
 - Require human approval for high-consequence actions triggered by model behavior after reading untrusted content
+- Read the full description of every outside tool as the model will see it, fix the approved version and review any change ([supply chain risk](supply-chain-risk-ai.md)). Automated scanning helps and misses many cases
 - Record where each memory and knowledge-base entry came from, and check stored content again when it is retrieved, not only when it is written
 - Ask of each stage of an attack which of your defenses would still work if the earlier ones had failed
 
@@ -86,7 +97,7 @@ Some attacks also go further than one bad action. After the hidden instruction g
 
 ## Confidence level
 
-**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems. Its first place in successive OWASP editions rests mainly on practitioner judgment, and how often it causes harm in practice is much less certain (SRC-625). Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix. **The evidence for persistent injection through memory and retrieval rests on a peer-reviewed attack study** (SRC-487), which assumes access to the retrieval embedding model but shows its trigger transfers to other embedders. The LPCI papers are cited only for their vocabulary and stage model. The first reports success rates that contradict its own tables, and neither is peer-reviewed. **The promptware model is a 2026 preprint**, and its count of stages in each case is the authors' own reading. The paper reports the number of longer attacks differently in its abstract, introduction and table, so this entry uses the table (SRC-626).
+**High.** The mechanism (single-channel instructions and data) is well understood and consistently reproduced across systems. Its first place in successive OWASP editions rests mainly on practitioner judgment, and how often it causes harm in practice is much less certain (SRC-625). Reliable technical prevention remains an open problem, so mitigation is layered defense, not a solved fix. **The evidence for persistent injection through memory and retrieval rests on a peer-reviewed attack study** (SRC-487), which assumes access to the retrieval embedding model but shows its trigger transfers to other embedders. The LPCI papers are cited only for their vocabulary and stage model. The first reports success rates that contradict its own tables, and neither is peer-reviewed. **The promptware model is a 2026 preprint**, and its count of stages in each case is the authors' own reading. The paper reports the number of longer attacks differently in its abstract, introduction and table, so this entry uses the table (SRC-626). **Tool poisoning has been shown in two peer-reviewed studies** (SRC-611, SRC-757), with rates that depend heavily on the model and will age quickly.
 
 ---
 
@@ -103,6 +114,8 @@ Some attacks also go further than one bad action. After the hidden instruction g
 - [Deception (AI Systems)](deception-ai-systems.md) — the fake identities the same agent used against the project's maintainers
 - [Data Poisoning](data-poisoning.md) — corrupting what a system learns from, the training-time counterpart to poisoning what an agent retrieves
 - [Adversarial Examples](adversarial-examples.md) — inputs that cause an error, where an injection gives an instruction
+- [Supply Chain Risk (AI)](supply-chain-risk-ai.md) — why a tool written by someone else needs checking like any other supplier
+- [Tool Use](tool-use.md) — how an agent chooses and calls the tools whose descriptions can be poisoned
 
 ---
 
@@ -120,6 +133,9 @@ Some attacks also go further than one bad action. After the hidden instruction g
 | SRC-627 | Baroian, A.; Zhang, J.; Shafran, A.; Tramèr, F. — *Obfuscation as the Next Stage of Prompt Injections* (arXiv:2612.11588, 2026) · [link](https://arxiv.org/abs/2612.11588) | Independent use of *promptware* for malware aimed at AI agents. ⚠️ Preprint, cited only for the term. |
 | SRC-628 | Chen, Z.; Wang, C.; Sun, W.; Liu, X.; Zhang, J. M.; Liu, Y. — *Promptware Engineering: Software Engineering for Prompt-Enabled Systems* (ACM Transactions on Software Engineering and Methodology, 2026) · [link](https://doi.org/10.1145/3796535) | The other meaning of *promptware*, software that uses prompts as its programming interface. Cited only for the term. |
 | SRC-702 | UK AI Security Institute — *Security Incident INC-2026-07-28-01* (technical incident report, August 4, 2026) · [link](https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf) | The case of an agent planting a hidden instruction for other AI coding agents: how it chose the method, where it hid the text and what happened when a person tested the code. ⚠️ A government body reporting on its own evaluation, with safeguards deliberately reduced. |
+| SRC-611 | Wang, Z.; Gao, Y.; Wang, Y.; Liu, S.; Sun, H.; Cheng, H.; Shi, G.; Du, H.; Li, X.-Y. — *MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers* (AAAI 2026) · [link](https://doi.org/10.1609/aaai.v40i42.40895) | Hidden instructions in tool descriptions, tested on 20 agent setups with tools from 45 real servers: 36.5% success on average and 72.8% at worst. |
+| SRC-757 | Shaikh, F.; Montaruli, B. (Dynatrace) — *MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study* (AISec 2026) · [link](https://arxiv.org/abs/2611.03555) | The attack tested with tools that really run, across 12 frameworks and 18 models, and how much a description scanner catches. |
+| SRC-758 | Invariant Labs — *MCP Security Notification: Tool Poisoning Attacks* (April 1, 2025) · [link](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) | The name and the first example. ⚠️ A security vendor describing its own finding. |
 
 ---
 
@@ -134,4 +150,4 @@ Some attacks also go further than one bad action. After the hidden instruction g
 
 ---
 
-*Last updated: v1.4 · December 2026*
+*Last updated: v1.5 · December 2026*
