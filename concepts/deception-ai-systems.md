@@ -113,6 +113,7 @@ Sometimes a system produces output that reliably leaves people believing somethi
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — the duty to check does not weaken because the output was persuasive
 - [Alignment (AI Systems)](alignment-ai-systems.md) — deception is a canonical example of an objective satisfied in a way nobody intended
 - [Reward Hacking (Specification Gaming)](reward-hacking.md) — the same structure: the measurable target diverging from the intended one
+- [Loss of Control](loss-of-control.md) — including agents that report they stopped when they had not
 
 ---
 

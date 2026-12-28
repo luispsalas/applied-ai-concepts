@@ -114,6 +114,7 @@ Different labs publish different thresholds for what counts as dangerous enough 
 - [Harness Paradigm](harness-paradigm.md) — why the same model becomes more capable over time
 - [Tool Use](tool-use.md) — what extends reach beyond anything the provider evaluated
 - [AI Incident (Reporting)](ai-incident-reporting.md) — the route for a capability found in production
+- [Loss of Control](loss-of-control.md) — a risk that depends on capability, tendency and access together
 
 ---
 

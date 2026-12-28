@@ -108,6 +108,7 @@ That is the useful reframe: agency is not something a system *has*, it is someth
 - [Verification](verification.md) — an oversight step is only real if performing it is affordable
 - [Compliance (AI Systems)](compliance-ai-systems.md) — where Art. 14 obligations are demonstrated
 - [Types of AI Systems](types-of-ai-systems.md) — autonomy is one of the axes that taxonomy turns on
+- [Loss of Control](loss-of-control.md) — what is at stake when a system acts beyond its limits
 
 ---
 

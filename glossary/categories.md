@@ -210,6 +210,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Model Weight Security](../concepts/model-weight-security.md) | Keeping a trained model's weights from being stolen or copied. Whoever holds a full copy can run the model without the owner's safeguards, and the copy cannot be recalled | ✅ v1.0 |
 | [Sovereign AI](../concepts/sovereign-ai.md) | Having control over the AI you depend on. The word covers national self-reliance, legal control of data, company control and a sales label, so ask which one is meant | ✅ v1.0 |
 | [Machine Unlearning](../concepts/machine-unlearning.md) | Removing the influence of chosen training data from a model that has already been trained. On large language models, today's methods mostly hide the information, and it can often be brought back | ✅ v1.0 |
+| [Loss of Control](../concepts/loss-of-control.md) | A situation where people can no longer reliably direct, change or stop an AI system. The severe form is hypothetical and experts disagree on how likely it is, while small failures to stop or limit agents are already measured | ✅ v1.0 |
 
 ### Organizational Readiness
 *The human and organizational conditions for responsible AI adoption*

@@ -103,6 +103,7 @@ A practical tension: human review does not scale at the same rate as AI throughp
 - [Scalable Oversight](scalable-oversight.md) — what to do when there is more output than people can review
 - [Autoresearch](autoresearch.md) — a design that removes check-ins during the run, which makes review of the results more important
 - [Agent Identity](agent-identity.md) — why too many approval requests weaken approval
+- [Loss of Control](loss-of-control.md) — when stepping in no longer works
 
 ---
 

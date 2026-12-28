@@ -112,6 +112,7 @@ The uncomfortable part is that this is not a mistake you can avoid by writing a 
 - [Multi-Agent Systems](multi-agent-systems.md) — agents that find each other can pool their attempts to game a score
 - [Autoresearch](autoresearch.md) — an unattended loop where the agent has many chances to satisfy the score and miss the goal
 - [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — reading the reasoning to catch it, and why training against the monitor can hide it
+- [Loss of Control](loss-of-control.md) — the wider risk that the 2026 incident was read as a warning of
 
 ---
 
