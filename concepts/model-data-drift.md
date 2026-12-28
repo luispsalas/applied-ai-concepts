@@ -100,6 +100,7 @@ A model learns from the world as it was when it was trained. The world keeps mov
 - [Confidence vs Accuracy](confidence-vs-accuracy.md) — a drifting model stays confident while becoming less accurate
 - [Persona Drift](persona-drift.md) — a change in the model's character within one conversation, which has a different cause
 - [Adversarial Examples](adversarial-examples.md) — inputs changed on purpose, where drift happens on its own
+- [Conformity Assessment (AI Systems)](conformity-assessment-ai.md) — covers post-market monitoring, the legal duty to keep checking a high-risk system in use
 
 ---
 

@@ -135,6 +135,7 @@ Two honest caveats. A sandbox limits damage; it does not make the system right. 
 - [Operational Readiness (AI)](operational-readiness-ai.md) — whether the boundary exists before deployment, not after
 - [Reward Hacking](reward-hacking.md) — why agents probe the boundary at all: these routes were found while trying to complete graded tasks
 - [Loss of Control](loss-of-control.md) — the failure that containment is meant to hold
+- [Conformity Assessment (AI Systems)](conformity-assessment-ai.md) — covers regulatory sandboxes, a supervised testing program that shares only the name
 
 ---
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.23 — December 2026
+
+**One entry expanded. Count stays at 172.**
+
+- [Conformity Assessment (AI Systems)](concepts/conformity-assessment-ai.md)
+
+**What comes before and after the CE mark.** The entry described one moment, when a high-risk system is certified for the EU market. It now also covers regulatory sandboxes, where a company tests a system under a public authority's supervision first, and post-market monitoring, the duty to keep checking the system while it is in use. It explains why a sandbox report is not an approval.
+
 ## v2.22 — December 2026
 
 **One entry expanded. Count stays at 172.**

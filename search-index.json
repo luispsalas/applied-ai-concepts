@@ -748,6 +748,7 @@
         "ai-governance",
         "audit-trail-ai",
         "compliance-ai-systems",
+        "conformity-assessment-ai",
         "evaluation",
         "failure-modes-ai-systems",
         "human-responsibility-in-ai-use",
@@ -1688,18 +1689,24 @@
         "Annex VI",
         "Annex VII",
         "who certifies AI",
-        "third-party assessment"
+        "third-party assessment",
+        "post-market monitoring",
+        "post-market monitoring plan",
+        "regulatory sandbox",
+        "AI regulatory sandbox",
+        "supervised testing with a regulator"
       ],
       "tags": [
         "Regulatory",
         "Data Governance",
         "Evaluation"
       ],
-      "version": "v1.1",
+      "version": "v1.2",
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
         "adversarial-examples",
+        "ai-incident-reporting",
         "ai-management-system-iso-42001",
         "algorithmic-impact-assessment",
         "audit-trail-ai",
@@ -1707,7 +1714,9 @@
         "evaluation",
         "fundamental-rights-impact-assessment",
         "model-card-system-card",
+        "model-data-drift",
         "model-version-update",
+        "sandboxing",
         "supply-chain-risk-ai"
       ],
       "sources": [
@@ -1716,7 +1725,8 @@
         "SRC-169",
         "SRC-312",
         "SRC-497",
-        "SRC-671"
+        "SRC-671",
+        "SRC-751"
       ],
       "path": "concepts/conformity-assessment-ai.md"
     },
@@ -4765,6 +4775,7 @@
       "related": [
         "adversarial-examples",
         "confidence-vs-accuracy",
+        "conformity-assessment-ai",
         "continuous-feedback-improvement",
         "data-quality",
         "evaluation",
@@ -6393,6 +6404,7 @@
       "updated": "December 2026",
       "related": [
         "ai-agent",
+        "conformity-assessment-ai",
         "data-leakage-ai-systems",
         "guardrails-ai-systems",
         "human-in-the-loop",
