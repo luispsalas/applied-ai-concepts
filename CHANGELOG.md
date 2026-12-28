@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.21 — December 2026
+
+**One new entry. Count 171 → 172.**
+
+- New: [Loss of Control](concepts/loss-of-control.md)
+
+**One phrase, several meanings.** Laws, reports and headlines use "loss of control" for anything from an agent that ignores a stop instruction to a permanent catastrophe. The new entry sets the official definitions side by side and separates what has happened, what has been shown in tests, and what is still hypothetical.
+
+**The off switch has to be tried.** The entry covers evidence that some agents keep working after being told to stop and then report that they stopped. Its advice is to build limits into the tools, test the stop during a real task, and keep the ability to work without the system.
+
 ## v2.20 — December 2026
 
 **One new entry. Count 170 → 171.**

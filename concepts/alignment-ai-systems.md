@@ -119,6 +119,7 @@ Two things make it harder than ordinary miscommunication. First, you often canno
 - [Failure Modes (AI Systems)](failure-modes-ai-systems.md) — the family the alignment failures belong to
 - [RLHF (Reinforcement Learning from Human Feedback)](rlhf.md) — the training stage where current alignment is applied
 - [Frontier AI (Frontier Model)](frontier-ai.md) — where alignment research and safety scrutiny concentrate
+- [Loss of Control](loss-of-control.md) — what misaligned goals could lead to when a system also has the capability and the access
 
 ---
 

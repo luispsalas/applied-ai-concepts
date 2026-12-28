@@ -105,6 +105,7 @@ Outside the legal sense, the phrase describes something the law does not cover a
 - [Model/Data Drift](model-data-drift.md) — a provider changing a model underneath you is the everyday version of dependency risk
 - [Frontier AI (Frontier Model)](frontier-ai.md) — the informal category the regulatory one formalizes
 - [Model Version & Update](model-version-update.md) — the mechanism by which provider dependency becomes a live operational issue
+- [Loss of Control](loss-of-control.md) — one of the four systemic risks in the EU Code of Practice
 
 ---
 

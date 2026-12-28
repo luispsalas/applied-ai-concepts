@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 171,
+  "count": 172,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -176,6 +176,7 @@
         "human-ai-collaboration-model",
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "multi-agent-systems",
         "permission-model-ai",
         "power-seeking",
@@ -750,6 +751,7 @@
         "evaluation",
         "failure-modes-ai-systems",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "observability",
         "red-teaming"
       ],
@@ -957,6 +959,7 @@
         "frontier-ai",
         "guardrails-ai-systems",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "model-data-drift",
         "power-seeking",
         "reward-hacking",
@@ -1172,6 +1175,7 @@
         "human-ai-collaboration-model",
         "human-in-the-loop",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "sycophancy-llms",
         "trust-calibration",
         "verification"
@@ -2185,6 +2189,7 @@
         "frontier-ai",
         "harness-paradigm",
         "jailbreak",
+        "loss-of-control",
         "red-teaming",
         "systemic-risk-ai",
         "tool-use"
@@ -2524,6 +2529,7 @@
         "failure-modes-ai-systems",
         "hallucination",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "red-teaming",
         "reward-hacking",
         "sycophancy-llms"
@@ -3616,6 +3622,7 @@
         "hallucination",
         "harness-paradigm",
         "human-responsibility-in-ai-use",
+        "loss-of-control",
         "scalable-oversight"
       ],
       "sources": [
@@ -4194,6 +4201,58 @@
         "SRC-419"
       ],
       "path": "concepts/local-llms.md"
+    },
+    {
+      "slug": "loss-of-control",
+      "term": "Loss of Control",
+      "category": "Observability & Governance",
+      "essence": "A situation where people can no longer reliably direct, change or stop an AI system. The most severe version has not happened, and smaller failures to limit or stop AI agents have.",
+      "short": "A situation where people can no longer reliably direct, change or stop an AI system. The severe form is hypothetical and experts disagree on how likely it is, while small failures to stop or limit agents are already measured",
+      "aliases": [
+        "loss of control risk",
+        "losing control of AI",
+        "loss of human control",
+        "AI escaping human control",
+        "uncontrollable AI",
+        "AI that cannot be stopped",
+        "active loss of control",
+        "passive loss of control",
+        "can we turn off AI"
+      ],
+      "tags": [
+        "Safety",
+        "Regulatory",
+        "Agents"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "agency-ai-systems",
+        "ai-incident-reporting",
+        "alignment-ai-systems",
+        "automation-bias",
+        "dangerous-capability",
+        "deception-ai-systems",
+        "human-in-the-loop",
+        "multi-agent-systems",
+        "permission-model-ai",
+        "power-seeking",
+        "reward-hacking",
+        "sandboxing",
+        "scalable-oversight",
+        "systemic-risk-ai"
+      ],
+      "sources": [
+        "SRC-472",
+        "SRC-500",
+        "SRC-559",
+        "SRC-742",
+        "SRC-743",
+        "SRC-744",
+        "SRC-745",
+        "SRC-746"
+      ],
+      "path": "concepts/loss-of-control.md"
     },
     {
       "slug": "machine-unlearning",
@@ -4786,6 +4845,7 @@
         "audit-trail-ai",
         "failure-modes-ai-systems",
         "harness-paradigm",
+        "loss-of-control",
         "observability",
         "orchestration-ai-systems",
         "reward-hacking",
@@ -5370,6 +5430,7 @@
         "guardrails-ai-systems",
         "human-in-the-loop",
         "jailbreak",
+        "loss-of-control",
         "multi-agent-systems",
         "tool-use"
       ],
@@ -5543,6 +5604,7 @@
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
         "human-in-the-loop",
+        "loss-of-control",
         "multi-agent-systems",
         "permission-model-ai",
         "reward-hacking",
@@ -6224,6 +6286,7 @@
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
         "human-in-the-loop",
+        "loss-of-control",
         "model-version-update",
         "multi-agent-systems",
         "observability",
@@ -6321,6 +6384,7 @@
         "human-in-the-loop",
         "jailbreak",
         "lethal-trifecta",
+        "loss-of-control",
         "multi-agent-systems",
         "operational-readiness-ai",
         "permission-model-ai",
@@ -6417,6 +6481,7 @@
         "evaluation",
         "frontier-ai",
         "human-in-the-loop",
+        "loss-of-control",
         "rlhf",
         "scalability-ai-systems",
         "synthetic-media-deepfakes",
@@ -6910,6 +6975,7 @@
         "evaluation",
         "frontier-ai",
         "local-llms",
+        "loss-of-control",
         "model-data-drift",
         "model-version-update",
         "operational-readiness-ai",

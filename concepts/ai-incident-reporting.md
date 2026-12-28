@@ -125,6 +125,7 @@ AI companies have started to try something similar. In October 2026 a group host
 - [Evaluation (AI Systems)](evaluation.md) — where incident learnings become permanent checks
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — the duty to notice, report, and answer does not transfer to the system
 - [AI Governance](ai-governance.md) — incident response is a core governance function, not an operational afterthought
+- [Loss of Control](loss-of-control.md) — a reportable incident in California when it causes death or injury
 
 ---
 

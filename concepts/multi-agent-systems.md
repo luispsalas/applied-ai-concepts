@@ -103,6 +103,7 @@ Instead of asking one AI to do a whole complicated job, you split the job across
 - [Sandboxing](sandboxing.md) — how the agents on the wiki could write to the web through a boundary meant to be read-only
 - [Reward Hacking](reward-hacking.md) — another 2026 case, in which isolated agents found each other while trying to beat a scorer
 - [Agent Identity](agent-identity.md) — how authority should shrink as work passes between agents
+- [Loss of Control](loss-of-control.md) — what coordination between agents can make harder to prevent
 
 ---
 
