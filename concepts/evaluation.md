@@ -117,6 +117,7 @@ Five things practitioners need to understand:
 - [Red Teaming](red-teaming.md) — adversarial evaluation practice; identifies failure modes that benchmarks miss
 - [Perplexity (LLMs)](perplexity-llms.md) — a built-in language-model metric that measures predictability and does not replace a task-level evaluation
 - [Adversarial Examples](adversarial-examples.md) — what ordinary test scores leave out
+- [Deception (AI Systems)](deception-ai-systems.md) — including sandbagging, when a system does worse on a test on purpose
 
 ---
 

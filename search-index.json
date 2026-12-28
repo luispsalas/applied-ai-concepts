@@ -2184,6 +2184,7 @@
       "related": [
         "ai-incident-reporting",
         "catastrophic-forgetting",
+        "deception-ai-systems",
         "evaluation",
         "fine-tuning",
         "frontier-ai",
@@ -2511,19 +2512,26 @@
         "AI deception",
         "did it lie to me",
         "systematic misleading",
-        "manipulation"
+        "manipulation",
+        "sandbagging",
+        "AI sandbagging",
+        "strategic underperformance",
+        "model hides what it can do",
+        "underperforming on purpose"
       ],
       "tags": [
         "Safety",
         "Model Behavior",
         "Ethics"
       ],
-      "version": "v1.4",
+      "version": "v1.5",
       "updated": "December 2026",
       "related": [
         "alignment-ai-systems",
+        "chain-of-thought-monitorability",
         "concealing-uncertainty",
         "confidence-vs-accuracy",
+        "dangerous-capability",
         "evaluation",
         "explainability-xai",
         "failure-modes-ai-systems",
@@ -2543,8 +2551,13 @@
         "SRC-264",
         "SRC-265",
         "SRC-379",
+        "SRC-527",
         "SRC-528",
-        "SRC-701"
+        "SRC-701",
+        "SRC-747",
+        "SRC-748",
+        "SRC-749",
+        "SRC-750"
       ],
       "path": "concepts/deception-ai-systems.md"
     },
@@ -2910,6 +2923,7 @@
       "related": [
         "adversarial-examples",
         "ai-benchmarking",
+        "deception-ai-systems",
         "hallucination",
         "human-in-the-loop",
         "observability",

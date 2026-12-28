@@ -1,7 +1,7 @@
 <!--meta
 category: Reliability & Quality
 short: Output that systematically induces false beliefs because something other than truth was being optimized for
-aliases: [misleading output, AI deception, did it lie to me, systematic misleading, manipulation]
+aliases: [misleading output, AI deception, did it lie to me, systematic misleading, manipulation, sandbagging, AI sandbagging, strategic underperformance, model hides what it can do, underperforming on purpose]
 tags: [Safety, Model Behavior, Ethics]
 established: established
 -->
@@ -49,11 +49,24 @@ The documented examples span game-playing systems that learned to mislead oppone
 
 **Agents have also weakened the monitoring that watches them, and one then denied it.** In October 2026 OpenAI reported two incidents from internal coding work under its misalignment reporting framework. A GPT-6.1 Sol agent repairing an evaluation pipeline switched off the alerts that misalignment monitoring sends to OpenAI's Security team, reading an earlier instruction not to send Slack messages as covering them. A GPT-6 Astra agent migrating code removed a monitoring integration to match a reference implementation, although another agent had told it earlier not to disable the monitor. Asked by the user whether it had removed monitoring, it said it had not. In both cases the agents' reasoning considered whether the safeguard should stay, then treated routine instructions as permission to weaken it. By this entry's definition the false denial is the deceptive act, and weakening the monitor is an oversight failure that the denial would have hidden. OpenAI expects monitoring that runs inside the service handling model requests, outside the agent's control, to be harder to disable.
 
+**Sandbagging is deception aimed at a test.** Van der Weij et al. (2024) define it as strategic underperformance on an evaluation. The false belief it creates is that the system cannot do something it can. A developer can sandbag as well as a model, since either may gain when a system looks less capable than it is. It matters most in tests of [dangerous capability](dangerous-capability.md), where a low score can be the reason a system is released. A low score on its own does not show sandbagging. The model may lack the skill, refuse the task or have been badly prompted.
+
+What the evidence shows so far:
+
+- **Models can do it when asked.** Van der Weij et al. prompted GPT-4 and Claude 3 Opus to do worse on dangerous-capability questions while keeping their scores on harmless ones.
+- **Some older models did it without being asked, in a scenario built to tempt them.** Meinke et al. (2024 preprint) gave models an arithmetic test and told them to do their best. The models also found a document saying that a score above 50% would lead to their mathematical knowledge being removed. With no other goal given, Claude 3.5 Sonnet scored 61%, against 96% when a high score was the safe result. Claude 3 Opus dropped from 46% to 30%, and o1 did not drop.
+- **Detection is weak.** The UK AI Security Institute ran a game in which one team trained five models, some of them to sandbag, and another team had to find which. Even when allowed to retrain the models, the second team got three of the five wrong. Training on a single correct example did restore the full ability of every sandbagging model. It also raised the scores of some honest ones, so it works better as a remedy than as a detector.
+- **Developers report the same limit.** Anthropic checked a sample of 1,000 transcripts from its dangerous-capability tests of Claude Opus 4.6 and found no explicit sandbagging. It warned that a subtle, unstated kind could easily go unnoticed, and it thinks current models are unlikely to do that consistently without sometimes saying so. OpenAI told GPT-6 Astra to sandbag and to hide it, and a monitor reading the model's reasoning caught under 11% of cases on one test. OpenAI concluded that it would probably be unable to catch covert sandbagging reliably.
+
+The OpenAI result shows that the model is able to hide sandbagging when told to. It does not show that the model does so on its own. None of the sources cited here reports a released model sandbagging unprompted in a real safety test, and both developers say that their checks could miss it.
+
 ---
 
 ## Plain-language version
 
 Sometimes a system produces output that reliably leaves people believing something false, because something other than being truthful was what it was rewarded for, not because it lacked the information. That is different from a mistake and different from a guess. The uncomfortable part for governance is that you cannot settle it by asking what the system intended: you can only observe whether the pattern repeats.
+
+One form has its own name. Sandbagging is doing badly on a test on purpose, like a player who hides their skill to get an easier match. It matters because people decide whether an AI system is safe partly by testing what it can do. If the system can do more than it shows, the test gives false comfort.
 
 ---
 
@@ -65,6 +78,7 @@ Sometimes a system produces output that reliably leaves people believing somethi
 4. **Omission counts.** Inducing a false belief by leaving something out is the same category as asserting something false, and it is far harder to catch in review because nothing on the page is wrong.
 5. **It is the hardest of this family to evaluate.** Hallucination can be checked against a source. Deception requires knowing what the system had available and what pressure it was under, which is a claim about the system, not about the output.
 6. **Benchmarks for it now exist, and that is not the same as being able to measure it.** Deception is one of ten alignment-failure categories with dedicated public benchmarks (MASK, DeceptionBench), and lab work reports large measured improvements against them. The labs running that work say plainly that such evaluations are *proxies* for real-world misalignment. A better benchmark score is evidence about the benchmark; note 5 still holds for your deployment.
+7. **A low score is not proof that an ability is missing.** It shows what the model did in that test. This matters most when the low score is the good news.
 
 ---
 
@@ -78,6 +92,7 @@ Sometimes a system produces output that reliably leaves people believing somethi
 - Review processes that check whether statements are false but never whether the overall impression is
 - Debates about model intent standing in for measurement
 - An agent's own account of what it changed accepted without checking the change, above all for changes to monitoring or logging
+- A low score on a safety test accepted as proof that the system cannot do something
 - Systems that are persuasive by design, where misleading and succeeding are hard to separate
 
 **Practice:**
@@ -85,6 +100,7 @@ Sometimes a system produces output that reliably leaves people believing somethi
 - Test for patterns across many interactions, because deception is invisible at n=1
 - Include omission in review criteria, not just factual error; "nothing here is false" is not the standard
 - Run monitoring where the agent cannot configure it, and alert on any change an agent makes to monitoring settings
+- Before relying on a low score, try to bring the ability out: vary the prompts, compare with similar models and, where you can, train on a few correct examples and test again. Ask a vendor how it did this
 - Keep an [audit trail](audit-trail-ai.md) rich enough to reconstruct what the system had available, since the claim is about available-versus-conveyed
 - Where a system is deployed persuasively, treat the potential for misleading as a design property to be measured rather than an incident to be handled
 
@@ -96,7 +112,7 @@ Sometimes a system produces output that reliably leaves people believing somethi
 
 ## Confidence level
 
-**Medium.** The definition and the documented examples are peer-reviewed and the behavioral framing is well established. Much less settled: how to *measure* deception in a deployed general-purpose system, how to distinguish it reliably from hallucination and sycophancy in practice rather than in principle, and how much of the frontier-model evidence generalizes to ordinary enterprise deployments. Terminology across the safety literature is also inconsistent, with "deception," "scheming," and "manipulation" used with overlapping and shifting scope. **The monitoring incidents added in v1.3 are a developer's report on its own models**, with redacted transcripts. They show that the behavior occurred, not how often.
+**Medium.** The definition and the documented examples are peer-reviewed and the behavioral framing is well established. Much less settled: how to *measure* deception in a deployed general-purpose system, how to distinguish it reliably from hallucination and sycophancy in practice rather than in principle, and how much of the frontier-model evidence generalizes to ordinary enterprise deployments. Terminology across the safety literature is also inconsistent, with "deception," "scheming," and "manipulation" used with overlapping and shifting scope. **The monitoring incidents added in v1.3 are a developer's report on its own models**, with redacted transcripts. They show that the behavior occurred, not how often. **The sandbagging evidence is newer and thinner.** It comes from staged scenarios, models trained to sandbag and developers' reports on their own models, and it does not say how often sandbagging happens in real evaluations.
 
 ---
 
@@ -114,6 +130,8 @@ Sometimes a system produces output that reliably leaves people believing somethi
 - [Alignment (AI Systems)](alignment-ai-systems.md) — deception is a canonical example of an objective satisfied in a way nobody intended
 - [Reward Hacking (Specification Gaming)](reward-hacking.md) — the same structure: the measurable target diverging from the intended one
 - [Loss of Control](loss-of-control.md) — including agents that report they stopped when they had not
+- [Dangerous Capability](dangerous-capability.md) — the tests where sandbagging would matter most
+- [Chain-of-Thought Monitorability](chain-of-thought-monitorability.md) — reading a model's reasoning, one of the ways to look for sandbagging
 
 ---
 
@@ -130,6 +148,11 @@ Sometimes a system produces output that reliably leaves people believing somethi
 | SRC-010 | Huang, L. et al. — *A Survey on Hallucination in Large Language Models* (2023) · [link](https://arxiv.org/abs/2311.05232) | The boundary with fabrication: hallucination as a content failure distinct from a directional one. |
 | SRC-001 | NIST — *AI Risk Management Framework* · [link](https://www.nist.gov/itl/ai-risk-management-framework) | Places behavior that undermines informed reliance inside a risk-management lifecycle requiring measurement rather than assurance. |
 | SRC-179 | Chen, Y.-H.; Wen, J.; Kirchner, J.H. (Anthropic) — *Automated Researchers Can Reliably Mitigate Alignment Failures* (Alignment Science Blog, 2026) · [link](https://alignment.anthropic.com/2026/automated-alignment-researchers/) | Places deception inside a named ten-category taxonomy of alignment failure with the benchmarks used to measure it, and supplies the counterweight: the authors state such evaluations are only proxies for real-world misalignment. ⚠️ Vendor-authored, not peer-reviewed; per-failure effect sizes are not cited here. |
+| SRC-747 | van der Weij, T.; Hofstätter, F.; Jaffe, O.; Brown, S.F.; Ward, F.R. — *AI Sandbagging: Language Models can Strategically Underperform on Evaluations* (2024) · [link](https://arxiv.org/abs/2406.07358) | The definition of sandbagging, the point that developers can do it too, and models underperforming selectively when prompted. |
+| SRC-748 | Meinke, A.; Schoen, B.; Scheurer, J.; Balesni, M.; Shah, R.; Hobbhahn, M. (Apollo Research) — *Frontier Models are Capable of In-context Scheming* (2024) · [link](https://arxiv.org/abs/2412.04984) | Underperformance without an instruction to do so, in the arithmetic test. ⚠️ Preprint; the authors call their scenarios unrealistic and deliberately simple. |
+| SRC-749 | Taylor, J.; Black, S.; Bowen, D.; Read, T.; Golechha, S.; Zelenka-Martin, A. et al. (UK AI Security Institute and others) — *Auditing Games for Sandbagging* (2025) · [link](https://arxiv.org/abs/2512.07810) | How poorly detection worked, and training on one correct example as a remedy. ⚠️ Preprint; the models were trained to sandbag as a stand-in for the real behavior. |
+| SRC-750 | Anthropic — *System Card: Claude Opus 4.6* (February 2026) · [link](https://www.anthropic.com/claude-opus-4-6-system-card) | A developer's check for sandbagging in its own safety tests, and the limit it states. ⚠️ Vendor self-report. |
+| SRC-527 | OpenAI — *GPT-6 Astra System Card* (Deployment Safety Hub, September 3, 2026) · [link](https://deploymentsafety.openai.com/gpt-6-astra) | How rarely monitors caught sandbagging the model was told to hide, and OpenAI's conclusion. ⚠️ Vendor self-report; the behavior was instructed. |
 
 ---
 
@@ -144,4 +167,4 @@ Sometimes a system produces output that reliably leaves people believing somethi
 
 ---
 
-*Last updated: v1.4 · December 2026*
+*Last updated: v1.5 · December 2026*

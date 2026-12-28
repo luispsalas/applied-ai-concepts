@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.22 — December 2026
+
+**One entry expanded. Count stays at 172.**
+
+- [Deception (AI Systems)](concepts/deception-ai-systems.md)
+
+**When a system does badly on a test on purpose.** This is called sandbagging, and the wiki did not explain it. The entry now covers what it is, what experiments have shown, and why a low score on a safety test does not prove that an ability is missing. It also says what is unknown, including how often this happens in real evaluations.
+
 ## v2.21 — December 2026
 
 **One new entry. Count 171 → 172.**
