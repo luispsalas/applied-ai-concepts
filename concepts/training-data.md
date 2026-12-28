@@ -103,6 +103,7 @@ None of this makes the models unusable. It means that when a model is unreliable
 - [Copyright & AI Output](copyright-ai-output.md) — the licensing question the corpus raises and does not answer
 - [Pre-training](pre-training.md) — the stage at which the corpus does its work
 - [Training Data Attribution](training-data-attribution.md) — estimating which parts of the corpus shaped a given output
+- [Machine Unlearning](machine-unlearning.md) — what can be done when data already absorbed has to go
 
 ---
 

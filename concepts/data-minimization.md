@@ -79,6 +79,7 @@ It runs against the instinct of modern AI, which is "collect everything, you mig
 - [Compliance (AI Systems)](compliance-ai-systems.md) — minimization is a binding GDPR requirement, not just good practice
 - [Bias (AI Systems)](bias-ai-systems.md) — minimization choices can disparately affect groups, making them a fairness concern
 - [Human Responsibility in AI Use](human-responsibility-in-ai-use.md) — accountability for what data is held, and why, stays with the humans operating the system
+- [Machine Unlearning](machine-unlearning.md) — why it is easier never to train on the data than to remove it later
 
 ---
 

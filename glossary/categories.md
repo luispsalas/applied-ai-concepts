@@ -207,6 +207,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [NIST AI Risk Management Framework (AI RMF)](../concepts/nist-ai-rmf.md) | A voluntary US framework for managing AI risk through four functions, Govern, Map, Measure and Manage. Laws now point to it by reference, and it is being rewritten | ✅ v1.0 |
 | [Model Weight Security](../concepts/model-weight-security.md) | Keeping a trained model's weights from being stolen or copied. Whoever holds a full copy can run the model without the owner's safeguards, and the copy cannot be recalled | ✅ v1.0 |
 | [Sovereign AI](../concepts/sovereign-ai.md) | Having control over the AI you depend on. The word covers national self-reliance, legal control of data, company control and a sales label, so ask which one is meant | ✅ v1.0 |
+| [Machine Unlearning](../concepts/machine-unlearning.md) | Removing the influence of chosen training data from a model that has already been trained. On large language models, today's methods mostly hide the information, and it can often be brought back | ✅ v1.0 |
 
 ### Organizational Readiness
 *The human and organizational conditions for responsible AI adoption*

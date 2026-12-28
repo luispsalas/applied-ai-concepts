@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.18 — December 2026
+
+**One new entry. Count 168 → 169.**
+
+- New: [Machine Unlearning](concepts/machine-unlearning.md)
+
+**Can a model forget?** Several entries already warned that a trained model cannot simply delete a record. The new entry explains what people try instead, and separates two claims that share one name. Retraining without the data removes its influence. Most methods for language models only make the information less likely to come out.
+
+**Forgotten information often comes back.** In published tests, compressing the model or training it a little more restored much of what it was meant to forget. The entry says what to ask a vendor who claims your data was removed, and why nobody can check that claim through the public interface alone.
+
 ## v2.17 — December 2026
 
 **More signals point to a full specification. Count stays at 168.**

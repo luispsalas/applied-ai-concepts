@@ -106,6 +106,7 @@ That matters when money or blame is involved. People have proposed using these m
 - [Fine-tuning](fine-tuning.md) — a smaller, known dataset makes attribution cheaper, though not necessarily accurate
 - [Content Provenance & Watermarking (C2PA)](content-provenance-watermarking.md) — tracks where a finished piece of content came from, not what trained the model
 - [AI Disclosure (Attribution)](ai-disclosure-attribution.md) — a different use of the word, about saying that AI was used
+- [Machine Unlearning](machine-unlearning.md) — removing an example's influence, where this estimates it
 
 ---
 

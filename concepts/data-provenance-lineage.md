@@ -110,6 +110,7 @@ The uncomfortable part is that provenance degrades by default. Data gets copied,
 - [Model Card / System Card](model-card-system-card.md) — the model-level counterpart of a datasheet
 - [Copyright & AI Output](copyright-ai-output.md) — the licensing question provenance exists to answer
 - [Training Data Attribution](training-data-attribution.md) — an estimate made after training, which cannot replace records kept from the start
+- [Machine Unlearning](machine-unlearning.md) — needs a record of which data trained which model
 
 ---
 

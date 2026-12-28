@@ -71,6 +71,7 @@ Privacy asks: what personal information does this AI system touch, and what happ
 - [Audit Trail (AI)](audit-trail-ai.md) — knowing what personal data was processed and when depends on a working audit trail
 - [Memory (AI Systems)](memory-ai-systems.md) — persistent memory is where privacy risk concentrates over time
 - [AI Use Case](ai-use-case.md) — privacy risk should be assessed per use case, since the personal data involved varies by application
+- [Machine Unlearning](machine-unlearning.md) — what an erasure request can achieve once a model is trained
 
 ---
 

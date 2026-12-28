@@ -110,6 +110,7 @@ Two consequences do most of the work in practice.
 - [Small Language Models (SLMs)](small-language-models.md) — the case that well-trained small beats undertrained large
 - [Frontier AI (Frontier Model)](frontier-ai.md) — where the scale, cost and disclosure questions concentrate
 - [Model Card / System Card](model-card-system-card.md) — the disclosure artifact where corpus composition should appear
+- [Machine Unlearning](machine-unlearning.md) — attempts to take data back out after training, and why they mostly fall short
 
 ---
 

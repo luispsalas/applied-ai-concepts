@@ -115,6 +115,7 @@ Two things are counterintuitive and worth knowing.
 - [Training Data](training-data.md) — the sequence in which material is presented matters
 - [Harness Paradigm](harness-paradigm.md) — where an agent that improves itself without retraining stores what it learns, and where it can forget
 - [Recursive Self-Improvement](recursive-self-improvement.md) — the loop in which an agent rewrites its own harness, and whose stability this study measures
+- [Machine Unlearning](machine-unlearning.md) — forgetting on purpose, and the opposite difficulty
 
 ---
 
