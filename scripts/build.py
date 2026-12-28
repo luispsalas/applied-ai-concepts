@@ -36,6 +36,7 @@ from entry_meta import load, ROOT, stray_scripts  # noqa: E402
 README = ROOT / "README.md"
 # Root documents written for readers, held to the same text checks as notes/.
 ROOT_DOCS = [ROOT / "LESSONS.md", ROOT / "MANIFESTO.md"]
+CONTRIBUTING = ROOT / "CONTRIBUTING.md"
 CATALOG = ROOT / "glossary" / "categories.md"
 KEY_TERMS_N = 4
 # Optional overrides for the derived key terms: pin a slug to the front of its
@@ -389,7 +390,7 @@ def dash_counts(entries):
 
 
 def dash_problems(entries):
-    """Compare each entry's em dash count with its allowance in the baseline, and flag notes/ pages and root documents that have any."""
+    """Compare each entry's em dash count with its allowance in the baseline, and flag notes/ pages, root documents and CONTRIBUTING.md if they have any."""
     base = read_dash_baseline()
     if base is None:
         return [f"dashes: {DASH_BASELINE.relative_to(ROOT)} missing; restore it from git "
@@ -410,14 +411,21 @@ def dash_problems(entries):
     # ratchet it had kept 37 prose dashes after the entries reached none.
     # The root documents have no allowance either. A missing one is reported, since a
     # renamed file would otherwise drop out of both text checks without a word.
-    for p in sorted((ROOT / "notes").glob("*.md")) + ROOT_DOCS:
+    # CONTRIBUTING.md has none in prose since Dec 2026, but keeps one separator in some
+    # headings (other pages link to them) and one after each issue label. Only that
+    # first dash is set aside, so a second one on the same line still counts.
+    for p in sorted((ROOT / "notes").glob("*.md")) + ROOT_DOCS + [CONTRIBUTING]:
         if not p.exists():
             out.append(f"root docs: {p.name} is missing, so its text was not checked (see ROOT_DOCS)")
             continue
-        n = sum(c for _, c, _ in prose_dashes(p.read_text(encoding="utf-8")))
-        if n:
-            out.append(f"dashes: {p.relative_to(ROOT)} has {n} prose em dashes, allowed 0 "
-                       f"(house style: none in prose)")
+        text = p.read_text(encoding="utf-8")
+        if p == CONTRIBUTING:
+            text = re.sub(rf"^(#+ [^{DASH}\n]*|- `[^`\n]+` ){DASH}", r"\1", text, flags=re.M)
+        hits = prose_dashes(text)
+        if hits:
+            out.append(f"dashes: {p.relative_to(ROOT)} has {sum(c for _, c, _ in hits)} prose em dashes, "
+                       f"allowed 0 (house style: none in prose; "
+                       f"line {', '.join(str(ln) for ln, _, _ in hits)})")
     return out
 
 
