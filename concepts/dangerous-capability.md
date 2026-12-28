@@ -115,6 +115,7 @@ Different labs publish different thresholds for what counts as dangerous enough 
 - [Tool Use](tool-use.md) — what extends reach beyond anything the provider evaluated
 - [AI Incident (Reporting)](ai-incident-reporting.md) — the route for a capability found in production
 - [Loss of Control](loss-of-control.md) — a risk that depends on capability, tendency and access together
+- [Deception (AI Systems)](deception-ai-systems.md) — including sandbagging, which makes a low score on these tests hard to trust
 
 ---
 
