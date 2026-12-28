@@ -111,6 +111,7 @@ Complete coverage is out of reach. In 2026 two mathematical proofs showed it for
 - [Permission Model (AI)](permission-model-ai.md) — what an agent may do at all, which the tool-call check then enforces
 - [Tool Use](tool-use.md) — the proposal and execution steps that the check stands between
 - [Sandboxing](sandboxing.md) — when guardrails are reduced for testing, containment is what bounds the damage
+- [Adversarial Examples](adversarial-examples.md) — why a filter that is itself a model can be fooled
 
 ---
 

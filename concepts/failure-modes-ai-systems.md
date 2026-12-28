@@ -88,6 +88,7 @@ The most dangerous failures are the quiet ones: the system keeps running and loo
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — checkpoints and human gates are the primary control for compounding agentic failures
 - [Grounding](grounding.md) — grounding and verification are the control for generation failures
 - [AI Governance](ai-governance.md) — failure-mode enumeration and control mapping are governance obligations, not optional engineering polish
+- [Adversarial Examples](adversarial-examples.md) — failures that someone causes on purpose by changing the input
 
 ---
 

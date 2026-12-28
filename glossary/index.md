@@ -8,6 +8,7 @@ Quick-reference index of all concepts. Follow links for full entries.
 |---|---|
 | [Acceptable Use Policy](../concepts/acceptable-use-policy.md) | The document stating what a system may and may not be used for. In AI there are always two of them, one you write and one your provider writes |
 | [Accountability (AI Systems)](../concepts/accountability-ai-systems.md) | The principle that someone can be held answerable for an AI system's behavior and outcomes, and that answerable means they must explain, justify, and face consequences |
+| [Adversarial Examples](../concepts/adversarial-examples.md) | Inputs that someone has changed on purpose so that a trained model gets them wrong. The change can be too small for a person to notice, and the model itself has not been touched |
 | [Agency (AI Systems)](../concepts/agency-ai-systems.md) | The scope of autonomous action an AI system is permitted to take, and the governance question of where human authorization is required before the system acts |
 | [Agent Hooks](../concepts/agent-hooks.md) | Event-triggered extension points in an agent runtime where custom code runs (before a model call, around a tool call, at session start), and the layer where a guardrail either stops an action or merely watches it |
 | [Agent Identity](../concepts/agent-identity.md) | How a system can tell which AI agent is acting, prove it, and trace whose authority the agent is using |

@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.19 — December 2026
+
+**One new entry. Count 169 → 170.**
+
+- New: [Adversarial Examples](concepts/adversarial-examples.md)
+
+**Fooling a model without breaking into it.** The wiki covered attacks on training data, on instructions and on privacy. It had no entry for the oldest and most studied kind, where someone changes an input so that a finished model gets it wrong. The new entry explains why no complete defense is known, and why a good accuracy score does not show how a model behaves when someone is trying to fool it.
+
+**Start with who would benefit.** The entry separates laboratory attacks from what has been seen in use, where a cropped or blurred logo can be enough. It suggests testing first the systems where someone gains from a wrong answer, and it points to the EU AI Act article that names this threat.
+
 ## v2.18 — December 2026
 
 **One new entry. Count 168 → 169.**

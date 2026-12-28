@@ -123,6 +123,7 @@ What you *can* control is what you add: the examples you fine-tune on, the docum
 - [Local LLMs](local-llms.md) — where a downloaded, possibly modified model runs with your data and your tools
 - [Lethal Trifecta](lethal-trifecta.md) — a triggered backdoor with file access and network egress is the trifecta assembled inside the model
 - [Machine Unlearning](machine-unlearning.md) — does not reliably undo an attack
+- [Adversarial Examples](adversarial-examples.md) — the attack on the finished model, where poisoning targets its training data
 
 ---
 

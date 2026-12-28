@@ -107,6 +107,7 @@ One risk deserves specific mention. Hidden instructions can be embedded in an im
 - [Data Provenance / Lineage](data-provenance-lineage.md) — provenance for non-text corpora
 - [Types of AI Systems](types-of-ai-systems.md) — where modality sits as a classification axis
 - [Guardrails (AI Systems)](guardrails-ai-systems.md) — the controls that need extending per modality
+- [Adversarial Examples](adversarial-examples.md) — altered images and audio that change what a model perceives
 
 ---
 

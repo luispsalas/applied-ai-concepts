@@ -107,6 +107,7 @@ This matters because the score is sometimes used to judge people. Some tools tha
 - [Guardrails (AI Systems)](guardrails-ai-systems.md) — where a perplexity filter sits, as one layer among several
 - [Content Provenance & Watermarking (C2PA)](content-provenance-watermarking.md) — a different approach to asking whether AI made something, based on marks added at creation
 - [Bias (AI Systems)](bias-ai-systems.md) — the pattern found when detectors flagged second-language writers more often
+- [Adversarial Examples](adversarial-examples.md) — the attack text this signal can sometimes catch
 
 ---
 
