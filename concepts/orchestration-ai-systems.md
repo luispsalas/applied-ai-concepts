@@ -108,7 +108,6 @@ The second is more flexible and much harder to govern, and it is reached for far
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — checkpoints placed by consequence within a sequence
 - [Context (AI Systems)](context-ai-systems.md) — what each step receives, assembled by the orchestrator
 - [Scalability (AI Systems)](scalability-ai-systems.md) — step count multiplies cost and latency non-obviously
-- Orchestration drift — the slow divergence of a running arrangement from its designed one
 
 ---
 

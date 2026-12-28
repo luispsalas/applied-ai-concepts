@@ -105,7 +105,7 @@ And one thing specific to AI: **anonymizing the training data does not make the 
 - [Compliance (AI Systems)](compliance-ai-systems.md) — where the scope determination has consequences
 - [Data Provenance / Lineage](data-provenance-lineage.md) — knowing which treatment was applied where
 - [Data Quality](data-quality.md) — de-identification degrades data, and the trade should be explicit
-- Federated learning — keeping data in place as a different answer to the same problem
+- [Federated Learning](federated-learning.md) — keeping data in place as a different answer to the same problem
 
 ---
 
