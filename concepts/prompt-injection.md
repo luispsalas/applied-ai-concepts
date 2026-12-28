@@ -102,6 +102,7 @@ Some attacks also go further than one bad action. After the hidden instruction g
 - [Memory (AI Systems)](memory-ai-systems.md) — where a stored injection waits until something retrieves it
 - [Deception (AI Systems)](deception-ai-systems.md) — the fake identities the same agent used against the project's maintainers
 - [Data Poisoning](data-poisoning.md) — corrupting what a system learns from, the training-time counterpart to poisoning what an agent retrieves
+- [Adversarial Examples](adversarial-examples.md) — inputs that cause an error, where an injection gives an instruction
 
 ---
 

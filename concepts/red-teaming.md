@@ -94,6 +94,7 @@ Red teaming is attacking your own system on purpose, before someone else does. Y
 - [Tool Use](tool-use.md) — the highest-consequence surface, and the one most often left out of scope
 - [Sandboxing](sandboxing.md) — the boundary that keeps an attacking agent inside the exercise
 - [Compliance (AI Systems)](compliance-ai-systems.md) — adversarial testing increasingly appears as a regulatory expectation, not just good practice
+- [Adversarial Examples](adversarial-examples.md) — inputs built to fool a model, one of the things a red team looks for
 
 ---
 

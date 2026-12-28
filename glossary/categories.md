@@ -89,6 +89,7 @@ Looking for one term? Use the [alphabetical glossary](index.md) or [search](../s
 | [Structured Output](../concepts/structured-output.md) | Making a model emit machine-parseable output that conforms to a schema. The guarantee is about shape, and it is routinely mistaken for one about content | ✅ v1.3 |
 | [Lethal Trifecta](../concepts/lethal-trifecta.md) | An AI agent that can read private data, take in untrusted content and communicate externally can be made to steal that data. Remove any one of the three and the theft path closes | ✅ v1.0 |
 | [Autoresearch](../concepts/autoresearch.md) | An AI agent that runs experiments in a loop and keeps the changes that improve a score. What it finds is only as good as the score and the check on it | ✅ v1.0 |
+| [Adversarial Examples](../concepts/adversarial-examples.md) | Inputs changed on purpose so that a trained model gets them wrong, often in ways a person would not notice. The model is working as built, and no complete defense is known | ✅ v1.0 |
 
 ### Knowledge & Memory
 *How knowledge persists, degrades, and stays fit for use*

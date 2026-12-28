@@ -4,11 +4,11 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**226 terms tracked — 169 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**227 terms tracked — 170 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
-| `established` | Recognized term of art, in independent use. | 151 |
+| `established` | Recognized term of art, in independent use. | 152 |
 | `emerging` | Real and in use, but definitions still vary between sources. | 18 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
@@ -21,6 +21,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | A/B Testing | `declined` | **no — declined** | DECLINED on scope, Sep 8 2026 — general experimentation practice, well-defined elsewhere. Evaluation (AI Systems) already covers production measurement including sampling and spot-check pipelines. ⚠️ One idea does NOT survive this decline: that a probabilistic system resists clean A/B comparison. If that proves worth stating, it belongs inside Evaluation. |
 | [Acceptable Use Policy](../concepts/acceptable-use-policy.md) | `established` | yes | PUBLISHED Sep 8 2026, judged against the scope exclusion as this row required. It clears it on one AI-specific fact: TWO policies always apply and you wrote only one — the provider's usage policy binds your deployment and is revised unilaterally, so a permitted use can become prohibited with no change on your side and no signal in your monitoring. ⚠️ The entry is deliberately light on evidence about EFFECT: no source here shows any policy formulation changes behavior, and it says so. |
 | [Accountability (AI Systems)](../concepts/accountability-ai-systems.md) | `established` | yes |  |
+| [Adversarial Examples](../concepts/adversarial-examples.md) | `established` | yes | DRAFTED v1.0 Dec 28 2026 (adversarial-examples, WIKI-64), sources SRC-717 to SRC-727 plus SRC-129, SRC-291, SRC-397 and SRC-497. CHECK 1: named by Szegedy et al. (2013), in NIST AI 100-2 E2025's glossary and in EU AI Act Article 15. CHECK 2: evasion attack is the act and adversarial example the input; both are aliases. CHECK 3: covers images, text and screens, kept apart from jailbreak and prompt injection. CHECK 4: no entry explained evasion; data-poisoning and privacy-attacks only named it. |
 | [Agency (AI Systems)](../concepts/agency-ai-systems.md) | `established` | yes |  |
 | [Agent Hooks](../concepts/agent-hooks.md) | `established` | yes | RENAMED from "Hook" and published Sep 7 2026, resolving the vendor status. Every major agent runtime has independently converged on the pattern — Claude Code, OpenAI Codex CLI, LangChain/LangGraph, Google ADK, AutoGen, Semantic Kernel — so it is convergent, not proprietary. The entry's contribution is the distinction most documentation buries: can the hook BLOCK, or only observe? |
 | [Agent Identity](../concepts/agent-identity.md) | `emerging` | yes | DRAFTED v1.0 Dec 23 2026 (agent-identity, WIKI-50), sources SRC-629 to SRC-635. Second meaning (an agent staying in character) belongs to persona-drift. No final standard yet: re-check when NIST publishes its project description and when draft-ietf-wimse-aims expires (2027-03-19). |

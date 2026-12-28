@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 169,
+  "count": 170,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -85,6 +85,66 @@
         "SRC-129"
       ],
       "path": "concepts/accountability-ai-systems.md"
+    },
+    {
+      "slug": "adversarial-examples",
+      "term": "Adversarial Examples",
+      "category": "System Architecture",
+      "essence": "Inputs that someone has changed on purpose so that a trained model gets them wrong. The change can be too small for a person to notice, and the model itself has not been touched.",
+      "short": "Inputs changed on purpose so that a trained model gets them wrong, often in ways a person would not notice. The model is working as built, and no complete defense is known",
+      "aliases": [
+        "adversarial example",
+        "adversarial input",
+        "evasion attack",
+        "evasion attacks",
+        "model evasion",
+        "adversarial perturbation",
+        "adversarial patch",
+        "adversarial suffix",
+        "adversarial robustness",
+        "fooling an AI",
+        "stickers that fool AI",
+        "trick image recognition"
+      ],
+      "tags": [
+        "Security",
+        "Safety",
+        "Evaluation"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "conformity-assessment-ai",
+        "data-poisoning",
+        "evaluation",
+        "failure-modes-ai-systems",
+        "guardrails-ai-systems",
+        "jailbreak",
+        "model-data-drift",
+        "multimodal-ai",
+        "perplexity-llms",
+        "privacy-attacks-ai-models",
+        "prompt-injection",
+        "red-teaming"
+      ],
+      "sources": [
+        "SRC-129",
+        "SRC-291",
+        "SRC-397",
+        "SRC-497",
+        "SRC-717",
+        "SRC-718",
+        "SRC-719",
+        "SRC-720",
+        "SRC-721",
+        "SRC-722",
+        "SRC-723",
+        "SRC-724",
+        "SRC-725",
+        "SRC-726",
+        "SRC-727"
+      ],
+      "path": "concepts/adversarial-examples.md"
     },
     {
       "slug": "agency-ai-systems",
@@ -1571,6 +1631,7 @@
       "updated": "December 2026",
       "related": [
         "accountability-ai-systems",
+        "adversarial-examples",
         "ai-management-system-iso-42001",
         "algorithmic-impact-assessment",
         "audit-trail-ai",
@@ -2260,6 +2321,7 @@
       "version": "v1.1",
       "updated": "October 2026",
       "related": [
+        "adversarial-examples",
         "data-provenance-lineage",
         "evaluation",
         "fine-tuning",
@@ -2776,6 +2838,7 @@
       "version": "v1.5",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "ai-benchmarking",
         "hallucination",
         "human-in-the-loop",
@@ -2857,6 +2920,7 @@
       "version": "v1.0",
       "updated": "June 2026",
       "related": [
+        "adversarial-examples",
         "ai-agent",
         "ai-governance",
         "bias-ai-systems",
@@ -3254,6 +3318,7 @@
       "version": "v1.3",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "agent-hooks",
         "audit-trail-ai",
         "compliance-ai-systems",
@@ -3712,6 +3777,7 @@
       "version": "v1.1",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "alignment-ai-systems",
         "failure-modes-ai-systems",
         "guardrails-ai-systems",
@@ -4557,6 +4623,7 @@
       "version": "v1.1",
       "updated": "September 2026",
       "related": [
+        "adversarial-examples",
         "confidence-vs-accuracy",
         "continuous-feedback-improvement",
         "data-quality",
@@ -4698,6 +4765,7 @@
       "version": "v1.0",
       "updated": "August 2026",
       "related": [
+        "adversarial-examples",
         "bias-ai-systems",
         "content-provenance-watermarking",
         "context-ai-systems",
@@ -5273,6 +5341,7 @@
       "version": "v1.0",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "ai-benchmarking",
         "bias-ai-systems",
         "confidence-vs-accuracy",
@@ -5528,6 +5597,7 @@
       "version": "v1.0",
       "updated": "September 2026",
       "related": [
+        "adversarial-examples",
         "ai-incident-reporting",
         "anonymization-and-pseudonymization",
         "data-leakage-ai-systems",
@@ -5653,6 +5723,7 @@
       "version": "v1.4",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "data-leakage-ai-systems",
         "data-poisoning",
         "deception-ai-systems",
@@ -5940,6 +6011,7 @@
       "version": "v1.2",
       "updated": "December 2026",
       "related": [
+        "adversarial-examples",
         "compliance-ai-systems",
         "data-leakage-ai-systems",
         "evaluation",
