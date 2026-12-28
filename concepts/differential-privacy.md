@@ -120,6 +120,7 @@ One more thing worth knowing, because it is the most common way a real guarantee
 - [Compliance (AI Systems)](compliance-ai-systems.md) — what a technical guarantee does and does not satisfy
 - [Bluewashing](bluewashing.md) — a real technical object borrowed as a label
 - [AI Governance](ai-governance.md) — where the ε decision belongs
+- [Machine Unlearning](machine-unlearning.md) — removing data afterward, where this limits its influence from the start
 
 ---
 

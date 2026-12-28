@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 168,
+  "count": 169,
   "entries": [
     {
       "slug": "acceptable-use-policy",
@@ -1257,6 +1257,7 @@
         "fine-tuning",
         "guardrails-ai-systems",
         "harness-paradigm",
+        "machine-unlearning",
         "model-data-drift",
         "model-version-update",
         "overfitting",
@@ -2226,7 +2227,8 @@
         "compliance-ai-systems",
         "data-quality",
         "grounding",
-        "human-responsibility-in-ai-use"
+        "human-responsibility-in-ai-use",
+        "machine-unlearning"
       ],
       "sources": [
         "SRC-126",
@@ -2264,6 +2266,7 @@
         "guardrails-ai-systems",
         "lethal-trifecta",
         "local-llms",
+        "machine-unlearning",
         "permission-model-ai",
         "privacy-attacks-ai-models",
         "prompt-injection",
@@ -2310,6 +2313,7 @@
         "data-minimization",
         "data-quality",
         "knowledge-base",
+        "machine-unlearning",
         "model-card-system-card",
         "model-data-drift",
         "ownership-ai-systems",
@@ -2477,6 +2481,7 @@
         "data-leakage-ai-systems",
         "data-minimization",
         "federated-learning",
+        "machine-unlearning",
         "privacy-ai-systems",
         "privacy-attacks-ai-models",
         "synthetic-data",
@@ -4060,6 +4065,62 @@
       "path": "concepts/local-llms.md"
     },
     {
+      "slug": "machine-unlearning",
+      "term": "Machine Unlearning",
+      "category": "Observability & Governance",
+      "essence": "Techniques for removing the influence of chosen training data from a model that has already been trained. On large language models, most current methods make the information harder to reach and do not reliably erase it.",
+      "short": "Removing the influence of chosen training data from a model that has already been trained. On large language models, today's methods mostly hide the information, and it can often be brought back",
+      "aliases": [
+        "unlearning",
+        "LLM unlearning",
+        "model unlearning",
+        "data removal from a model",
+        "right to be forgotten in AI",
+        "can a model forget my data",
+        "make the model forget",
+        "delete my data from the model"
+      ],
+      "tags": [
+        "Privacy",
+        "Data Governance",
+        "Regulatory",
+        "Safety"
+      ],
+      "version": "v1.0",
+      "updated": "December 2026",
+      "related": [
+        "catastrophic-forgetting",
+        "dangerous-capability",
+        "data-leakage-ai-systems",
+        "data-minimization",
+        "data-poisoning",
+        "differential-privacy",
+        "fine-tuning",
+        "guardrails-ai-systems",
+        "pre-training",
+        "privacy-ai-systems",
+        "privacy-attacks-ai-models",
+        "quantization",
+        "training-data",
+        "training-data-attribution"
+      ],
+      "sources": [
+        "SRC-291",
+        "SRC-706",
+        "SRC-707",
+        "SRC-708",
+        "SRC-709",
+        "SRC-710",
+        "SRC-711",
+        "SRC-712",
+        "SRC-713",
+        "SRC-714",
+        "SRC-715",
+        "SRC-716"
+      ],
+      "path": "concepts/machine-unlearning.md"
+    },
+    {
       "slug": "mechanistic-interpretability",
       "term": "Mechanistic Interpretability",
       "category": "Foundations",
@@ -5391,6 +5452,7 @@
         "frontier-ai",
         "knowledge-cutoff",
         "large-language-models",
+        "machine-unlearning",
         "model-card-system-card",
         "rlhf",
         "small-language-models",
@@ -5431,6 +5493,7 @@
         "audit-trail-ai",
         "compliance-ai-systems",
         "data-minimization",
+        "machine-unlearning",
         "memory-ai-systems"
       ],
       "sources": [
@@ -5469,6 +5532,7 @@
         "anonymization-and-pseudonymization",
         "data-leakage-ai-systems",
         "fine-tuning",
+        "machine-unlearning",
         "model-weight-security",
         "observability",
         "overfitting",
@@ -5650,6 +5714,7 @@
         "evaluation",
         "inference",
         "local-llms",
+        "machine-unlearning",
         "model-card-system-card",
         "model-distillation",
         "model-version-update",
@@ -6984,6 +7049,7 @@
         "knowledge-cutoff",
         "large-language-models",
         "local-llms",
+        "machine-unlearning",
         "model-card-system-card",
         "pre-training",
         "privacy-ai-systems",
@@ -7031,6 +7097,7 @@
         "explainability-xai",
         "fine-tuning",
         "hallucination",
+        "machine-unlearning",
         "mechanistic-interpretability",
         "rag",
         "training-data"

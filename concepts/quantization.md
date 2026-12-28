@@ -120,6 +120,7 @@ None of this is an argument against quantization. It is an argument for treating
 - [Bias (AI Systems)](bias-ai-systems.md) — uneven degradation across languages and domains
 - [Supply Chain Risk (AI)](supply-chain-risk-ai.md) — third-party builds of unknown provenance
 - [Checkpointing](checkpointing.md) — the model file itself as an untrusted artifact
+- [Machine Unlearning](machine-unlearning.md) — compression can bring back what a model was made to forget
 
 ---
 

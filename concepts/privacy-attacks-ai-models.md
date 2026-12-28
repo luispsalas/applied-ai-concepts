@@ -117,6 +117,7 @@ And for language models the line is genuinely blurry. Getting training data out 
 - [Red Teaming](red-teaming.md) — testing for these before someone else does
 - [AI Incident (Reporting)](ai-incident-reporting.md) — classifying disclosure that involved no breach
 - [Model Weight Security](model-weight-security.md) — protecting the model files themselves, where these attacks need only query access
+- [Machine Unlearning](machine-unlearning.md) — attacks that show whether removed data is still there
 
 ---
 
