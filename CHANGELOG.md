@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.20 — December 2026
+
+**One new entry. Count 170 → 171.**
+
+- New: [AI Companions](concepts/ai-companions.md)
+
+**When a chatbot becomes a confidant.** The wiki explained why people read feelings into machines and why models tend to agree. It did not cover what happens when someone builds a relationship with one. The new entry sets out what studies have found so far, including the ones that disagree, and why the long-term effect is still open.
+
+**Any assistant can become a companion.** The entry looks at how people use a system as well as how it is sold. It covers the rules in New York and California, including stricter duties toward children from July 2027, and it suggests checking what a system says when a user tries to leave.
+
 ## v2.19 — December 2026
 
 **One new entry. Count 169 → 170.**

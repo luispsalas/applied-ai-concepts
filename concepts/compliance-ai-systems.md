@@ -93,6 +93,7 @@ Three things practitioners need to understand:
 - [Audit Trail (AI)](audit-trail-ai.md) — compliance evidence: the audit trail is frequently what demonstrates that obligations were met and what regulators or auditors will review
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — many compliance frameworks require human oversight; the governance challenge is ensuring that oversight is meaningful rather than theatrical
 - [Ownership (AI Systems)](ownership-ai-systems.md) — compliance obligations are ultimately borne by a named owner; diffuse ownership produces compliance gaps where no one closes the loop
+- [AI Companions](ai-companions.md) — a use with its own laws in New York and California
 
 ---
 

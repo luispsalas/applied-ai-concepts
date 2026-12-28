@@ -123,6 +123,7 @@ You can get it wrong in two ways. If you trust it too much, you pass on its mist
 - [Explainability (XAI)](explainability-xai.md) — often offered as the fix, with mixed results
 - [AI Literacy](ai-literacy.md) — knowing what these systems do well and badly
 - [Human-in-the-Loop (HITL)](human-in-the-loop.md) — a control that depends on the reviewer relying on the system appropriately
+- [AI Companions](ai-companions.md) — reliance that is emotional as well as practical
 
 ---
 

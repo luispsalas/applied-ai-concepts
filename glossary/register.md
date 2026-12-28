@@ -4,11 +4,11 @@ Every term this wiki tracks, with its status — **including the ones that are n
 
 The field names things faster than it settles them, and a glossary that repeats every new label without comment is a list of buzzwords. So each term is judged on whether it is a *real term*. That is a separate question from how good the evidence is for the claims inside an entry, which each entry states for itself in its own confidence level.
 
-**227 terms tracked — 170 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
+**228 terms tracked — 171 published, 57 not.** See [how terms are admitted](../CONTRIBUTING.md#term-status--the-admission-test).
 
 | Status | Meaning | Count |
 |---|---|---|
-| `established` | Recognized term of art, in independent use. | 152 |
+| `established` | Recognized term of art, in independent use. | 153 |
 | `emerging` | Real and in use, but definitions still vary between sources. | 18 |
 | `unassessed` | Candidate not yet put through the term-status checks. | 2 |
 | `declined` | Considered and turned down — not a term this wiki will publish. | 20 |
@@ -33,6 +33,7 @@ The field names things faster than it settles them, and a glossary that repeats 
 | Agentic Resource Discovery | `covered` | **covered by [Agent Interoperability (A2A)](../concepts/agent-interoperability-a2a.md)** | COVERED Dec 23 2026 as an alias of Agent Interoperability (A2A), v1.1. Version 1.0 released Dec 17 2026, authored across several companies, with no neutral host yet. Reconsider an entry of its own if it moves to a foundation or standards body, or if wide independent use can be shown. |
 | [AI Agent](../concepts/ai-agent.md) | `established` | yes |  |
 | [AI Benchmarking](../concepts/ai-benchmarking.md) | `established` | yes |  |
+| [AI Companions](../concepts/ai-companions.md) | `established` | yes | DRAFTED v1.0 Dec 28 2026 (ai-companions, WIKI-65), sources SRC-728 to SRC-741. CHECK 1: defined in New York General Business Law 1700 and, as companion chatbot, in California SB 243; many peer-reviewed papers. CHECK 2: the phrase may also appear as a brand name for work assistants (not verified, left out of the entry). CHECK 3: defined by use as well as product, since general assistants are used this way. CHECK 4: anthropomorphism-ai and sycophancy-llms cover the mechanisms, no entry covered the relationship. |
 | [AI Disclosure (Attribution)](../concepts/ai-disclosure-attribution.md) | `established` | yes |  |
 | [AI Gateway](../concepts/ai-gateway.md) | `established` | yes | RENAMED from "LLM Mesh" and published Sep 7 2026, resolving the vendor status exactly as this row's earlier note prescribed. The concept is implemented independently of any model vendor (LiteLLM, Kong, Envoy, APISIX, Portkey, Bifrost, Cloudflare, OpenRouter), so it publishes under the neutral name with Dataiku's LLM Mesh cited as one vendor's term for it. ⚠️ The old essence described multi-model collaboration — a different concept already held by Multi-Agent Systems — and has been rewritten, as the earlier note required. |
 | [AI Governance](../concepts/ai-governance.md) | `established` | yes |  |
