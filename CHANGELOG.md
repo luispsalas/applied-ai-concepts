@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.25 — December 2026
+
+**One entry corrected. Count stays at 172.**
+
+- [Conformity Assessment (AI Systems)](concepts/conformity-assessment-ai.md)
+
+**When post-market monitoring starts.** The entry said the EU AI Act gives this duty no date of its own. The Act's general rule puts it in force from August 2, 2026. The entry now says so, and explains that the rules deciding which systems are high-risk start later, so the duty has little to apply to before then.
+
 ## v2.24 — December 2026
 
 **Three entries expanded. Count stays at 172.**
